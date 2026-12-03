@@ -48,6 +48,7 @@ internal class SheetsWrapper : IPetSheets
             ClientLanguage.English  => englishNames,
             ClientLanguage.German   => germanNames,
             ClientLanguage.French   => frenchNames,
+            ClientLanguage.TraditionalChinese => traditionalChineseNames,
             _ => englishNames,
         };
     }
@@ -664,6 +665,7 @@ internal class SheetsWrapper : IPetSheets
     private readonly string[] germanNames   = ["Karfunkel", "Garuda-Egi", "Titan-Egi", "Ifrit-Egi", "Eos"];
     private readonly string[] frenchNames   = ["Carbuncle", "Garuda-Egi", "Titan-Egi", "Ifrit-Egi", "Eos"];
     private readonly string[] japaneseNames = ["カーバンクル", "ガルーダ・エギ", "タイタン・エギ", "イフリート・エギ", "フェアリー・エオス"];
+    private readonly string[] traditionalChineseNames = ["卡邦庫爾", "迦樓羅-艾基", "泰坦-艾基", "伊弗利特-艾基", "朝日小仙女"];
 
     [System.Obsolete("Classes have been obsolete since 1.4")]
     public readonly Dictionary<int, PetSkeleton[]> battlePetToClass = new Dictionary<int, PetSkeleton[]>()

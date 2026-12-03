@@ -23,7 +23,7 @@ internal unsafe class EmoteChatElement : IChatElement
     }
 
     private bool LanguageIsJapanese
-        => DalamudServices.ClientState.ClientLanguage == ClientLanguage.Japanese;
+        => DalamudServices.ClientState.ClientLanguage is ClientLanguage.Japanese or ClientLanguage.TraditionalChinese;
 
     public void OnChatMessage(XivChatType type, int timestamp, ref SeString sender, ref SeString message, ref bool isHandled)
     {

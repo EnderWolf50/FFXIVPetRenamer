@@ -46,11 +46,13 @@ internal unsafe class IslandHook : HookableElement, IIslandHook
     readonly Regex fullRegexJp = new(@"あなたの島へ向かいますか？", RegexOptions.Compiled);
     readonly Regex fullRegexDe = new(@"Zu deiner Insel fahren\?", RegexOptions.Compiled);
     readonly Regex fullRegexFr = new(@"Voulez-vous aller sur votre île \?", RegexOptions.Compiled);
+    readonly Regex fullRegexTw = new(@"要前往你的小島嗎？", RegexOptions.Compiled);
 
     readonly Regex visitRegexEn = new(@"^Travel to (?<firstname>\w+) (?<lastname>\w+)'s island\?$", RegexOptions.Compiled);
     readonly Regex visitRegexJp = new(@"^(?<firstname>\w+)\s(?<lastname>\w+)\s+の島へ移動します。よろしいですか？$", RegexOptions.Compiled);
     readonly Regex visitRegexDe = new(@"^Zur Insel von (?<firstname>\w+) (?<lastname>\w+) übersetzen\?$", RegexOptions.Compiled);
     readonly Regex visitRegexFr = new(@"^Voulez-vous visitez l'île de (?<firstname>\w+) (?<lastname>\w+) \?$", RegexOptions.Compiled);
+    readonly Regex visitRegexTw = new(@"^確定要前往(?<firstname>\w+)\s(?<lastname>\w+)的小島嗎？$", RegexOptions.Compiled);
 
     readonly Regex activeRegex;
     readonly Regex activeVisitRegex;
@@ -63,6 +65,7 @@ internal unsafe class IslandHook : HookableElement, IIslandHook
             ClientLanguage.English => fullRegexEn,
             ClientLanguage.German => fullRegexDe,
             ClientLanguage.French => fullRegexFr,
+            ClientLanguage.TraditionalChinese => fullRegexTw,
             _ => fullRegexEn,
         };
 
@@ -72,6 +75,7 @@ internal unsafe class IslandHook : HookableElement, IIslandHook
             ClientLanguage.English => visitRegexEn,
             ClientLanguage.German => visitRegexDe,
             ClientLanguage.French => visitRegexFr,
+            ClientLanguage.TraditionalChinese => visitRegexTw,
             _ => visitRegexEn,
         };
     }

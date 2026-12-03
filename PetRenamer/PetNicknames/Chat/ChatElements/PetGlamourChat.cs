@@ -63,6 +63,7 @@ internal class PetGlamourChat : RestrictedChatElement
     readonly Regex fullRegexJp = new(@"ペットの見た目の設定状態", RegexOptions.Compiled);
     readonly Regex fullRegexDe = new(@"Momentanes Aussehen deiner Familiare:", RegexOptions.Compiled);
     readonly Regex fullRegexFr = new(@"Apparences de vos familiers", RegexOptions.Compiled);
+    readonly Regex fullRegexTw = new(@"目前的召喚獸外貌設定如下", RegexOptions.Compiled);
 
     // Change is in LogMessage at 3840
 
@@ -70,6 +71,7 @@ internal class PetGlamourChat : RestrictedChatElement
     readonly Regex changeRegexJp = new(@"^次に召喚する「(?<petname>.+)」の姿を「(?<petname2>.+)」に変更しました\。$", RegexOptions.Compiled);
     readonly Regex changeRegexDe = new(@"^(?<petname>.+) wird nächstes Mal als (?<petname2>.+) erscheinen\.$", RegexOptions.Compiled);
     readonly Regex changeRegexFr = new(@"^(?<petname>.+) aura l'apparence de (?<petname2>.+) lors de sa prochaine invocation\.$", RegexOptions.Compiled);
+    readonly Regex changeRegexTw = new(@"^下一次召喚的(?<petname>.+)外貌變更為(?<petname2>.+)。$", RegexOptions.Compiled);
 
     // Reset is in LogMessage at index 3841
 
@@ -77,6 +79,7 @@ internal class PetGlamourChat : RestrictedChatElement
     readonly Regex resetRegexJp = new(@"^次に召喚する「(?<petname>.+)」の姿を元に戻しました\。$", RegexOptions.Compiled);
     readonly Regex resetRegexDe = new(@"^(?<petname>.+) wird nächstes Mal unverwandelt erscheinen\.$", RegexOptions.Compiled);
     readonly Regex resetRegexFr = new(@"^(?<petname>.+) reprendra son apparence d'origine lors de sa prochaine invocation\.$", RegexOptions.Compiled);
+    readonly Regex resetRegexTw = new(@"^下一次召喚的(?<petname>.+)外貌恢復為原樣。$", RegexOptions.Compiled);
 
     readonly Regex changeRegex;
     readonly Regex resetRegex;
@@ -103,6 +106,7 @@ internal class PetGlamourChat : RestrictedChatElement
             ClientLanguage.English => resetRegexEn,
             ClientLanguage.German => resetRegexDe,
             ClientLanguage.French => resetRegexFr,
+            ClientLanguage.TraditionalChinese => resetRegexTw,
             _ => resetRegexEn,
         };
 
@@ -112,6 +116,7 @@ internal class PetGlamourChat : RestrictedChatElement
             ClientLanguage.English => changeRegexEn,
             ClientLanguage.German => changeRegexDe,
             ClientLanguage.French => changeRegexFr,
+            ClientLanguage.TraditionalChinese => changeRegexTw,
             _ => changeRegexEn,
         };
 
@@ -121,6 +126,7 @@ internal class PetGlamourChat : RestrictedChatElement
             ClientLanguage.English => fullRegexEn,
             ClientLanguage.German => fullRegexDe,
             ClientLanguage.French => fullRegexFr,
+            ClientLanguage.TraditionalChinese => fullRegexTw,
             _ => fullRegexEn,
         };
     }
