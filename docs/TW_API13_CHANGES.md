@@ -28,6 +28,7 @@ Traditional Chinese interface (`docs/zh-tw-localization.md` in the home repo; st
 - Window titles use `Loc.Label`, so the ImGui window IDs and saved window state stay the English ones; popup and combo IDs are separate from the translated labels. Kept English: plugin names (Pet Nicknames, Penumbra), Ko-fi, the debug UI (P2), regexes and pet name lists (`PetGlamourChat`, `IslandHook`, `SheetsWrapper`, `StringHelperWrapper`), nicknames and the `[UNKNOWN]` default user name.
 - `PetRenamer.json`: `Punchline` and `Description` are Chinese in place (`hardcoded`).
 - Pet terms: `Minion` is 寵物 (Addon:8303) and `Battle Pet` is 召喚獸 (Pet, Addon:8588); the generic `Pet` is 寵物. `Homeworld` is 原始伺服器.
+- Review fixes (Gemini 4 Neon review, `.local/zh_tw/review/FFXIVPetRenamer.tsv` of the home repo): all 9 suggestions applied, among them Battle Chat as 戰鬥訊息, Button Hover as 滑鼠移上時的按鈕, the `Splitlines` parse errors as 分割後的行數不足 N, and Soft Skeletons as 軟骨架 (glossary skeleton = 骨架). The settings combos (`PetConfigWindow.cs:110`, `:116`) draw their title and items with `Loc.Label`, so their ImGui IDs stay English. The collapsing headers and checkboxes fed by `Translator.GetLine` still take the translated text as their ID: `GetLine` has no English text to append, and their open state is not saved.
 
 Survey for the Taiwan client, 2026-12-03:
 

@@ -107,13 +107,13 @@ internal class PetConfigWindow : PetWindow
 
         ImGui.SetNextItemWidth(width);
 
-        if (ImGui.BeginCombo(Loc.T(title), Loc.T(elements[configurationInt]), ImGuiComboFlags.PopupAlignLeft))
+        if (ImGui.BeginCombo(Loc.Label(title), Loc.T(elements[configurationInt]), ImGuiComboFlags.PopupAlignLeft))
         {
             for (int i = 0; i < elements.Length; i++)
             {
                 bool elementIsCurrent = i == configurationInt;
 
-                if (ImGui.Selectable(Loc.T(elements[i]), elementIsCurrent, ImGuiSelectableFlags.AllowDoubleClick))
+                if (ImGui.Selectable(Loc.Label(elements[i]), elementIsCurrent, ImGuiSelectableFlags.AllowDoubleClick))
                 {
                     configurationInt = i;
 
