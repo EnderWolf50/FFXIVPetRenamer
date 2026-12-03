@@ -65,11 +65,11 @@ internal static class RenameLabel
 
         ImGui.SameLine();
 
-        shouldActivate |= ColourPicker.Draw($"##EdgeColourPicker_{WindowHandler.InternalCounter}", "Edge Colour", ref edgeColour, new Vector2(height, height));
+        shouldActivate |= ColourPicker.Draw($"##EdgeColourPicker_{WindowHandler.InternalCounter}", Loc.T("Edge Colour"), ref edgeColour, new Vector2(height, height));
 
         ImGui.SameLine();
 
-        shouldActivate |= ColourPicker.Draw($"##TextColourPicker_{WindowHandler.InternalCounter}", "Text Colour", ref textColour, new Vector2(height, height));
+        shouldActivate |= ColourPicker.Draw($"##TextColourPicker_{WindowHandler.InternalCounter}", Loc.T("Text Colour"), ref textColour, new Vector2(height, height));
 
         return shouldActivate;
     }

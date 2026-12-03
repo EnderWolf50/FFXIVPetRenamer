@@ -18,7 +18,16 @@ The Taiwan runtime reports `ClientLanguage.TraditionalChinese`. Upstream's langu
 - `PetRenamer/PetNicknames/Services/ServiceWrappers/SheetsWrapper.cs`: `traditionalChineseNames` for `NameToSoftSkeletonIndex`, in upstream's order Carbuncle, Garuda-Egi, Titan-Egi, Ifrit-Egi, Eos: Pet rows 23, 29, 28, 27 and 6 (`卡邦庫爾`, `迦樓羅-艾基`, `泰坦-艾基`, `伊弗利特-艾基`, `朝日小仙女`). The glamour handlers map the summoned pet's name to its class through this list.
 - `PetRenamer/PetNicknames/Chat/ChatElements/EmoteChatElement.cs`: `LanguageIsJapanese` also holds for `TraditionalChinese`, so emote text replaces a pet name without the `\b` word-boundary check. In .NET every CJK character is a word character, so a name embedded in Chinese text has no `\b` around it, the same reason upstream skips the check for Japanese.
 
-Left as upstream (English fallback, still works): `PetSheetData.GetList` adds the English starters `the ` and empty to pet names, harmless for Chinese text; `TranslatorSystem/Translator.cs` shows the English interface (localization is a separate pass, `docs/zh-tw-localization.md` in the home repo).
+Left as upstream (English fallback, still works): `PetSheetData.GetList` adds the English starters `the ` and empty to pet names, harmless for Chinese text.
+
+Traditional Chinese interface (`docs/zh-tw-localization.md` in the home repo; strings and states in `docs/zh-TW-inventory.tsv`):
+
+- `PetRenamer/Loc.cs`, `PetRenamer/Localization/zh-TW.json` (embedded in `PetRenamer.csproj`): the catalog route. `Loc.Init` runs right after `DalamudServices.Create` in `PetRenamerPlugin`, `Loc.Dispose` ends `Dispose`. `Loc.T` returns Chinese only while Dalamud's language is `tw`; switching Dalamud to English shows the original interface.
+- `TranslatorSystem/Translator.cs` `GetTranslation` passes the English dictionary text through `Loc.T` only while `languageSettings` is `PetNicknamesLanguage.Default`; an explicit English choice keeps English, and an identifier the dictionary does not know (`Debug`) stays as is. The dictionary keys are unchanged. Every `GetLine` result is drawn (tooltips, labels, headers, notifications, command help, the context menu entry), none is compared or saved.
+- Literals outside the dictionary (mode tooltips, `Loc.T`/`Loc.F` in `PetListWindow`, `PetRenameWindow`, `PetConfigWindow`, `PetnameCommand`, `IslandHook`), the `/petname help` text (command words, `<R, G, B>` and the example command stay English; the example pet name is the Taiwan name 小刺蝟 because the command matches names in the client language) and the `/petname` error messages printed by `PetnameCommand.OnCommand`. Import errors keep English `InvalidParseResult.Reason` (it is also logged) and translate it where `PetListWindow` shows it.
+- Window titles use `Loc.Label`, so the ImGui window IDs and saved window state stay the English ones; popup and combo IDs are separate from the translated labels. Kept English: plugin names (Pet Nicknames, Penumbra), Ko-fi, the debug UI (P2), regexes and pet name lists (`PetGlamourChat`, `IslandHook`, `SheetsWrapper`, `StringHelperWrapper`), nicknames and the `[UNKNOWN]` default user name.
+- `PetRenamer.json`: `Punchline` and `Description` are Chinese in place (`hardcoded`).
+- Pet terms: `Minion` is 寵物 (Addon:8303) and `Battle Pet` is 召喚獸 (Pet, Addon:8588); the generic `Pet` is 寵物. `Homeworld` is 原始伺服器.
 
 Survey for the Taiwan client, 2026-12-03:
 
@@ -54,6 +63,7 @@ Pending in the Taiwan client:
 - `/召喚獸投影 迦樓羅-艾基 卡邦庫爾-紅寶石` then summon: the nickname of the glamoured pet still applies; `/召喚獸投影 迦樓羅-艾基` resets it. `/召喚獸投影` with no argument lists the settings: the list lines are read with upstream's two-space separator (`spacingRegex`), which the Taiwan list may not use.
 - An emote aimed at a nicknamed pet shows the nickname in chat.
 - Enter your own island, then someone else's: no "unable to resolve the owner of this island" warning, and nicknames on the island follow its owner. The visit pattern assumes the Taiwan prompt writes the name as `<first> <last>` with one space.
+- Dalamud language `tw` (this machine's `LanguageOverride`): every window (Pet Rename, Pet List, Settings, Ko-fi), the header button tooltips, the mode tooltips, the settings labels, the notifications (export, import, unresolved island owner), the `/petname help` text and `/petname` errors, the context menu entry and the command help in `/xlhelp` show Chinese; the window titles show Chinese but keep their saved size and position. After switching Dalamud to English everything is English again, and the nicknames, user names and colours are unchanged. Not checked in game: the text widths in the fixed-size buttons and the `Pet Passport` name (no window uses it yet).
 
 ## Rebase policy
 

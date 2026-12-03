@@ -59,7 +59,7 @@ internal class PetListWindow : PetWindow
     private double internalDisabledTimer = 0;
     private DateTime lastTime = DateTime.Now;
 
-    public PetListWindow(WindowHandler windowHandler, DalamudServices dalamudServices, IPetServices petServices, IPettableUserList userList, IPettableDatabase database, IPettableDatabase legacyDatabase, IImageDatabase imageDatabase, IDataParser dataParser, IDataWriter dataWriter) : base(windowHandler, dalamudServices, petServices.Configuration, "Pet List Window", ImGuiWindowFlags.None)
+    public PetListWindow(WindowHandler windowHandler, DalamudServices dalamudServices, IPetServices petServices, IPettableUserList userList, IPettableDatabase database, IPettableDatabase legacyDatabase, IImageDatabase imageDatabase, IDataParser dataParser, IDataWriter dataWriter) : base(windowHandler, dalamudServices, petServices.Configuration, Loc.Label("Pet List Window"), ImGuiWindowFlags.None)
     {
         UserList        = userList;
         Database        = database;
@@ -168,10 +168,10 @@ internal class PetListWindow : PetWindow
                 float contentAvailableX = ImGui.GetContentRegionAvail().X;
                 Vector2 barSize = WindowHandler.StretchingBar;
 
-                BasicLabel.Draw("You can export all your pet names to your clipboard and send those to a friend.", barSize);
-                BasicLabel.Draw("A friend can import your code to see your names.", barSize);
+                BasicLabel.Draw(Loc.T("You can export all your pet names to your clipboard and send those to a friend."), barSize);
+                BasicLabel.Draw(Loc.T("A friend can import your code to see your names."), barSize);
 
-                if (ImGui.Button($"Export to Clipboard##clipboardExport{WindowHandler.InternalCounter}", new Vector2(contentAvailableX / 2, barSize.Y)))
+                if (ImGui.Button(Loc.T("Export to Clipboard") + $"##clipboardExport{WindowHandler.InternalCounter}", new Vector2(contentAvailableX / 2, barSize.Y)))
                 {
                     string data = DataWriter.WriteData();
 
@@ -203,7 +203,7 @@ internal class PetListWindow : PetWindow
 
                 ImGui.BeginDisabled(importDisabled);
 
-                if (ImGui.Button($"Import from Clipboard##clipboardExport{WindowHandler.InternalCounter}", new Vector2(contentAvailableX / 2, barSize.Y)))
+                if (ImGui.Button(Loc.T("Import from Clipboard") + $"##clipboardExport{WindowHandler.InternalCounter}", new Vector2(contentAvailableX / 2, barSize.Y)))
                 {
                     StartDisabledTimer();
 
@@ -215,7 +215,7 @@ internal class PetListWindow : PetWindow
 
                         if (parseResult is InvalidParseResult invalidParseResult)
                         {
-                            error = invalidParseResult.Reason;
+                            error = Loc.T(invalidParseResult.Reason);
                         }
 
                         _ = DalamudServices.NotificationManager.AddNotification(new Notification()
@@ -318,18 +318,18 @@ internal class PetListWindow : PetWindow
                     {
                         if (isLocalEntry) {
 
-                            if (RenameLabel.Draw($"Nickname:##NicknameInput_{WindowHandler.InternalCounter}", pet.CustomName == pet.TempName, ref pet.TempName, ref pet.EdgeColour, ref pet.TextColour, WindowHandler.StretchingBar))
+                            if (RenameLabel.Draw(Loc.T("Nickname:") + $"##NicknameInput_{WindowHandler.InternalCounter}", pet.CustomName == pet.TempName, ref pet.TempName, ref pet.EdgeColour, ref pet.TextColour, WindowHandler.StretchingBar))
                             {
                                 OnSave(pet.TempName, pet.PetSheetData.Model, pet.EdgeColour, pet.TextColour);
                             }
                         }
                         else
                         {
-                            LabledLabel.Draw("Nickname:", pet.CustomName ?? string.Empty, WindowHandler.StretchingBar);
+                            LabledLabel.Draw(Loc.T("Nickname:"), pet.CustomName ?? string.Empty, WindowHandler.StretchingBar);
                         }
 
-                        LabledLabel.Draw("Pet:", pet.PetSheetData.BaseSingular, WindowHandler.StretchingBar);
-                        LabledLabel.Draw("ID:", pet.PetSheetData.Model.SkeletonId.ToString(), WindowHandler.StretchingBar);
+                        LabledLabel.Draw(Loc.T("Pet:"), pet.PetSheetData.BaseSingular, WindowHandler.StretchingBar);
+                        LabledLabel.Draw(Loc.T("ID:"), pet.PetSheetData.Model.SkeletonId.ToString(), WindowHandler.StretchingBar);
 
                         Listbox.End();
                     }
@@ -352,7 +352,7 @@ internal class PetListWindow : PetWindow
                     {
                         if (user.Entry.ContentID == UserList.LocalPlayer?.ContentID)
                         {
-                            if (LabledLabel.DrawButton("Username:", user.Entry.Name, WindowHandler.StretchingBar))
+                            if (LabledLabel.DrawButton(Loc.T("Username:"), user.Entry.Name, WindowHandler.StretchingBar))
                             {
                                 _ = DalamudServices.Framework.Run(() =>
                                 {
@@ -374,7 +374,7 @@ internal class PetListWindow : PetWindow
 
                             ImGuiStylePtr style = ImGui.GetStyle();
 
-                            if (LabledLabel.DrawButton("Username:", user.Entry.Name, new Vector2(ImGui.GetContentRegionAvail().X - (buttonSize * buttonCount) - ((style.ItemSpacing.X * (buttonCount + 1))), WindowHandler.BarHeight)))
+                            if (LabledLabel.DrawButton(Loc.T("Username:"), user.Entry.Name, new Vector2(ImGui.GetContentRegionAvail().X - (buttonSize * buttonCount) - ((style.ItemSpacing.X * (buttonCount + 1))), WindowHandler.BarHeight)))
                             {
                                 _ = DalamudServices.Framework.Run(() =>
                                 {
@@ -424,8 +424,8 @@ internal class PetListWindow : PetWindow
                             }
                         }
 
-                        LabledLabel.Draw("Homeworld:", user.Entry.HomeworldName, WindowHandler.StretchingBar);
-                        LabledLabel.Draw("Pet Count:", user.Entry.ActiveDatabase.Length.ToString(), WindowHandler.StretchingBar);
+                        LabledLabel.Draw(Loc.T("Homeworld:"), user.Entry.HomeworldName, WindowHandler.StretchingBar);
+                        LabledLabel.Draw(Loc.T("Pet Count:"), user.Entry.ActiveDatabase.Length.ToString(), WindowHandler.StretchingBar);
 
                         Listbox.End();
                     }

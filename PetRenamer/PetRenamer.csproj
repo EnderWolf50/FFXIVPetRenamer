@@ -25,4 +25,8 @@
      <PackageReference Include="HtmlAgilityPack" Version="1.11.71" />
    </ItemGroup>
 
+  <ItemGroup>
+    <EmbeddedResource Include="Localization\zh-TW.json" />
+  </ItemGroup>
+
 </Project>

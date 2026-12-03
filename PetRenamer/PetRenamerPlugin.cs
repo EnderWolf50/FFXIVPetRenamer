@@ -64,6 +64,8 @@ public sealed class PetRenamerPlugin : IDalamudPlugin
 
         DalamudServices             = DalamudServices.Create(dalamud, this)!;
 
+        Loc.Init(dalamud);
+
         PettableUserList            = new PettableUserList();
 
         PetServices                 = new PetServices(DalamudServices, PettableUserList);
@@ -117,5 +119,6 @@ public sealed class PetRenamerPlugin : IDalamudPlugin
         WindowHandler?.Dispose();
         SaveHandler.Dispose();
         PetServices?.Dispose();
+        Loc.Dispose();
     }
 }

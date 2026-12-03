@@ -32,7 +32,7 @@ internal static class ModeToggle
         DrawFor(in petWindow, PetWindowMode.Minion);
         if (ImGui.IsItemHovered(ImGuiHoveredFlags.AllowWhenDisabled))
         {
-            ImGui.SetTooltip("Minion Mode");
+            ImGui.SetTooltip(Loc.T("Minion Mode"));
         }
         ImGui.PopStyleColor(3);
 
@@ -44,7 +44,7 @@ internal static class ModeToggle
         DrawFor(in petWindow, PetWindowMode.BattlePet);
         if (ImGui.IsItemHovered(ImGuiHoveredFlags.AllowWhenDisabled))
         {
-            ImGui.SetTooltip("Battle Pet Mode");
+            ImGui.SetTooltip(Loc.T("Battle Pet Mode"));
         }
         ImGui.PopStyleColor(3);
 

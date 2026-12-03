@@ -1,0 +1,845 @@
+id	file	line	state	priority	en	terms	zh	note
+b146dd0f55	PetRenamer/Configuration.cs	96	log	-	Pet Nicknames will now attempt to save			
+45a4bc47eb	PetRenamer/Configuration.cs	110	log	-	Pet Nicknames failed to save. This is actually a bit of a problem :bceStare2: and I am sorry if this causes issues :c			
+b571d6d01b	PetRenamer/Configuration.cs	120	preserve	-	NEVER USE THIS VALUE!	Never Use=不使用#Addon:8525:0		developer note or Obsolete message, never drawn
+5097f9a654	PetRenamer/Configuration.cs	121	preserve	-	\nThe values from here onwards are obsolete, editing these will result in NOTHING			developer note or Obsolete message, never drawn
+d2c3c6a17e	PetRenamer/Configuration.cs	122	preserve	-	Old nickname Save System. Nowadays nicknames get saved per User			developer note or Obsolete message, never drawn
+0531b1dad6	PetRenamer/Configuration.cs	124	preserve	-	Old User Save System. Very innefficient.			developer note or Obsolete message, never drawn
+66dfe467d0	PetRenamer/Configuration.cs	126	preserve	-	Old User Save System. Very innefficient.			developer note or Obsolete message, never drawn
+e5ec96869d	PetRenamer/Configuration.cs	128	preserve	-	Old User Save System. Very innefficient. Please... OH PLEASE			developer note or Obsolete message, never drawn
+2ce2d4dec8	PetRenamer/Configuration.cs	130	preserve	-	Old User Save System. Very innefficient.			developer note or Obsolete message, never drawn
+a79335c650	PetRenamer/Configuration.cs	132	preserve	-	Pre Skeleton Type Update	skeleton=骨架#glossary		developer note or Obsolete message, never drawn
+e6044ed722	PetRenamer/GlobalSuppressions.cs	8	preserve	-	Style			developer note or Obsolete message, never drawn
+417f761608	PetRenamer/GlobalSuppressions.cs	8	preserve	-	IDE0090:Use 'new(...)'			developer note or Obsolete message, never drawn
+c7030c6619	PetRenamer/GlobalSuppressions.cs	8	preserve	-	Always fully type out the type			developer note or Obsolete message, never drawn
+2d6ee33ce6	PetRenamer/GlobalSuppressions.cs	9	preserve	-	Style			developer note or Obsolete message, never drawn
+8fec9879d8	PetRenamer/GlobalSuppressions.cs	9	preserve	-	IDE0028:Simplify collection initialization			developer note or Obsolete message, never drawn
+51831cd265	PetRenamer/GlobalSuppressions.cs	9	preserve	-	Prefer a fully typed out constructor. Only accepted for readability cases			developer note or Obsolete message, never drawn
+7a2c0c8bd4	PetRenamer/GlobalSuppressions.cs	10	preserve	-	Style			developer note or Obsolete message, never drawn
+e251c76520	PetRenamer/GlobalSuppressions.cs	10	preserve	-	IDE0301:Simplify collection initialization			developer note or Obsolete message, never drawn
+60c131383e	PetRenamer/GlobalSuppressions.cs	10	preserve	-	Prefer a fully typed out constructor. Only accepted for readability cases			developer note or Obsolete message, never drawn
+144ee74f17	PetRenamer/GlobalSuppressions.cs	11	preserve	-	Style			developer note or Obsolete message, never drawn
+224ad9a45d	PetRenamer/GlobalSuppressions.cs	11	preserve	-	IDE0290			developer note or Obsolete message, never drawn
+d0902aed14	PetRenamer/GlobalSuppressions.cs	11	preserve	-	No... completely unreadable :/			developer note or Obsolete message, never drawn
+5b8e9c4910	PetRenamer/Legacy/SerializableNameData.cs	9	preserve	-	Use SerializableNameDataV2 instead			developer note or Obsolete message, never drawn
+6e20be945d	PetRenamer/Legacy/SerializableNameDataV2.cs	10	preserve	-	Use SerializableNameDataV3 instead			developer note or Obsolete message, never drawn
+18ef61d743	PetRenamer/Legacy/SerializableNickname.cs	22	preserve	-	ID:{0},Name:{1}	ID=編號#Addon:1897:0		developer note or Obsolete message, never drawn
+1be17e3557	PetRenamer/Legacy/SerializableNickname.cs	24	preserve	-	{0}{1}{2}			
+32234e6a69	PetRenamer/Legacy/SerializableUser.cs	8	preserve	-	Use SerializableUserV5 instead			developer note or Obsolete message, never drawn
+cb5d46bfd1	PetRenamer/Legacy/SerializableUserV2.cs	8	preserve	-	Use SerializableUserV5 instead			developer note or Obsolete message, never drawn
+8205700a75	PetRenamer/Legacy/SerializableUserV2.cs	29	preserve	-	username:{0},ids:{1},names:{2},homeworld:{3}			developer note or Obsolete message, never drawn
+2fff609c9e	PetRenamer/Legacy/SerializableUserV3.cs	8	preserve	-	Use SerializableUserV5 instead			developer note or Obsolete message, never drawn
+c354e2f467	PetRenamer/Legacy/SerializableUserV4.cs	9	preserve	-	Use SerializableUserV5 instead			developer note or Obsolete message, never drawn
+3b2f09f6b8	PetRenamer/Legacy/SerializableUserV5.cs	9	preserve	-	Use SerializableUserV6 instead			developer note or Obsolete message, never drawn
+b35bf074c0	PetRenamer/PetNicknames/Chat/ChatElements/DebugChatCode.cs	21	preserve	-	{0}: 			
+6d91d1ee65	PetRenamer/PetNicknames/Chat/ChatElements/EmoteChatElement.cs	44	log	-	Sender User is NULL [{0}].			
+3f50f93a50	PetRenamer/PetNicknames/Chat/ChatElements/EmoteChatElement.cs	53	log	-	Target is NULL [{0}].			
+f35d7b231a	PetRenamer/PetNicknames/Chat/ChatElements/EmoteChatElement.cs	60	log	-	Target is NOT IPettablePet [{0}].			
+65c295e2ce	PetRenamer/PetNicknames/Chat/ChatElements/EmoteChatElement.cs	69	log	-	Target doesnt have an owner {0}.			
+40b4e5e095	PetRenamer/PetNicknames/Chat/ChatElements/EmoteChatElement.cs	76	log	-	Pet Owner is NOT an active user.			
+97d50504f5	PetRenamer/PetNicknames/Chat/ChatElements/EmoteChatElement.cs	85	log	-	Pet Owner is NOT an active user.			
+3015f0b21c	PetRenamer/PetNicknames/Chat/ChatElements/EmoteChatElement.cs	94	log	-	Pet Data is NULL.			
+a69aca0a5b	PetRenamer/PetNicknames/Chat/ChatElements/PetGlamourChat.cs	62	parser	-	Pet glamour settings			
+9eaf8968af	PetRenamer/PetNicknames/Chat/ChatElements/PetGlamourChat.cs	63	parser	-	ペットの見た目の設定状態			
+09e319f400	PetRenamer/PetNicknames/Chat/ChatElements/PetGlamourChat.cs	64	parser	-	Momentanes Aussehen deiner Familiare:			
+de5c95c360	PetRenamer/PetNicknames/Chat/ChatElements/PetGlamourChat.cs	65	parser	-	Apparences de vos familiers			
+579dccfeae	PetRenamer/PetNicknames/Chat/ChatElements/PetGlamourChat.cs	66	parser	-	目前的召喚獸外貌設定如下			
+c81723df97	PetRenamer/PetNicknames/Chat/ChatElements/PetGlamourChat.cs	70	parser	-	^The next (?<petname>.+) summoned will appear glamoured as (?<petname2>.+)\\.$			
+aa6517bbf0	PetRenamer/PetNicknames/Chat/ChatElements/PetGlamourChat.cs	71	parser	-	^次に召喚する「(?<petname>.+)」の姿を「(?<petname2>.+)」に変更しました\\。$			
+f23c7e9ed3	PetRenamer/PetNicknames/Chat/ChatElements/PetGlamourChat.cs	72	parser	-	^(?<petname>.+) wird nächstes Mal als (?<petname2>.+) erscheinen\\.$			
+c0a9cb47bf	PetRenamer/PetNicknames/Chat/ChatElements/PetGlamourChat.cs	73	parser	-	^(?<petname>.+) aura l'apparence de (?<petname2>.+) lors de sa prochaine invocation\\.$			
+563dd2dc1f	PetRenamer/PetNicknames/Chat/ChatElements/PetGlamourChat.cs	74	parser	-	^下一次召喚的(?<petname>.+)外貌變更為(?<petname2>.+)。$			
+d0f7f2d586	PetRenamer/PetNicknames/Chat/ChatElements/PetGlamourChat.cs	78	parser	-	^The next (?<petname>.+) summoned will appear unglamoured\\.$			
+c3a0ed1ce2	PetRenamer/PetNicknames/Chat/ChatElements/PetGlamourChat.cs	79	parser	-	^次に召喚する「(?<petname>.+)」の姿を元に戻しました\\。$			
+d5b10b9717	PetRenamer/PetNicknames/Chat/ChatElements/PetGlamourChat.cs	80	parser	-	^(?<petname>.+) wird nächstes Mal unverwandelt erscheinen\\.$			
+08722f0de1	PetRenamer/PetNicknames/Chat/ChatElements/PetGlamourChat.cs	81	parser	-	^(?<petname>.+) reprendra son apparence d'origine lors de sa prochaine invocation\\.$			
+931c3cab7a	PetRenamer/PetNicknames/Chat/ChatElements/PetGlamourChat.cs	82	parser	-	^下一次召喚的(?<petname>.+)外貌恢復為原樣。$			
+48829a0a41	PetRenamer/PetNicknames/Chat/ChatElements/PetGlamourChat.cs	87	parser	-	^(?<petname>.+)  (?<petname2>.+)			
+a31b43587d	PetRenamer/PetNicknames/Chat/ChatElements/PetGlamourChat.cs	163	parser	-	petname			regex group name
+8dae894dc5	PetRenamer/PetNicknames/Chat/ChatElements/PetGlamourChat.cs	164	parser	-	petname2			regex group name
+85dac5be42	PetRenamer/PetNicknames/Chat/ChatElements/PetGlamourChat.cs	185	parser	-	petname			regex group name
+6d6aaed63b	PetRenamer/PetNicknames/Commands/Commands/PetDevCommand.cs	17	preserve	-	/petdev			
+aa5924c6bb	PetRenamer/PetNicknames/Commands/Commands/PetDevCommand.cs	18	translate	P2	Opens the Pet Dev Window	!Pet=召喚獸#Addon:8588:0		debug UI, left English
+9a3e14f843	PetRenamer/PetNicknames/Commands/Commands/PetlistCommand.cs	13	preserve	-	/petlist			
+63f36ef65a	PetRenamer/PetNicknames/Commands/Commands/PetlistCommand.cs	14	preserve	-	Command.Petlist			
+7627f14ffd	PetRenamer/PetNicknames/Commands/Commands/PetnameCommand.cs	38	preserve	-	/petname			
+6748261584	PetRenamer/PetNicknames/Commands/Commands/PetnameCommand.cs	39	preserve	-	Command.Petname			
+c373ce9327	PetRenamer/PetNicknames/Commands/Commands/PetnameCommand.cs	42	parser	-	[custom]			command argument token
+d0d3497535	PetRenamer/PetNicknames/Commands/Commands/PetnameCommand.cs	55	preserve	-	 			
+0b90154792	PetRenamer/PetNicknames/Commands/Commands/PetnameCommand.cs	88	translate	P0	'{0}' is invalid syntax. Use: set|clear|help		「{0}」的語法無效。請使用：set|clear|help	chat error printed by ChatGui.PrintError at PetnameCommand.cs:78
+ccc6cc28cc	PetRenamer/PetNicknames/Commands/Commands/PetnameCommand.cs	100	translate	P0	"'{0}' is invalid syntax. Use: target|minion|pet|""PETNAME""|""0000"""		"「{0}」的語法無效。請使用：target|minion|pet|""PETNAME""|""0000"""	chat error printed by ChatGui.PrintError at PetnameCommand.cs:78
+7e7bbcc24b	PetRenamer/PetNicknames/Commands/Commands/PetnameCommand.cs	321	translate	P0	You didn't provide a valid argument.		你沒有提供有效的參數。	chat error printed by ChatGui.PrintError at PetnameCommand.cs:78
+9340b23c2b	PetRenamer/PetNicknames/Commands/Commands/PetnameCommand.cs	326	translate	P0	You didn't provide a valid argument.		你沒有提供有效的參數。	chat error printed by ChatGui.PrintError at PetnameCommand.cs:78
+2d7b9722e8	PetRenamer/PetNicknames/Commands/Commands/PetnameCommand.cs	335	translate	P0	"'{0}' is invalid syntax. Use: clear|null|keep|waive|""NAME""|<xxx,xxx,xxx>"		"「{0}」的語法無效。請使用：clear|null|keep|waive|""NAME""|<xxx,xxx,xxx>"	chat error printed by ChatGui.PrintError at PetnameCommand.cs:78
+3ef982b636	PetRenamer/PetNicknames/Commands/Commands/PetnameCommand.cs	348	preserve	-	set			
+fe4b496b1e	PetRenamer/PetNicknames/Commands/Commands/PetnameCommand.cs	349	preserve	-	clear			
+1a3cae8665	PetRenamer/PetNicknames/Commands/Commands/PetnameCommand.cs	350	preserve	-	help			
+82092fcac0	PetRenamer/PetNicknames/Commands/Commands/PetnameCommand.cs	362	parser	-	minion			
+3bd1f4ee0e	PetRenamer/PetNicknames/Commands/Commands/PetnameCommand.cs	363	parser	-	pet			
+f46a612ffe	PetRenamer/PetNicknames/Commands/Commands/PetnameCommand.cs	364	parser	-	target			
+47c8c3d69d	PetRenamer/PetNicknames/Commands/Commands/PetnameCommand.cs	379	parser	-	keep			command argument token
+4a7ac4a872	PetRenamer/PetNicknames/Commands/Commands/PetnameCommand.cs	384	parser	-	clear			
+627cc52ca5	PetRenamer/PetNicknames/Commands/Commands/PetnameCommand.cs	385	parser	-	null			
+b6ec6df4a1	PetRenamer/PetNicknames/Commands/Commands/PetnameCommand.cs	386	parser	-	keep			
+a3b7ca726d	PetRenamer/PetNicknames/Commands/Commands/PetnameCommand.cs	387	parser	-	waive			
+c6d4c86dd2	PetRenamer/PetNicknames/Commands/Commands/PetnameCommand.cs	396	translate	P0	Pet Rename Help: \n	!Pet=召喚獸#Addon:8588:0	寵物改名說明：\n	
+c6ac4b4934	PetRenamer/PetNicknames/Commands/Commands/PetnameCommand.cs	397	preserve	-	\n			
+9f638534b4	PetRenamer/PetNicknames/Commands/Commands/PetnameCommand.cs	398	translate	P0	A Pet Rename command is build as follows:\n	!Pet=召喚獸#Addon:8588:0	寵物改名指令的組成如下：\n	
+7760035c4b	PetRenamer/PetNicknames/Commands/Commands/PetnameCommand.cs	399	translate	P0	    /petname [action] [target selector]\n		    /petname [動作] [目標選擇器]\n	
+2a24e89eae	PetRenamer/PetNicknames/Commands/Commands/PetnameCommand.cs	400	translate	P0	    /petname [action] [target selector] [nickname]\n		    /petname [動作] [目標選擇器] [暱稱]\n	
+e9148c016c	PetRenamer/PetNicknames/Commands/Commands/PetnameCommand.cs	401	translate	P0	    /petname [action] [target selector] [nickname] [edge colour]\n		    /petname [動作] [目標選擇器] [暱稱] [邊緣顏色]\n	
+8f49609fd7	PetRenamer/PetNicknames/Commands/Commands/PetnameCommand.cs	402	translate	P0	    /petname [action] [target selector] [nickname] [edge colour] [text colour]\n		    /petname [動作] [目標選擇器] [暱稱] [邊緣顏色] [文字顏色]\n	
+e0c20f7a35	PetRenamer/PetNicknames/Commands/Commands/PetnameCommand.cs	403	preserve	-	\n			
+f49aaeca7a	PetRenamer/PetNicknames/Commands/Commands/PetnameCommand.cs	404	translate	P0	"Example command: /petname set ""Hedgehoglet"" ""George""\n"	Hedgehoglet=小刺蝟#Companion:330:0	"範例指令：/petname set ""小刺蝟"" ""George""\n"	
+d91cd0e8b9	PetRenamer/PetNicknames/Commands/Commands/PetnameCommand.cs	405	translate	P0	"Or: /petname clear ""Hedgehoglet""\n"	Hedgehoglet=小刺蝟#Companion:330:0	"或：/petname clear ""小刺蝟""\n"	
+0a60acd408	PetRenamer/PetNicknames/Commands/Commands/PetnameCommand.cs	406	translate	P0	"Or: /petname set minion ""George"" <100, 100, 100>\n"		"或：/petname set minion ""George"" <100, 100, 100>\n"	
+04abeee04c	PetRenamer/PetNicknames/Commands/Commands/PetnameCommand.cs	407	translate	P0	"Or: /petname set target ""George"" keep <255, 255, 255>\n"		"或：/petname set target ""George"" keep <255, 255, 255>\n"	
+03be5ed9d9	PetRenamer/PetNicknames/Commands/Commands/PetnameCommand.cs	408	translate	P0	"Or: /petname set 2442 ""George"" clear keep\n"		"或：/petname set 2442 ""George"" clear keep\n"	
+1db4b420c8	PetRenamer/PetNicknames/Commands/Commands/PetnameCommand.cs	409	preserve	-	\n			
+a09ed7b913	PetRenamer/PetNicknames/Commands/Commands/PetnameCommand.cs	410	translate	P0	[action]\n		[動作]\n	
+b02ba683bf	PetRenamer/PetNicknames/Commands/Commands/PetnameCommand.cs	411	preserve	-	    set\n			command argument token
+96ebe06532	PetRenamer/PetNicknames/Commands/Commands/PetnameCommand.cs	412	translate	P0	        Specifies that you want to set the nickname to a new nickname.\n		        指定要將暱稱設為新的暱稱。\n	
+d49cfa6ae0	PetRenamer/PetNicknames/Commands/Commands/PetnameCommand.cs	413	preserve	-	    clear\n			command argument token
+52af2dc444	PetRenamer/PetNicknames/Commands/Commands/PetnameCommand.cs	414	translate	P0	        Clears the nickname of the specified target.\n		        清除指定目標的暱稱。\n	
+314d97947b	PetRenamer/PetNicknames/Commands/Commands/PetnameCommand.cs	415	preserve	-	    help\n			command argument token
+d82a6d5498	PetRenamer/PetNicknames/Commands/Commands/PetnameCommand.cs	416	translate	P0	        Displays help information.\n		        顯示說明資訊。\n	
+de6c4eb34f	PetRenamer/PetNicknames/Commands/Commands/PetnameCommand.cs	417	preserve	-	\n			
+d59c17458d	PetRenamer/PetNicknames/Commands/Commands/PetnameCommand.cs	418	translate	P0	[target selector]\n		[目標選擇器]\n	
+038e9fa01d	PetRenamer/PetNicknames/Commands/Commands/PetnameCommand.cs	419	translate	P0	"    ""PET_NAME""\n"		"    ""寵物名稱""\n"	
+cfc8a573b2	PetRenamer/PetNicknames/Commands/Commands/PetnameCommand.cs	420	translate	P0	        Type the name of the pet (this is NOT case sensitive, but IS client language sensitive).\n		        輸入寵物的名稱（不分大小寫，但會依客戶端語言而異）。\n	
+c3b844717a	PetRenamer/PetNicknames/Commands/Commands/PetnameCommand.cs	421	preserve	-	    0000\n			command argument token
+21c69b12ca	PetRenamer/PetNicknames/Commands/Commands/PetnameCommand.cs	422	translate	P0	        The ID of a minion or battle pet. These can be found in the /petlist or in the games build in sheets. (Battle pets require the - marker)\n	!ID=編號#Addon:1897:0;!Battle=戰鬥#Addon:663:0	        寵物或召喚獸的 ID。可在 /petlist 或遊戲內建的資料表中找到。（召喚獸需要 - 標記）\n	
+31ccdaf310	PetRenamer/PetNicknames/Commands/Commands/PetnameCommand.cs	423	preserve	-	    minion\n			command argument token
+8cf29d333a	PetRenamer/PetNicknames/Commands/Commands/PetnameCommand.cs	424	translate	P0	        Your currently used minion.\n		        你目前使用的寵物。\n	
+5f40fdeb1c	PetRenamer/PetNicknames/Commands/Commands/PetnameCommand.cs	425	preserve	-	    pet\n			command argument token
+fec8cf087a	PetRenamer/PetNicknames/Commands/Commands/PetnameCommand.cs	426	translate	P0	        Your currently used pet (Think Carbuncle, Faerie, Esteem).\n	!Esteem=貢獻度#Addon:12561:0;Esteem=英雄的掠影#BNpcName:4269:0;Carbuncle=卡邦庫爾#BNpcName:10261:0	        你目前使用的召喚獸（如卡邦庫爾、小仙女、英雄的掠影）。\n	
+1ffc4d482c	PetRenamer/PetNicknames/Commands/Commands/PetnameCommand.cs	427	preserve	-	    target\n			command argument token
+f66e8aaab3	PetRenamer/PetNicknames/Commands/Commands/PetnameCommand.cs	428	translate	P0	        Your current target (Note you can only nickname your OWN pets and minions).\n		        你目前的目標（注意：只能為你自己的召喚獸與寵物取暱稱）。\n	
+9adfaf6ab5	PetRenamer/PetNicknames/Commands/Commands/PetnameCommand.cs	429	preserve	-	\n			
+d182ddb3c6	PetRenamer/PetNicknames/Commands/Commands/PetnameCommand.cs	430	translate	P0	[nickname]\n		[暱稱]\n	
+434ebef3d2	PetRenamer/PetNicknames/Commands/Commands/PetnameCommand.cs	431	translate	P0	"    ""NICKNAME""\n"		"    ""暱稱""\n"	
+e9a88909e8	PetRenamer/PetNicknames/Commands/Commands/PetnameCommand.cs	432	translate	P0	        The new nickname the pet will adopt.\n		        寵物要採用的新暱稱。\n	
+dffad4f7ac	PetRenamer/PetNicknames/Commands/Commands/PetnameCommand.cs	433	preserve	-	    clear\n			command argument token
+55033649f3	PetRenamer/PetNicknames/Commands/Commands/PetnameCommand.cs	434	translate	P0	        Clears the nickname of the specified target.\n		        清除指定目標的暱稱。\n	
+3f6eee8bef	PetRenamer/PetNicknames/Commands/Commands/PetnameCommand.cs	435	preserve	-	    null\n			command argument token
+f1502ec57c	PetRenamer/PetNicknames/Commands/Commands/PetnameCommand.cs	436	translate	P0	        Clears the nickname of the specified target.\n		        清除指定目標的暱稱。\n	
+938a21a0b4	PetRenamer/PetNicknames/Commands/Commands/PetnameCommand.cs	437	preserve	-	    keep\n			command argument token
+0fb0470e2b	PetRenamer/PetNicknames/Commands/Commands/PetnameCommand.cs	438	translate	P0	        Keeps the nickname of the specified target.\n		        保留指定目標的暱稱。\n	
+5b873d9719	PetRenamer/PetNicknames/Commands/Commands/PetnameCommand.cs	439	preserve	-	    waive\n			command argument token
+9c4ea7fa26	PetRenamer/PetNicknames/Commands/Commands/PetnameCommand.cs	440	translate	P0	        Keeps the nickname of the specified target.\n		        保留指定目標的暱稱。\n	
+37e4442639	PetRenamer/PetNicknames/Commands/Commands/PetnameCommand.cs	441	preserve	-	\n			
+7192e91ccc	PetRenamer/PetNicknames/Commands/Commands/PetnameCommand.cs	442	translate	P0	[edge colour]\n		[邊緣顏色]\n	
+be72ea250d	PetRenamer/PetNicknames/Commands/Commands/PetnameCommand.cs	443	preserve	-	    <R, G, B>\n			command argument token
+4316a9e494	PetRenamer/PetNicknames/Commands/Commands/PetnameCommand.cs	444	translate	P0	        The new edge colour the pet will adopt.\n		        寵物要採用的新邊緣顏色。\n	
+5e0ceeed8e	PetRenamer/PetNicknames/Commands/Commands/PetnameCommand.cs	445	preserve	-	    clear\n			command argument token
+7f02e281ec	PetRenamer/PetNicknames/Commands/Commands/PetnameCommand.cs	446	translate	P0	        Clears the edge colour of the specified target.\n		        清除指定目標的邊緣顏色。\n	
+f8e5a00ab5	PetRenamer/PetNicknames/Commands/Commands/PetnameCommand.cs	447	preserve	-	    null\n			command argument token
+17992c73ca	PetRenamer/PetNicknames/Commands/Commands/PetnameCommand.cs	448	translate	P0	        Clears the edge colour of the specified target.\n		        清除指定目標的邊緣顏色。\n	
+c072f70016	PetRenamer/PetNicknames/Commands/Commands/PetnameCommand.cs	449	preserve	-	    keep\n			command argument token
+2b4fd35da3	PetRenamer/PetNicknames/Commands/Commands/PetnameCommand.cs	450	translate	P0	        Keeps the edge colour of the specified target.\n		        保留指定目標的邊緣顏色。\n	
+0a5a7dba29	PetRenamer/PetNicknames/Commands/Commands/PetnameCommand.cs	451	preserve	-	    waive\n			command argument token
+e0247173a0	PetRenamer/PetNicknames/Commands/Commands/PetnameCommand.cs	452	translate	P0	        Keeps the edge colour of the specified target.\n		        保留指定目標的邊緣顏色。\n	
+64b00ec642	PetRenamer/PetNicknames/Commands/Commands/PetnameCommand.cs	453	preserve	-	\n			
+eb3140b01d	PetRenamer/PetNicknames/Commands/Commands/PetnameCommand.cs	454	translate	P0	[text colour]\n		[文字顏色]\n	
+2c68ebc0c2	PetRenamer/PetNicknames/Commands/Commands/PetnameCommand.cs	455	preserve	-	    <R, G, B>\n			command argument token
+5c8de3adda	PetRenamer/PetNicknames/Commands/Commands/PetnameCommand.cs	456	translate	P0	        The new text colour the pet will adopt.\n		        寵物要採用的新文字顏色。\n	
+8a10267932	PetRenamer/PetNicknames/Commands/Commands/PetnameCommand.cs	457	preserve	-	    clear\n			command argument token
+8464f225bf	PetRenamer/PetNicknames/Commands/Commands/PetnameCommand.cs	458	translate	P0	        Clears the text colour of the specified target.\n		        清除指定目標的文字顏色。\n	
+5e593c4bc7	PetRenamer/PetNicknames/Commands/Commands/PetnameCommand.cs	459	preserve	-	    null\n			command argument token
+0dc96a2516	PetRenamer/PetNicknames/Commands/Commands/PetnameCommand.cs	460	translate	P0	        Clears the text colour of the specified target.\n		        清除指定目標的文字顏色。\n	
+f03308ff99	PetRenamer/PetNicknames/Commands/Commands/PetnameCommand.cs	461	preserve	-	    keep\n			command argument token
+8693d0c7c9	PetRenamer/PetNicknames/Commands/Commands/PetnameCommand.cs	462	translate	P0	        Keeps the text colour of the specified target.\n		        保留指定目標的文字顏色。\n	
+650dcb8f05	PetRenamer/PetNicknames/Commands/Commands/PetnameCommand.cs	463	preserve	-	    waive\n			command argument token
+4c63ebc821	PetRenamer/PetNicknames/Commands/Commands/PetnameCommand.cs	464	translate	P0	        Keeps the text colour of the specified target.\n		        保留指定目標的文字顏色。\n	
+711198270a	PetRenamer/PetNicknames/Commands/Commands/PetnameCommand.cs	485	parser	-	""""			
+883d35f97c	PetRenamer/PetNicknames/Commands/Commands/PetnameCommand.cs	485	parser	-				
+517772de80	PetRenamer/PetNicknames/Commands/Commands/PetnameCommand.cs	491	parser	-	"""[^""]*""|<[^>]*>|-?\\d+"			
+ff433faf84	PetRenamer/PetNicknames/Commands/Commands/PetnameCommand.cs	503	translate	P0	"Missing arguments. Use ""/petname help"" for more information."		"缺少參數。請使用 ""/petname help"" 取得更多資訊。"	chat error printed by ChatGui.PrintError at PetnameCommand.cs:78
+2c28a6a517	PetRenamer/PetNicknames/Commands/Commands/PetnameCommand.cs	509	translate	P0	Target could not be found.		找不到目標。	chat error printed by ChatGui.PrintError at PetnameCommand.cs:78
+5d53f65570	PetRenamer/PetNicknames/Commands/Commands/PetnameCommand.cs	515	translate	P0	Local player could not be found.		找不到本機玩家。	chat error printed by ChatGui.PrintError at PetnameCommand.cs:78
+ed87aca4ce	PetRenamer/PetNicknames/Commands/Commands/PetnameCommand.cs	521	translate	P0	An unknown error occurred whilst parsing this command.		解析此指令時發生未知錯誤。	chat error printed by ChatGui.PrintError at PetnameCommand.cs:78
+d06e9474ad	PetRenamer/PetNicknames/Commands/Commands/PetnameCommand.cs	525	parser	-	keep			command argument token
+5752b3128f	PetRenamer/PetNicknames/Commands/Commands/PetsettingsCommand.cs	13	preserve	-	/petsettings			
+55d6f7f089	PetRenamer/PetNicknames/Commands/Commands/PetsettingsCommand.cs	14	preserve	-	Command.PetSettings			
+5e72a0e561	PetRenamer/PetNicknames/Commands/Commands/PetsharingCommand.cs	13	preserve	-	/petsharing			
+861023420c	PetRenamer/PetNicknames/Commands/Commands/PetsharingCommand.cs	14	preserve	-	Command.PetSharing			
+b6cd47e8cc	PetRenamer/PetNicknames/ContextMenus/ContextMenuElements/MJIMinionNotebookContextMenu.cs	10	preserve	-	MJIMinionNoteBook			
+bbd94d303a	PetRenamer/PetNicknames/ContextMenus/ContextMenuElements/MinionNoteBookContextMenu.cs	14	preserve	-	MinionNoteBook			
+de19b86416	PetRenamer/PetNicknames/ContextMenus/ContextMenuHandler.cs	70	preserve	-	ContextMenu.Rename			
+87fa5a9d53	PetRenamer/PetNicknames/Hooking/HookElements/ActionMenuHook.cs	19	preserve	-	ActionMenu			
+15e30aee9a	PetRenamer/PetNicknames/Hooking/HookElements/ActionMenuHook.cs	20	preserve	-	ActionMenu			
+2c8dfa0c77	PetRenamer/PetNicknames/Hooking/HookElements/ActionMenuHook.cs	21	preserve	-	ActionMenu			
+3d6092d6d2	PetRenamer/PetNicknames/Hooking/HookElements/ActionMenuHook.cs	22	preserve	-	ActionMenuReplaceList			
+72a8d25db5	PetRenamer/PetNicknames/Hooking/HookElements/ActionMenuHook.cs	23	preserve	-	ActionMenuActionSetting			
+d1b675bf0c	PetRenamer/PetNicknames/Hooking/HookElements/ActionTooltipHook.cs	26	internal-id	-	Tooltip			addon name
+d5899ad9af	PetRenamer/PetNicknames/Hooking/HookElements/ActionTooltipHook.cs	29	preserve	-	ActionDetail			
+68195f2b5d	PetRenamer/PetNicknames/Hooking/HookElements/FlyTextHook.cs	18	preserve	-	E8 ?? ?? ?? ?? E9 ?? ?? ?? ?? B9 9E 64 00 00			
+9f0b8f153a	PetRenamer/PetNicknames/Hooking/HookElements/FlyTextHook.cs	21	preserve	-	E8 ?? ?? ?? ?? 45 38 7E 25			
+51af6895d0	PetRenamer/PetNicknames/Hooking/HookElements/IslandHook.cs	45	parser	-	Travel to your island\\?			
+55dd173bf4	PetRenamer/PetNicknames/Hooking/HookElements/IslandHook.cs	46	parser	-	あなたの島へ向かいますか？			
+8f64d1c823	PetRenamer/PetNicknames/Hooking/HookElements/IslandHook.cs	47	parser	-	Zu deiner Insel fahren\\?			
+d1c8ed23e2	PetRenamer/PetNicknames/Hooking/HookElements/IslandHook.cs	48	parser	-	Voulez-vous aller sur votre île \\?			
+cbcb37fa4a	PetRenamer/PetNicknames/Hooking/HookElements/IslandHook.cs	49	parser	-	要前往你的小島嗎？			
+bac9843bee	PetRenamer/PetNicknames/Hooking/HookElements/IslandHook.cs	51	parser	-	^Travel to (?<firstname>\\w+) (?<lastname>\\w+)'s island\\?$			
+44822bc458	PetRenamer/PetNicknames/Hooking/HookElements/IslandHook.cs	52	parser	-	^(?<firstname>\\w+)\\s(?<lastname>\\w+)\\s+の島へ移動します。よろしいですか？$			
+4e435e2376	PetRenamer/PetNicknames/Hooking/HookElements/IslandHook.cs	53	parser	-	^Zur Insel von (?<firstname>\\w+) (?<lastname>\\w+) übersetzen\\?$			
+2a6aee5b0d	PetRenamer/PetNicknames/Hooking/HookElements/IslandHook.cs	54	parser	-	^Voulez-vous visitez l'île de (?<firstname>\\w+) (?<lastname>\\w+) \\?$			
+bcc724f5a1	PetRenamer/PetNicknames/Hooking/HookElements/IslandHook.cs	55	parser	-	^確定要前往(?<firstname>\\w+)\\s(?<lastname>\\w+)的小島嗎？$			
+72fc02e256	PetRenamer/PetNicknames/Hooking/HookElements/IslandHook.cs	85	preserve	-	SelectYesno			
+ce9aa1e427	PetRenamer/PetNicknames/Hooking/HookElements/IslandHook.cs	117	translate	P0	Pet Nicknames was unable to resolve the owner of this island. Please rejoin this island.	!Pet=召喚獸#Addon:8588:0	Pet Nicknames 無法解析這座小島的擁有者。請重新進入這座小島。	
+aeae6b9d06	PetRenamer/PetNicknames/Hooking/HookElements/IslandHook.cs	173	parser	-	firstname			regex group name
+e203e19bd4	PetRenamer/PetNicknames/Hooking/HookElements/IslandHook.cs	174	parser	-	lastname			regex group name
+0a63ae6adb	PetRenamer/PetNicknames/Hooking/HookElements/IslandHook.cs	180	preserve	-	{0} {1}			
+79ccc87d3e	PetRenamer/PetNicknames/Hooking/HookElements/IslandHook.cs	186	log	-	Visiting For: 			
+efe3db0a22	PetRenamer/PetNicknames/Hooking/HookElements/IslandHook.cs	186	log	-	, at Homeworld: 			
+f4e2f43108	PetRenamer/PetNicknames/Hooking/HookElements/MapHook.cs	38	preserve	-	_NaviMap			
+a317652b26	PetRenamer/PetNicknames/Hooking/HookElements/MapHook.cs	39	preserve	-	AreaMap			
+cfb63b9e95	PetRenamer/PetNicknames/Hooking/HookElements/MapTooltipHook.cs	25	preserve	-	AreaMap			
+87e3a11844	PetRenamer/PetNicknames/Hooking/HookElements/MapTooltipHook.cs	26	preserve	-	_NaviMap			
+2280be8f3b	PetRenamer/PetNicknames/Hooking/HookElements/MapTooltipHook.cs	32	internal-id	-	Tooltip			addon name
+c6be8edb4d	PetRenamer/PetNicknames/Hooking/HookElements/NamePlateHook.cs	24	preserve	-	40 53 55 57 41 56 48 81 EC ?? ?? ?? ?? 48 8B 84 24			
+a45f687c76	PetRenamer/PetNicknames/Hooking/HookElements/NamePlateHook.cs	27	preserve	-	48 89 5C 24 ?? 48 89 6C 24 ?? 48 89 74 24 ?? 4C 89 44 24 ?? 57 41 54 41 55 41 56 41 57 48 83 EC 20 48 8B 7C 24			
+57ff0dbb68	PetRenamer/PetNicknames/Hooking/HookElements/NamePlateHook.cs	47	preserve	-	NamePlate			
+18d370062e	PetRenamer/PetNicknames/Hooking/HookElements/PartyHook.cs	29	preserve	-	_PartyList			
+c823019377	PetRenamer/PetNicknames/Hooking/HookElements/PartyHook.cs	30	preserve	-	_PartyList			
+507e25d782	PetRenamer/PetNicknames/Hooking/HookElements/PartyHook.cs	42	preserve	-	_PartyList			
+d7d915dcbc	PetRenamer/PetNicknames/Hooking/HookElements/TargetBarHook.cs	26	preserve	-	_TargetInfo			
+3fb36c48c8	PetRenamer/PetNicknames/Hooking/HookElements/TargetBarHook.cs	27	preserve	-	_TargetInfo			
+9cd190bf6b	PetRenamer/PetNicknames/Hooking/HookElements/TargetBarHook.cs	28	preserve	-	_TargetInfoMainTarget			
+c55511c699	PetRenamer/PetNicknames/Hooking/HookElements/TargetBarHook.cs	29	preserve	-	_TargetInfoMainTarget			
+4bbcb844a3	PetRenamer/PetNicknames/Hooking/HookElements/TargetBarHook.cs	30	preserve	-	_FocusTargetInfo			
+ea888d9266	PetRenamer/PetNicknames/Hooking/HookElements/TargetBarHook.cs	32	preserve	-	_TargetInfo			
+31ed9992c5	PetRenamer/PetNicknames/Hooking/HookElements/TargetBarHook.cs	33	preserve	-	_TargetInfoCastBar			
+568dd3b486	PetRenamer/PetNicknames/Hooking/HookElements/TargetBarHook.cs	34	preserve	-	_FocusTargetInfo			
+4a3223856e	PetRenamer/PetNicknames/Hooking/HookElements/TargetBarHook.cs	36	preserve	-	_CastBar			
+95663f4046	PetRenamer/PetNicknames/Hooking/HookElements/TargetBarHook.cs	38	preserve	-	MinionNoteBook			
+fa67c8f3be	PetRenamer/PetNicknames/Hooking/HookElements/TargetBarHook.cs	39	preserve	-	MJIMinionNoteBook			
+6c48ae4c25	PetRenamer/PetNicknames/Hooking/HookElements/TargetBarHook.cs	40	preserve	-	LovmPaletteEdit			
+b671a97da2	PetRenamer/PetNicknames/Hooking/HookElements/TargetBarHook.cs	41	preserve	-	LovmActionDetail			
+a28efd1e06	PetRenamer/PetNicknames/Hooking/HookElements/TargetBarHook.cs	42	internal-id	-	YKWNote			addon name or compile-time DEBUG attribute
+4a5d09f8f0	PetRenamer/PetNicknames/Hooking/HookElements/TargetBarHook.cs	45	internal-id	-	DEBUG			addon name or compile-time DEBUG attribute
+dfc504f347	PetRenamer/PetNicknames/Hooking/HookElements/TargetBarHook.cs	46	preserve	-				
+2648095f14	PetRenamer/PetNicknames/Hooking/HookElements/TargetBarHook.cs	50	log	-	{0} just got the target: NULL.			
+744557272f	PetRenamer/PetNicknames/Hooking/HookElements/TargetBarHook.cs	57	log	-	{0} just got the target: {1}.			
+978476ce2f	PetRenamer/PetNicknames/Hooking/HookElements/TargetBarHook.cs	61	log	-	{0} just got the target: {1}.			
+6f9d1ee915	PetRenamer/PetNicknames/Hooking/HookElements/TargetBarHook.cs	103	log	-	Received target status changed. Hooks will be refreshed.			
+0ca752a31e	PetRenamer/PetNicknames/Hooking/HookTypes/SimpleTextHook.cs	19	preserve	-				
+81859fa66a	PetRenamer/PetNicknames/Hooking/HookTypes/SimpleTextHook.cs	20	preserve	-				
+14b20abb94	PetRenamer/PetNicknames/IPC/IpcProvider.cs	23	preserve	-	PetRenamer.			
+a4e5930fa5	PetRenamer/PetNicknames/IPC/IpcProvider.cs	28	preserve	-	[unprepared]			initial value of the IPC payload cache, not drawn
+a1a88f6db3	PetRenamer/PetNicknames/IPC/IpcProvider.cs	99	preserve	-	{0}OnReady			
+a6f48ddf26	PetRenamer/PetNicknames/IPC/IpcProvider.cs	100	preserve	-	{0}OnDisposing			
+501320f991	PetRenamer/PetNicknames/IPC/IpcProvider.cs	101	preserve	-	{0}OnPlayerDataChanged			
+2b320a9897	PetRenamer/PetNicknames/IPC/IpcProvider.cs	104	preserve	-	{0}ApiVersion			
+5fb069d6b8	PetRenamer/PetNicknames/IPC/IpcProvider.cs	105	preserve	-	{0}IsEnabled			
+a74ba379f1	PetRenamer/PetNicknames/IPC/IpcProvider.cs	106	preserve	-	{0}GetPlayerData			
+688fff3c59	PetRenamer/PetNicknames/IPC/IpcProvider.cs	109	preserve	-	{0}SetPlayerData			
+c5b54ab81b	PetRenamer/PetNicknames/IPC/IpcProvider.cs	110	preserve	-	{0}ClearPlayerData			
+3c7d917c1d	PetRenamer/PetNicknames/IPC/IpcProvider.cs	189	log	-	Error in Set Player Data			
+727c647642	PetRenamer/PetNicknames/IPC/IpcProvider.cs	214	log	-	Error in clear IPC			
+1315602796	PetRenamer/PetNicknames/IPC/IpcProvider.cs	248	log	-	An error occurred when notifying ready.			
+f842dfb797	PetRenamer/PetNicknames/IPC/IpcProvider.cs	260	log	-	An error occurred when disposing.			
+b28b2d3437	PetRenamer/PetNicknames/IPC/IpcProvider.cs	293	preserve	-				
+8f2b8b26de	PetRenamer/PetNicknames/IPC/PenumbraIPC.cs	20	preserve	-	PetNicknames			
+21b69f2162	PetRenamer/PetNicknames/IPC/PenumbraIPC.cs	21	external-schema	-	Version			Penumbra PCP JSON key
+c28851f68a	PetRenamer/PetNicknames/IPC/PenumbraIPC.cs	22	external-schema	-	Data			Penumbra PCP JSON key
+a73464e2c8	PetRenamer/PetNicknames/IPC/PenumbraIPC.cs	41	preserve	-	Penumbra.ParsingPcp			
+51c7d1c14b	PetRenamer/PetNicknames/IPC/PenumbraIPC.cs	42	preserve	-	Penumbra.CreatingPcp			
+3563a2612f	PetRenamer/PetNicknames/IPC/PenumbraIPC.cs	46	log	-	Pet Nicknames was unable to find Penumbra Subscribers			
+16c15f613e	PetRenamer/PetNicknames/IPC/PenumbraIPC.cs	62	log	-	Pet Nicknames is parsing PCP data for: 			
+2bd7c41fb8	PetRenamer/PetNicknames/IPC/PenumbraIPC.cs	62	log	-	, 			
+e5b7bfecd2	PetRenamer/PetNicknames/IPC/PenumbraIPC.cs	66	log	-	Settings disallow adding Pet Nicknames data from a PCP file.			
+7136a3b317	PetRenamer/PetNicknames/IPC/PenumbraIPC.cs	71	external-schema	-	Actor			Penumbra PCP JSON key
+27ed3f30e3	PetRenamer/PetNicknames/IPC/PenumbraIPC.cs	73	log	-	Actor is not a valid JObject. I assume the JsonObject is invalid.			
+d2cf96a6c0	PetRenamer/PetNicknames/IPC/PenumbraIPC.cs	80	log	-	{0} is not a valid JObject. I assume the JsonObject is invalid.			
+46080d897e	PetRenamer/PetNicknames/IPC/PenumbraIPC.cs	89	log	-	versionToken is null.			
+0646959d9d	PetRenamer/PetNicknames/IPC/PenumbraIPC.cs	96	log	-	Version is equal to: {0}			
+414ec9f62b	PetRenamer/PetNicknames/IPC/PenumbraIPC.cs	100	log	-	{0} is NOT supported by your current install of Pet Nicknames.			
+5088cfaed3	PetRenamer/PetNicknames/IPC/PenumbraIPC.cs	109	log	-	dataToken is null.			
+9b5d053fdf	PetRenamer/PetNicknames/IPC/PenumbraIPC.cs	118	log	-	The acquired data is empty.			
+890f95da17	PetRenamer/PetNicknames/IPC/PenumbraIPC.cs	123	log	-	Pet Nicknames is about to parse the Data object.			
+d8ec7614ea	PetRenamer/PetNicknames/IPC/PenumbraIPC.cs	127	log	-	Pet Nicknames is about to apply the parsed data.			
+f0aa068ed5	PetRenamer/PetNicknames/IPC/PenumbraIPC.cs	133	log	-	Applying the parsed data has failed.			
+7898f3bb97	PetRenamer/PetNicknames/IPC/PenumbraIPC.cs	138	log	-	Pet Nicknames has successfully imported data from the PCP file.			
+d8d2ef91e3	PetRenamer/PetNicknames/IPC/PenumbraIPC.cs	143	log	-	Pet Nicknames is adding data to PCP for: 			
+360012f44c	PetRenamer/PetNicknames/IPC/PenumbraIPC.cs	147	log	-	You can only add your own data to a PCP file.			
+fc8bee9d94	PetRenamer/PetNicknames/IPC/PenumbraIPC.cs	154	log	-	Settings disallow adding Pet Nicknames to the PCP file.			
+9bfb221b73	PetRenamer/PetNicknames/IPC/PenumbraIPC.cs	159	external-schema	-	Actor			Penumbra PCP JSON key
+7907e12863	PetRenamer/PetNicknames/IPC/PenumbraIPC.cs	161	log	-	Actor is not a valid JObject. I assume the JsonObject is invalid.			
+a100ddd2ca	PetRenamer/PetNicknames/IPC/PenumbraIPC.cs	170	log	-	Pet Nicknames would be writing nothing to the PCP file, so it aborted early.			
+43a8de54c0	PetRenamer/PetNicknames/IPC/PenumbraIPC.cs	181	log	-	Pet Nicknames has successfully added data to the PCP JsonObject.			
+39ca96b694	PetRenamer/PetNicknames/IPC/SharingDictionary.cs	24	preserve	-	PetRenamer.GameObjectRenameDict			
+9a94e23c98	PetRenamer/PetNicknames/IPC/SharingDictionary.cs	28	log	-	Error in Rename Dict Creation			
+a0e0c81490	PetRenamer/PetNicknames/IPC/SharingDictionary.cs	46	preserve	-	PetRenamer.GameObjectRenameDict			
+ef8b34cf3b	PetRenamer/PetNicknames/ImageDatabase/Workers/ImageDownloader.cs	76	log	-	Response is Null for: 			
+39be2956e3	PetRenamer/PetNicknames/ImageDatabase/Workers/ImageDownloader.cs	76	log	-	 at: 			
+06b22cbb13	PetRenamer/PetNicknames/ImageDatabase/Workers/ImageDownloader.cs	136	log	-	Texture couldnt load			
+c80c1da7c1	PetRenamer/PetNicknames/ImageDatabase/Workers/ImageDownloader.cs	142	log	-	Wrap null			
+911f7f575e	PetRenamer/PetNicknames/ImageDatabase/Workers/ImageDownloader.cs	154	preserve	-	PetNicknames_{0}_{1}.jpg			
+50f5a993fe	PetRenamer/PetNicknames/Lodestone/LodestoneNetworker.cs	70	preserve	-	https://na.finalfantasyxiv.com/lodestone/character/?q={0}&worldname={1}			
+076d2afd5e	PetRenamer/PetNicknames/Lodestone/LodestoneNetworker.cs	70	parser	-	 			
+96ce79a56d	PetRenamer/PetNicknames/Lodestone/LodestoneNetworker.cs	70	parser	-	+			
+f6f712754a	PetRenamer/PetNicknames/Lodestone/LodestoneNetworker.cs	107	log	-	Response not found.			
+47604126a3	PetRenamer/PetNicknames/Lodestone/LodestoneNetworker.cs	114	log	-	Response is null.			
+e7b920249b	PetRenamer/PetNicknames/Lodestone/LodestoneNetworker.cs	153	preserve	-	ldst__window			
+3b1ecea66f	PetRenamer/PetNicknames/Lodestone/LodestoneNetworker.cs	157	log	-	List Node is not found in HTML document.			
+5989cb059b	PetRenamer/PetNicknames/Lodestone/LodestoneNetworker.cs	160	parser	-	entry			HTML selector
+e7e82ddc35	PetRenamer/PetNicknames/Lodestone/LodestoneNetworker.cs	164	log	-	Entry Node is not found in HTML document.			
+ed2d294775	PetRenamer/PetNicknames/Lodestone/LodestoneNetworker.cs	175	log	-	Search Data unable to be made: 			
+2b60fe5762	PetRenamer/PetNicknames/Lodestone/LodestoneNetworker.cs	184	log	-	Search Data unable to be made: 			
+3de1f3dfa2	PetRenamer/PetNicknames/Lodestone/Structs/LodestoneSearchData.cs	12	log	-	Name: {0}\nHome World: {1}\nLodestone ID: {2}\nImage URL: {3}	Home World=原始 World#Addon:4728:0;Home World=按原始 World排序#Addon:10954:0;ID=編號#Addon:1897:0		debug ToString, never drawn
+55a33eedcf	PetRenamer/PetNicknames/Lodestone/Structs/LodestoneSearchData.cs	36	preserve	-	entry__link			
+62a8ece504	PetRenamer/PetNicknames/Lodestone/Structs/LodestoneSearchData.cs	36	parser	-	href			HTML attribute
+613a6f1bb4	PetRenamer/PetNicknames/Lodestone/Structs/LodestoneSearchData.cs	36	preserve	-				
+c986737028	PetRenamer/PetNicknames/Lodestone/Structs/LodestoneSearchData.cs	37	preserve	-	entry__chara__face			
+c620d62894	PetRenamer/PetNicknames/Lodestone/Structs/LodestoneSearchData.cs	42	parser	-	src			HTML attribute
+e5367065a3	PetRenamer/PetNicknames/Lodestone/Structs/LodestoneSearchData.cs	42	preserve	-				
+6fc11978d6	PetRenamer/PetNicknames/Lodestone/Structs/LodestoneSearchData.cs	45	preserve	-	entry__name			
+ad84492119	PetRenamer/PetNicknames/Lodestone/Structs/LodestoneSearchData.cs	46	preserve	-	entry__world			
+002d57d23c	PetRenamer/PetNicknames/PettableDatabase/PettableDataBaseEntry.cs	20	preserve	-				
+b9f0008903	PetRenamer/PetNicknames/PettableDatabase/PettableDataBaseEntry.cs	22	preserve	-				
+a9d024286e	PetRenamer/PetNicknames/PettableDatabase/PettableDataBaseEntry.cs	92	preserve	-	...			
+fab35b5419	PetRenamer/PetNicknames/PettableDatabase/PettableDatabase.cs	110	preserve	-	[UNKNOWN]			default name of an unknown user, stored in the database
+754fc8d90f	PetRenamer/PetNicknames/PettableDatabase/PettableNameDatabase.cs	233	parser	-	\\b(?:(?:https?|ftp):\\/\\/)?(?:(?:[a-z0-9\\-]+\\.)+[a-z]{2,}|localhost)(?::\\d{1,5})?(?:\\/[^\\s]*)?\\b			
+4019e7928b	PetRenamer/PetNicknames/PettableUsers/BasePettablePet.cs	48	log	-	Just created a new pet at Address: {0}, Index: {1}, Name: {2}, and the ObjectID: {3}			
+b01fbbb3ef	PetRenamer/PetNicknames/PettableUsers/BasePettablePet.cs	66	log	-	Just removed the Pet: {0}, Address: {1}, Index: {2}, and the ObjectID: {3}			
+c49c9eea23	PetRenamer/PetNicknames/PettableUsers/PettableUser.cs	84	log	-	Just created a new user: {0}@{1}, Address: {2}, ContentID: {3}			
+29e9d83c74	PetRenamer/PetNicknames/PettableUsers/PettableUser.cs	172	log	-	Added the pet: {0}, Index: {1}, Name: {2}, and the ObjectID: {3} to the user: {4}@{5}, Address: {6}, ContentID: {7}			
+dbc6a44e3c	PetRenamer/PetNicknames/PettableUsers/PettableUser.cs	286	log	-	Just removed the user: {0}@{1}, Address: {2}, ContentID: {3}			
+429a2071cd	PetRenamer/PetNicknames/PluginConstants.cs	9	preserve	-	Pet Nicknames	Pet=召喚獸#Addon:8588:0		plugin name (also the WindowSystem namespace)
+13707d7098	PetRenamer/PetNicknames/PluginConstants.cs	42	preserve	-	I stopped using classes in 1.4			Obsolete attribute message
+b7d482c9fc	PetRenamer/PetNicknames/PluginConstants.cs	45	preserve	-	I stopped using classes in 1.4			Obsolete attribute message
+19f357f393	PetRenamer/PetNicknames/PluginConstants.cs	48	preserve	-	I stopped using classes in 1.4			Obsolete attribute message
+0277b1f189	PetRenamer/PetNicknames/PluginConstants.cs	51	preserve	-	I stopped using classes in 1.4			Obsolete attribute message
+691963f88b	PetRenamer/PetNicknames/Services/ServiceWrappers/PetLogWrapper.cs	26	log	-	{0}			
+19457fa038	PetRenamer/PetNicknames/Services/ServiceWrappers/PetLogWrapper.cs	30	log	-	{0} : {1}			
+87135a9cc4	PetRenamer/PetNicknames/Services/ServiceWrappers/PetLogWrapper.cs	34	log	-	{0}			
+411f4af2c3	PetRenamer/PetNicknames/Services/ServiceWrappers/PetLogWrapper.cs	38	log	-	{0}			
+7a56aa3f70	PetRenamer/PetNicknames/Services/ServiceWrappers/PetLogWrapper.cs	42	log	-	{0}			
+a9de6ccdaa	PetRenamer/PetNicknames/Services/ServiceWrappers/PetLogWrapper.cs	46	log	-	{0}			
+626250abf0	PetRenamer/PetNicknames/Services/ServiceWrappers/PetLogWrapper.cs	50	log	-	{0}			
+52bce59717	PetRenamer/PetNicknames/Services/ServiceWrappers/SheetsWrapper.cs	664	game-data	-	Carbuncle			pet name list matched against game text
+cfa68389a9	PetRenamer/PetNicknames/Services/ServiceWrappers/SheetsWrapper.cs	664	game-data	-	Garuda-Egi	Garuda-Egi=迦樓羅-艾基#BNpcName:1404:0		pet name list matched against game text
+4913fb270e	PetRenamer/PetNicknames/Services/ServiceWrappers/SheetsWrapper.cs	664	game-data	-	Titan-Egi	Titan-Egi=泰坦-艾基#BNpcName:1403:0		pet name list matched against game text
+46563d1f34	PetRenamer/PetNicknames/Services/ServiceWrappers/SheetsWrapper.cs	664	game-data	-	Ifrit-Egi	Ifrit-Egi=伊弗利特-艾基#BNpcName:1402:0		pet name list matched against game text
+4b89f24f9e	PetRenamer/PetNicknames/Services/ServiceWrappers/SheetsWrapper.cs	664	game-data	-	Eos			pet name list matched against game text
+fbbf6566da	PetRenamer/PetNicknames/Services/ServiceWrappers/SheetsWrapper.cs	665	game-data	-	Karfunkel			pet name list matched against game text
+ba0dd6a34a	PetRenamer/PetNicknames/Services/ServiceWrappers/SheetsWrapper.cs	665	game-data	-	Garuda-Egi	Garuda-Egi=迦樓羅-艾基#BNpcName:1404:0		pet name list matched against game text
+0a38472af3	PetRenamer/PetNicknames/Services/ServiceWrappers/SheetsWrapper.cs	665	game-data	-	Titan-Egi	Titan-Egi=泰坦-艾基#BNpcName:1403:0		pet name list matched against game text
+5f15aef3b6	PetRenamer/PetNicknames/Services/ServiceWrappers/SheetsWrapper.cs	665	game-data	-	Ifrit-Egi	Ifrit-Egi=伊弗利特-艾基#BNpcName:1402:0		pet name list matched against game text
+0cab9cfee1	PetRenamer/PetNicknames/Services/ServiceWrappers/SheetsWrapper.cs	665	game-data	-	Eos			pet name list matched against game text
+8cb6822a8f	PetRenamer/PetNicknames/Services/ServiceWrappers/SheetsWrapper.cs	666	game-data	-	Carbuncle			pet name list matched against game text
+9d99dd622c	PetRenamer/PetNicknames/Services/ServiceWrappers/SheetsWrapper.cs	666	game-data	-	Garuda-Egi	Garuda-Egi=迦樓羅-艾基#BNpcName:1404:0		pet name list matched against game text
+63842e4782	PetRenamer/PetNicknames/Services/ServiceWrappers/SheetsWrapper.cs	666	game-data	-	Titan-Egi	Titan-Egi=泰坦-艾基#BNpcName:1403:0		pet name list matched against game text
+4f69403f57	PetRenamer/PetNicknames/Services/ServiceWrappers/SheetsWrapper.cs	666	game-data	-	Ifrit-Egi	Ifrit-Egi=伊弗利特-艾基#BNpcName:1402:0		pet name list matched against game text
+ebf1679093	PetRenamer/PetNicknames/Services/ServiceWrappers/SheetsWrapper.cs	666	game-data	-	Eos			pet name list matched against game text
+7db3653410	PetRenamer/PetNicknames/Services/ServiceWrappers/SheetsWrapper.cs	667	game-data	-	カーバンクル			pet name list matched against game text
+2506dfd83b	PetRenamer/PetNicknames/Services/ServiceWrappers/SheetsWrapper.cs	667	game-data	-	ガルーダ・エギ			pet name list matched against game text
+2b45c59935	PetRenamer/PetNicknames/Services/ServiceWrappers/SheetsWrapper.cs	667	game-data	-	タイタン・エギ			pet name list matched against game text
+6264443478	PetRenamer/PetNicknames/Services/ServiceWrappers/SheetsWrapper.cs	667	game-data	-	イフリート・エギ			pet name list matched against game text
+73a7db64ca	PetRenamer/PetNicknames/Services/ServiceWrappers/SheetsWrapper.cs	667	game-data	-	フェアリー・エオス			pet name list matched against game text
+cc4b4e0556	PetRenamer/PetNicknames/Services/ServiceWrappers/SheetsWrapper.cs	668	game-data	-	卡邦庫爾			pet name list matched against game text
+dc0f49de6f	PetRenamer/PetNicknames/Services/ServiceWrappers/SheetsWrapper.cs	668	game-data	-	迦樓羅-艾基			pet name list matched against game text
+3f8f33735d	PetRenamer/PetNicknames/Services/ServiceWrappers/SheetsWrapper.cs	668	game-data	-	泰坦-艾基			pet name list matched against game text
+74b2d2e019	PetRenamer/PetNicknames/Services/ServiceWrappers/SheetsWrapper.cs	668	game-data	-	伊弗利特-艾基			pet name list matched against game text
+2c7adb3c43	PetRenamer/PetNicknames/Services/ServiceWrappers/SheetsWrapper.cs	668	game-data	-	朝日小仙女			pet name list matched against game text
+b377b6d875	PetRenamer/PetNicknames/Services/ServiceWrappers/SheetsWrapper.cs	670	game-data	-	Classes have been obsolete since 1.4			pet name list matched against game text
+4f3e5f47f5	PetRenamer/PetNicknames/Services/ServiceWrappers/StringHelperWrapper.cs	45	parser	-	null			
+018fd79369	PetRenamer/PetNicknames/Services/ServiceWrappers/StringHelperWrapper.cs	55	preserve	-	<			
+5d0d7795cc	PetRenamer/PetNicknames/Services/ServiceWrappers/StringHelperWrapper.cs	55	preserve	-	>			
+f1264455f6	PetRenamer/PetNicknames/Services/ServiceWrappers/StringHelperWrapper.cs	183	parser	-	[			
+35031abd7e	PetRenamer/PetNicknames/Services/ServiceWrappers/StringHelperWrapper.cs	183	parser	-	^\\[			
+e13d2a63a1	PetRenamer/PetNicknames/Services/ServiceWrappers/StringHelperWrapper.cs	183	parser	-	]			
+4bd24ef7e0	PetRenamer/PetNicknames/Services/ServiceWrappers/StringHelperWrapper.cs	183	parser	-	^\\]\\			
+637763276c	PetRenamer/PetNicknames/Services/ServiceWrappers/StringHelperWrapper.cs	189	preserve	-	\\b			
+37e46bd3e0	PetRenamer/PetNicknames/Services/ServiceWrappers/StringHelperWrapper.cs	189	preserve	-	\\b			
+972f66a653	PetRenamer/PetNicknames/Services/ServiceWrappers/StringHelperWrapper.cs	195	parser	-	(\\{0}+)			
+723a48d6f2	PetRenamer/PetNicknames/Services/ServiceWrappers/StringHelperWrapper.cs	235	parser	-	サモン・			game text matcher
+0b4acedf8d	PetRenamer/PetNicknames/Services/ServiceWrappers/StringHelperWrapper.cs	236	parser	-	Summon 	Summon=召喚#Addon:4963:0		game text matcher
+9b1d891c50	PetRenamer/PetNicknames/Services/ServiceWrappers/StringHelperWrapper.cs	237	parser	-	Invocation 			game text matcher
+86e5543525	PetRenamer/PetNicknames/Services/ServiceWrappers/StringHelperWrapper.cs	238	parser	-	-Beschwörung			game text matcher
+1be5ef2024	PetRenamer/PetNicknames/Services/ServiceWrappers/StringHelperWrapper.cs	244	parser	-	カーバンクル・			game text matcher
+dc0e616f36	PetRenamer/PetNicknames/Services/ServiceWrappers/StringHelperWrapper.cs	245	parser	-	・エギ			game text matcher
+b0e19936e9	PetRenamer/PetNicknames/Services/ServiceWrappers/StringHelperWrapper.cs	246	parser	-	-Egi			game text matcher
+3176644954	PetRenamer/PetNicknames/Services/ServiceWrappers/StringHelperWrapper.cs	247	parser	-	 Carbuncle			game text matcher
+79f7da3d54	PetRenamer/PetNicknames/Services/ServiceWrappers/StringHelperWrapper.cs	248	parser	-	Carbuncle 			game text matcher
+c92d38de35	PetRenamer/PetNicknames/Services/ServiceWrappers/StringHelperWrapper.cs	249	parser	-	-Karfunkel			game text matcher
+c604c7153a	PetRenamer/PetNicknames/Services/ServiceWrappers/StringHelperWrapper.cs	253	preserve	-	G			
+9199af5cd1	PetRenamer/PetNicknames/Services/ServiceWrappers/StringHelperWrapper.cs	253	parser	-	null			game text matcher
+63642e6d40	PetRenamer/PetNicknames/Services/ServiceWrappers/Structs/PetSheetData.cs	76	preserve	-	s			
+8d6f3ed3d4	PetRenamer/PetNicknames/Services/ServiceWrappers/Structs/PetSheetData.cs	77	preserve	-	s			
+0769545295	PetRenamer/PetNicknames/Services/ServiceWrappers/Structs/PetSheetData.cs	124	preserve	-	[p]			
+da87c46bd9	PetRenamer/PetNicknames/Services/ServiceWrappers/Structs/PetSheetData.cs	125	preserve	-	[a]			
+596eeef33a	PetRenamer/PetNicknames/Services/ServiceWrappers/Structs/PetSheetData.cs	130	parser	-	er			game text matcher
+1e189b3e25	PetRenamer/PetNicknames/Services/ServiceWrappers/Structs/PetSheetData.cs	130	preserve	-	e			
+d47890f857	PetRenamer/PetNicknames/Services/ServiceWrappers/Structs/PetSheetData.cs	130	parser	-	es			game text matcher
+0e8ad5e2ec	PetRenamer/PetNicknames/Services/ServiceWrappers/Structs/PetSheetData.cs	130	internal-id	-	en			
+e3ac5d469d	PetRenamer/PetNicknames/Services/ServiceWrappers/Structs/PetSheetData.cs	131	parser	-	the 			game text matcher
+d2257d1f95	PetRenamer/PetNicknames/Services/ServiceWrappers/Structs/PetSheetData.cs	132	parser	-	den 			game text matcher
+c063f2b636	PetRenamer/PetNicknames/Services/ServiceWrappers/Structs/PetSheetData.cs	132	parser	-	des 			game text matcher
+7836241908	PetRenamer/PetNicknames/Services/ServiceWrappers/Structs/PetSheetData.cs	132	parser	-	dem 			game text matcher
+fe561a72bc	PetRenamer/PetNicknames/Services/ServiceWrappers/Structs/PetSheetData.cs	132	parser	-	die 			game text matcher
+51f527dc8c	PetRenamer/PetNicknames/Services/ServiceWrappers/Structs/PetSheetData.cs	132	parser	-	der 			game text matcher
+660bc51ced	PetRenamer/PetNicknames/Services/ServiceWrappers/Structs/PetSheetData.cs	132	parser	-	das 			game text matcher
+ea7f6efff5	PetRenamer/PetNicknames/Services/ServiceWrappers/Structs/PetSheetData.cs	133	parser	-	le 			game text matcher
+39dbf71430	PetRenamer/PetNicknames/Services/ServiceWrappers/Structs/PetSheetData.cs	133	parser	-	la 			game text matcher
+bd67d3f1c7	PetRenamer/PetNicknames/Services/ServiceWrappers/Structs/PetSheetData.cs	133	preserve	-	l'			
+cfa7926667	PetRenamer/PetNicknames/Services/ServiceWrappers/TargetManagerWrapper.cs	122	log	-	Target status changed. Callbacks will be invoked			
+90d929884a	PetRenamer/PetNicknames/TranslatorSystem/Translator.cs	15	preserve	-	...			punctuation, nothing to translate
+c1d3e1a2bc	PetRenamer/PetNicknames/TranslatorSystem/Translator.cs	15	preserve	-	...			punctuation, nothing to translate
+2d757cb87e	PetRenamer/PetNicknames/TranslatorSystem/Translator.cs	16	preserve	-	Name			dictionary key
+420598db54	PetRenamer/PetNicknames/TranslatorSystem/Translator.cs	16	translate	P1	Username		玩家名稱	wrapped at use: TranslatorSystem/Translator.cs:174
+3196de4d7b	PetRenamer/PetNicknames/TranslatorSystem/Translator.cs	17	preserve	-	Homeworld			dictionary key
+e3d8e2c2d6	PetRenamer/PetNicknames/TranslatorSystem/Translator.cs	17	translate	P1	Homeworld		原始伺服器	wrapped at use: TranslatorSystem/Translator.cs:174
+b90d8bd12f	PetRenamer/PetNicknames/TranslatorSystem/Translator.cs	18	preserve	-	Petcount			dictionary key
+b9e0f3bfe1	PetRenamer/PetNicknames/TranslatorSystem/Translator.cs	18	translate	P1	Nicknames		暱稱	wrapped at use: TranslatorSystem/Translator.cs:174
+75c8f01038	PetRenamer/PetNicknames/TranslatorSystem/Translator.cs	19	preserve	-	Search			dictionary key
+0cf0b7e902	PetRenamer/PetNicknames/TranslatorSystem/Translator.cs	19	translate	P1	Search		搜尋	wrapped at use: TranslatorSystem/Translator.cs:174
+6a4369c7cb	PetRenamer/PetNicknames/TranslatorSystem/Translator.cs	20	preserve	-	DateTime.Unkown			dictionary key
+5cffb153f2	PetRenamer/PetNicknames/TranslatorSystem/Translator.cs	20	translate	P1	Date Unknown		日期未知	wrapped at use: TranslatorSystem/Translator.cs:174
+03415bc83f	PetRenamer/PetNicknames/TranslatorSystem/Translator.cs	21	preserve	-	Version.Unkown			dictionary key
+12e5665ca3	PetRenamer/PetNicknames/TranslatorSystem/Translator.cs	21	translate	P1	Version Unknown		版本未知	wrapped at use: TranslatorSystem/Translator.cs:174
+c43110a58f	PetRenamer/PetNicknames/TranslatorSystem/Translator.cs	22	preserve	-	ContextMenu.Rename			dictionary key
+28bb6e9b89	PetRenamer/PetNicknames/TranslatorSystem/Translator.cs	22	translate	P1	Give Nickname	Nickname=暱稱#Addon:15207:0	取暱稱	wrapped at use: TranslatorSystem/Translator.cs:174
+630c301196	PetRenamer/PetNicknames/TranslatorSystem/Translator.cs	23	preserve	-	PetRenameNode.Species			dictionary key
+b7757f08a3	PetRenamer/PetNicknames/TranslatorSystem/Translator.cs	23	translate	P1	Minion	Minion=寵物#Addon:8303:0	寵物	wrapped at use: TranslatorSystem/Translator.cs:174
+adf7c0f863	PetRenamer/PetNicknames/TranslatorSystem/Translator.cs	24	preserve	-	PetRenameNode.Species2			dictionary key
+2277e50b34	PetRenamer/PetNicknames/TranslatorSystem/Translator.cs	24	translate	P1	Battle Pet	!Battle=戰鬥#Addon:663:0;Pet=召喚獸#Addon:8588:0	召喚獸	wrapped at use: TranslatorSystem/Translator.cs:174
+52f7701d55	PetRenamer/PetNicknames/TranslatorSystem/Translator.cs	25	preserve	-	PetRenameNode.Race			dictionary key
+97ccabe795	PetRenamer/PetNicknames/TranslatorSystem/Translator.cs	25	translate	P1	Type		類型	wrapped at use: TranslatorSystem/Translator.cs:174
+d79c9356ed	PetRenamer/PetNicknames/TranslatorSystem/Translator.cs	26	preserve	-	PetRenameNode.Behaviour			dictionary key
+4e4227b4d5	PetRenamer/PetNicknames/TranslatorSystem/Translator.cs	26	translate	P1	Behaviour	Behaviour=行動方式#Addon:8316:0	行動方式	wrapped at use: TranslatorSystem/Translator.cs:174
+d987f38492	PetRenamer/PetNicknames/TranslatorSystem/Translator.cs	27	preserve	-	PetRenameNode.Nickname			dictionary key
+383d20d185	PetRenamer/PetNicknames/TranslatorSystem/Translator.cs	27	translate	P1	Nickname	Nickname=暱稱#Addon:15207:0	暱稱	wrapped at use: TranslatorSystem/Translator.cs:174
+82765867a0	PetRenamer/PetNicknames/TranslatorSystem/Translator.cs	28	preserve	-	PetRenameNode.Edit			dictionary key
+8a84f791fe	PetRenamer/PetNicknames/TranslatorSystem/Translator.cs	28	translate	P1	Edit		編輯	wrapped at use: TranslatorSystem/Translator.cs:174
+14d3273bf4	PetRenamer/PetNicknames/TranslatorSystem/Translator.cs	29	preserve	-	PetRenameNode.Clear			dictionary key
+6bb1be13a3	PetRenamer/PetNicknames/TranslatorSystem/Translator.cs	29	translate	P1	Clear		清除	wrapped at use: TranslatorSystem/Translator.cs:174
+337cd14310	PetRenamer/PetNicknames/TranslatorSystem/Translator.cs	30	preserve	-	PetRenameNode.Save			dictionary key
+fd5cabfa08	PetRenamer/PetNicknames/TranslatorSystem/Translator.cs	30	translate	P1	Save		保存	wrapped at use: TranslatorSystem/Translator.cs:174
+833dcde35e	PetRenamer/PetNicknames/TranslatorSystem/Translator.cs	31	preserve	-	PetRenameNode.Cancel			dictionary key
+e3a96e88a2	PetRenamer/PetNicknames/TranslatorSystem/Translator.cs	31	translate	P1	Cancel		取消	wrapped at use: TranslatorSystem/Translator.cs:174
+4b9c32e56d	PetRenamer/PetNicknames/TranslatorSystem/Translator.cs	32	preserve	-	PetRenameNode.PleaseSummonWarningLabel			dictionary key
+fd7202ce87	PetRenamer/PetNicknames/TranslatorSystem/Translator.cs	32	translate	P1	Warning		警告	wrapped at use: TranslatorSystem/Translator.cs:174
+b0e5869795	PetRenamer/PetNicknames/TranslatorSystem/Translator.cs	33	preserve	-	PetRenameNode.PleaseSummonWarning			dictionary key
+3c0fef1f59	PetRenamer/PetNicknames/TranslatorSystem/Translator.cs	33	translate	P1	Please summon a pet		請召喚寵物	wrapped at use: TranslatorSystem/Translator.cs:174
+bfc583905a	PetRenamer/PetNicknames/TranslatorSystem/Translator.cs	34	preserve	-	WindowHandler.Title			dictionary key
+b803e9b307	PetRenamer/PetNicknames/TranslatorSystem/Translator.cs	34	translate	P0	Pet Passport	!Pet=召喚獸#Addon:8588:0	寵物護照	wrapped at use: TranslatorSystem/Translator.cs:174
+e5ba029b3a	PetRenamer/PetNicknames/TranslatorSystem/Translator.cs	35	preserve	-	PetList.Title			dictionary key
+4912bc35b9	PetRenamer/PetNicknames/TranslatorSystem/Translator.cs	35	translate	P1	Pet List	!Pet=召喚獸#Addon:8588:0	寵物列表	wrapped at use: TranslatorSystem/Translator.cs:174
+062c82ad91	PetRenamer/PetNicknames/TranslatorSystem/Translator.cs	36	preserve	-	PetList.Navigation			dictionary key
+b4c72a3beb	PetRenamer/PetNicknames/TranslatorSystem/Translator.cs	36	translate	P1	Navigation		導覽	wrapped at use: TranslatorSystem/Translator.cs:174
+8eb8bc04ff	PetRenamer/PetNicknames/TranslatorSystem/Translator.cs	37	preserve	-	PetList.UserList			dictionary key
+9d84514851	PetRenamer/PetNicknames/TranslatorSystem/Translator.cs	37	translate	P1	User List		玩家列表	wrapped at use: TranslatorSystem/Translator.cs:174
+04bbc8166e	PetRenamer/PetNicknames/TranslatorSystem/Translator.cs	38	preserve	-	PetList.MyList			dictionary key
+55d7eea3f0	PetRenamer/PetNicknames/TranslatorSystem/Translator.cs	38	translate	P1	My List		我的列表	wrapped at use: TranslatorSystem/Translator.cs:174
+0fcdf76598	PetRenamer/PetNicknames/TranslatorSystem/Translator.cs	39	preserve	-	PetList.Sharing			dictionary key
+3636a433f4	PetRenamer/PetNicknames/TranslatorSystem/Translator.cs	39	translate	P1	Sharing	!Sharing=共用#Addon:7741:0	分享	wrapped at use: TranslatorSystem/Translator.cs:174
+40ce922e5b	PetRenamer/PetNicknames/TranslatorSystem/Translator.cs	40	preserve	-	PetListWindow.ListHeaderPersonalMinion			dictionary key
+59a6bbd86f	PetRenamer/PetNicknames/TranslatorSystem/Translator.cs	40	translate	P1	Your Minions	Minions=寵物指令#Addon:4902:0;Minions=寵物#Addon:7595:0	你的寵物	wrapped at use: TranslatorSystem/Translator.cs:174
+5c2401005b	PetRenamer/PetNicknames/TranslatorSystem/Translator.cs	41	preserve	-	PetListWindow.ListHeaderPersonalBattlePet			dictionary key
+5dcd505039	PetRenamer/PetNicknames/TranslatorSystem/Translator.cs	41	translate	P1	Your Battle Pets	!Battle=戰鬥#Addon:663:0;!Pets=召喚指令#Addon:4906:0;!Pets=自己的召喚獸#Addon:7702:0	你的召喚獸	wrapped at use: TranslatorSystem/Translator.cs:174
+8c1010ed06	PetRenamer/PetNicknames/TranslatorSystem/Translator.cs	42	preserve	-	PetListWindow.ListHeaderOtherMinion			dictionary key
+baab047256	PetRenamer/PetNicknames/TranslatorSystem/Translator.cs	42	translate	P1	{0}'s Minions	Minions=寵物指令#Addon:4902:0;Minions=寵物#Addon:7595:0	{0} 的寵物	wrapped at use: TranslatorSystem/Translator.cs:174
+110cf3faf6	PetRenamer/PetNicknames/TranslatorSystem/Translator.cs	43	preserve	-	PetListWindow.ListHeaderOtherBattlePet			dictionary key
+f75f331c98	PetRenamer/PetNicknames/TranslatorSystem/Translator.cs	43	translate	P1	{0}'s Battle Pets	!Battle=戰鬥#Addon:663:0;!Pets=召喚指令#Addon:4906:0;!Pets=自己的召喚獸#Addon:7702:0	{0} 的召喚獸	wrapped at use: TranslatorSystem/Translator.cs:174
+3b8ec40afb	PetRenamer/PetNicknames/TranslatorSystem/Translator.cs	44	preserve	-	ClearButton.Label			dictionary key
+e1eb167e94	PetRenamer/PetNicknames/TranslatorSystem/Translator.cs	44	translate	P1	"Hold ""Left Ctrl"" + ""Left Shift"" to delete an entry."	Hold=按住#Addon:7793:0;Hold=保留#Addon:8136:0	按住「左 Ctrl」+「左 Shift」以刪除項目。	wrapped at use: TranslatorSystem/Translator.cs:174
+6bf2e7ed2f	PetRenamer/PetNicknames/TranslatorSystem/Translator.cs	45	preserve	-	ClearButton.ColourLabel			dictionary key
+3deb3b48ef	PetRenamer/PetNicknames/TranslatorSystem/Translator.cs	45	translate	P1	"Hold ""Left Ctrl"" + ""Left Shift"" to clear the colour."	Hold=按住#Addon:7793:0;Hold=保留#Addon:8136:0	按住「左 Ctrl」+「左 Shift」以清除顏色。	wrapped at use: TranslatorSystem/Translator.cs:174
+d06ea30d75	PetRenamer/PetNicknames/TranslatorSystem/Translator.cs	46	preserve	-	UserListElement.WarningClear			dictionary key
+ef2e0cf3fb	PetRenamer/PetNicknames/TranslatorSystem/Translator.cs	46	translate	P1	You cannot clear yourself.		你無法清除自己。	wrapped at use: TranslatorSystem/Translator.cs:174
+f2c9f5ddd7	PetRenamer/PetNicknames/TranslatorSystem/Translator.cs	47	preserve	-	UserListElement.WarningIPC			dictionary key
+83878fd2db	PetRenamer/PetNicknames/TranslatorSystem/Translator.cs	47	translate	P1	This user is temporarily added via an\nexternal plugin and will not be saved.	plugin=插件#glossary	此玩家是透過外部插件\n暫時加入，不會被儲存。	wrapped at use: TranslatorSystem/Translator.cs:174
+3cff00c218	PetRenamer/PetNicknames/TranslatorSystem/Translator.cs	48	preserve	-	UserListElement.WarningOldUser			dictionary key
+ffe4fab9c9	PetRenamer/PetNicknames/TranslatorSystem/Translator.cs	48	translate	P1	This user is from your old save file.\nPlease meet them in game so it can update.		此玩家來自你的舊存檔。\n請在遊戲中遇見該玩家，以便更新。	wrapped at use: TranslatorSystem/Translator.cs:174
+dd81b03830	PetRenamer/PetNicknames/TranslatorSystem/Translator.cs	49	preserve	-	PVPWarning			dictionary key
+2196f9cab4	PetRenamer/PetNicknames/TranslatorSystem/Translator.cs	49	translate	P1	Pet Nicknames is disabled in PVP zones excluding the Wolves'Den Pier.	!Pet=召喚獸#Addon:8588:0;Wolves' Den Pier=狼獄停船場#PlaceName:358:0	Pet Nicknames 在 PvP 區域中會停用，狼獄停船場除外。	wrapped at use: TranslatorSystem/Translator.cs:174
+c93de23e15	PetRenamer/PetNicknames/TranslatorSystem/Translator.cs	51	preserve	-	ShareWindow.Export			dictionary key
+08c9bde795	PetRenamer/PetNicknames/TranslatorSystem/Translator.cs	51	translate	P0	Export to Clipboard		匯出到剪貼簿	wrapped at use: TranslatorSystem/Translator.cs:174
+8c2cc99869	PetRenamer/PetNicknames/TranslatorSystem/Translator.cs	52	preserve	-	ShareWindow.Import			dictionary key
+eae2dc0146	PetRenamer/PetNicknames/TranslatorSystem/Translator.cs	52	translate	P0	Import from Clipboard		從剪貼簿匯入	wrapped at use: TranslatorSystem/Translator.cs:174
+bde993359f	PetRenamer/PetNicknames/TranslatorSystem/Translator.cs	53	preserve	-	ShareWindow.ExportError			dictionary key
+3f0e471c4b	PetRenamer/PetNicknames/TranslatorSystem/Translator.cs	53	translate	P0	No data available.\nYou need to log in to a character to export your data.		沒有可用的資料。\n你必須登入角色才能匯出資料。	wrapped at use: TranslatorSystem/Translator.cs:174
+5f1a249c53	PetRenamer/PetNicknames/TranslatorSystem/Translator.cs	54	preserve	-	ShareWindow.ExportSuccess			dictionary key
+e8b2cb1c14	PetRenamer/PetNicknames/TranslatorSystem/Translator.cs	54	translate	P0	Data successfully copied.		資料已成功複製。	wrapped at use: TranslatorSystem/Translator.cs:174
+c378f454d3	PetRenamer/PetNicknames/TranslatorSystem/Translator.cs	55	preserve	-	ShareWindow.ImportError			dictionary key
+95134f8178	PetRenamer/PetNicknames/TranslatorSystem/Translator.cs	55	translate	P0	Failed to import data:\n{0}		匯入資料失敗：\n{0}	wrapped at use: TranslatorSystem/Translator.cs:174
+35e56ebd28	PetRenamer/PetNicknames/TranslatorSystem/Translator.cs	56	preserve	-	ShareWindow.ImportSuccess			dictionary key
+2ca8d87e72	PetRenamer/PetNicknames/TranslatorSystem/Translator.cs	56	translate	P0	Successfully imported data from {0}		已成功從 {0} 匯入資料	wrapped at use: TranslatorSystem/Translator.cs:174
+a7c7fc0250	PetRenamer/PetNicknames/TranslatorSystem/Translator.cs	58	preserve	-	Config.Title			dictionary key
+9ad6e8cc84	PetRenamer/PetNicknames/TranslatorSystem/Translator.cs	58	translate	P1	Settings		設定	wrapped at use: TranslatorSystem/Translator.cs:174
+a3598449f2	PetRenamer/PetNicknames/TranslatorSystem/Translator.cs	59	preserve	-	Config.Header.GeneralSettings			dictionary key
+103826fb34	PetRenamer/PetNicknames/TranslatorSystem/Translator.cs	59	translate	P1	General Settings	General Settings=基本設定#Addon:7790:0;General Settings=整體設定#Addon:14019:0;General Settings=通用#Addon:15802:0	基本設定	wrapped at use: TranslatorSystem/Translator.cs:174
+39e3f4923d	PetRenamer/PetNicknames/TranslatorSystem/Translator.cs	60	preserve	-	Config.Header.UISettings			dictionary key
+c5f7a53f51	PetRenamer/PetNicknames/TranslatorSystem/Translator.cs	60	translate	P1	UI Settings	UI Settings=介面設定#Addon:7511:0	介面設定	wrapped at use: TranslatorSystem/Translator.cs:174
+b66c0c2f64	PetRenamer/PetNicknames/TranslatorSystem/Translator.cs	61	preserve	-	Config.Header.NativeSettings			dictionary key
+b52d2387d4	PetRenamer/PetNicknames/TranslatorSystem/Translator.cs	61	translate	P1	Native Settings		原生設定	wrapped at use: TranslatorSystem/Translator.cs:174
+b442baad77	PetRenamer/PetNicknames/TranslatorSystem/Translator.cs	62	preserve	-	Config.PVPMessage			dictionary key
+a593508a51	PetRenamer/PetNicknames/TranslatorSystem/Translator.cs	62	translate	P1	Disable PVP warning message.		停用 PvP 警告訊息。	wrapped at use: TranslatorSystem/Translator.cs:174
+ca7abe8625	PetRenamer/PetNicknames/TranslatorSystem/Translator.cs	63	preserve	-	Config.ProfilePictures			dictionary key
+10d59a61ea	PetRenamer/PetNicknames/TranslatorSystem/Translator.cs	63	translate	P1	Automatically download profile pictures.	!profile=設定檔#glossary	自動下載個人資料圖片。	wrapped at use: TranslatorSystem/Translator.cs:174
+c5a124dc81	PetRenamer/PetNicknames/TranslatorSystem/Translator.cs	64	preserve	-	Config.UISettings.UIScale.Header.Title			dictionary key
+649fc05238	PetRenamer/PetNicknames/TranslatorSystem/Translator.cs	64	translate	P1	Custom UI Scale		自訂介面縮放	wrapped at use: TranslatorSystem/Translator.cs:174
+740e8ef4d3	PetRenamer/PetNicknames/TranslatorSystem/Translator.cs	65	preserve	-	Config.Toggle			dictionary key
+48cde3dfee	PetRenamer/PetNicknames/TranslatorSystem/Translator.cs	65	translate	P1	Quick Buttons toggle instead of open.		快速按鈕改為切換，而非開啟。	wrapped at use: TranslatorSystem/Translator.cs:174
+d11119e0d9	PetRenamer/PetNicknames/TranslatorSystem/Translator.cs	66	preserve	-	Config.Kofi			dictionary key
+b104beb2ac	PetRenamer/PetNicknames/TranslatorSystem/Translator.cs	66	translate	P1	Show Ko-fi Button.		顯示 Ko-fi 按鈕。	wrapped at use: TranslatorSystem/Translator.cs:174
+56961273ea	PetRenamer/PetNicknames/TranslatorSystem/Translator.cs	67	preserve	-	Config.TransparentBackground			dictionary key
+91516762ea	PetRenamer/PetNicknames/TranslatorSystem/Translator.cs	67	translate	P1	Background goes transparent on inactivity.	!Background=肖像背景#Addon:14687:0	閒置時背景會變透明。	wrapped at use: TranslatorSystem/Translator.cs:174
+0da06a37c9	PetRenamer/PetNicknames/TranslatorSystem/Translator.cs	68	preserve	-	Config.UIFlare			dictionary key
+8a1e6fdafa	PetRenamer/PetNicknames/TranslatorSystem/Translator.cs	68	translate	P1	Show extra UI decorations.		顯示額外的介面裝飾。	wrapped at use: TranslatorSystem/Translator.cs:174
+8eb5ac2a7e	PetRenamer/PetNicknames/TranslatorSystem/Translator.cs	69	preserve	-	Config.Nameplate			dictionary key
+cddbd476a2	PetRenamer/PetNicknames/TranslatorSystem/Translator.cs	69	translate	P1	Show nicknames on Nameplates.		在名牌上顯示暱稱。	wrapped at use: TranslatorSystem/Translator.cs:174
+10a06c8f36	PetRenamer/PetNicknames/TranslatorSystem/Translator.cs	70	preserve	-	Config.Castbar			dictionary key
+7d35738463	PetRenamer/PetNicknames/TranslatorSystem/Translator.cs	70	translate	P1	Show nicknames on Cast bars.	!Cast=詠唱時間#Addon:701:0;!Cast=投影#Addon:3718:0	在詠唱條上顯示暱稱。	wrapped at use: TranslatorSystem/Translator.cs:174
+a6902cc487	PetRenamer/PetNicknames/TranslatorSystem/Translator.cs	71	preserve	-	Config.BattleChat			dictionary key
+7054d24397	PetRenamer/PetNicknames/TranslatorSystem/Translator.cs	71	translate	P1	Show nicknames in the Battle Chat.	!Battle=戰鬥#Addon:663:0;Chat=聊天#Addon:1212:0	在戰鬥聊天中顯示暱稱。	wrapped at use: TranslatorSystem/Translator.cs:174
+b9e762acb4	PetRenamer/PetNicknames/TranslatorSystem/Translator.cs	72	preserve	-	Config.Emote			dictionary key
+a5aa19a93a	PetRenamer/PetNicknames/TranslatorSystem/Translator.cs	72	translate	P1	Show nicknames for Emotes.	Emotes=情感動作#Addon:780:0	在情感動作中顯示暱稱。	wrapped at use: TranslatorSystem/Translator.cs:174
+d78a81a0e1	PetRenamer/PetNicknames/TranslatorSystem/Translator.cs	73	preserve	-	Config.Flyout			dictionary key
+445501c209	PetRenamer/PetNicknames/TranslatorSystem/Translator.cs	73	translate	P1	Show nicknames on Flyout Text.		在跳出文字上顯示暱稱。	wrapped at use: TranslatorSystem/Translator.cs:174
+f3293a6923	PetRenamer/PetNicknames/TranslatorSystem/Translator.cs	74	preserve	-	Config.Tooltip			dictionary key
+8120dcda92	PetRenamer/PetNicknames/TranslatorSystem/Translator.cs	74	translate	P1	Show nicknames on Tooltips.		在提示框上顯示暱稱。	wrapped at use: TranslatorSystem/Translator.cs:174
+b7074e08c8	PetRenamer/PetNicknames/TranslatorSystem/Translator.cs	75	preserve	-	Config.Notebook			dictionary key
+bfccd27b02	PetRenamer/PetNicknames/TranslatorSystem/Translator.cs	75	translate	P1	Show nicknames in the Minion Notebook.	Minion=寵物#Addon:8303:0	在寵物一覽中顯示暱稱。	wrapped at use: TranslatorSystem/Translator.cs:174
+64e6bbc592	PetRenamer/PetNicknames/TranslatorSystem/Translator.cs	76	preserve	-	Config.ActionLog			dictionary key
+a10e90002e	PetRenamer/PetNicknames/TranslatorSystem/Translator.cs	76	translate	P1	Show nicknames in the Action List.		在技能列表中顯示暱稱。	wrapped at use: TranslatorSystem/Translator.cs:174
+d0d6be18a5	PetRenamer/PetNicknames/TranslatorSystem/Translator.cs	77	preserve	-	Config.Targetbar			dictionary key
+8ad03c1148	PetRenamer/PetNicknames/TranslatorSystem/Translator.cs	77	translate	P1	Show nicknames for Targets.	Targets=目標#Addon:7658:0	顯示目標的暱稱。	wrapped at use: TranslatorSystem/Translator.cs:174
+d7bd6d3d17	PetRenamer/PetNicknames/TranslatorSystem/Translator.cs	78	preserve	-	Config.Partylist			dictionary key
+63dbfd925e	PetRenamer/PetNicknames/TranslatorSystem/Translator.cs	78	translate	P1	Show nicknames on the Party List.	Party List=小隊列表#Addon:7641:0	在小隊列表上顯示暱稱。	wrapped at use: TranslatorSystem/Translator.cs:174
+43a5702f88	PetRenamer/PetNicknames/TranslatorSystem/Translator.cs	79	preserve	-	Config.ContextMenu			dictionary key
+8be4f05a75	PetRenamer/PetNicknames/TranslatorSystem/Translator.cs	79	translate	P1	Allow Context Menus.		允許右鍵選單。	wrapped at use: TranslatorSystem/Translator.cs:174
+2f7cabd754	PetRenamer/PetNicknames/TranslatorSystem/Translator.cs	80	preserve	-	Config.IslandWarning			dictionary key
+0934429cc8	PetRenamer/PetNicknames/TranslatorSystem/Translator.cs	80	translate	P1	Show a warning upon unresolved Island Owner.		無法解析小島擁有者時顯示警告。	wrapped at use: TranslatorSystem/Translator.cs:174
+3c62177363	PetRenamer/PetNicknames/TranslatorSystem/Translator.cs	81	preserve	-	Config.IslandPets			dictionary key
+c6ebbaa20f	PetRenamer/PetNicknames/TranslatorSystem/Translator.cs	81	translate	P1	Show names on Island Pets.	!Pets=召喚指令#Addon:4906:0;!Pets=自己的召喚獸#Addon:7702:0	在小島寵物上顯示名稱。	wrapped at use: TranslatorSystem/Translator.cs:174
+d73406ff0f	PetRenamer/PetNicknames/TranslatorSystem/Translator.cs	82	preserve	-	Config.Penumbra.AttachToPCP			dictionary key
+1d2b8b7721	PetRenamer/PetNicknames/TranslatorSystem/Translator.cs	82	translate	P1	Attach Pet Nicknames data to Penumbra .pcp files.	!Attach=添加到附件#Addon:94:0;!Pet=召喚獸#Addon:8588:0	將 Pet Nicknames 資料附加到 Penumbra .pcp 檔案。	wrapped at use: TranslatorSystem/Translator.cs:174
+a1fb3768be	PetRenamer/PetNicknames/TranslatorSystem/Translator.cs	83	preserve	-	Config.Penumbra.ReadFromPCP			dictionary key
+450e93a541	PetRenamer/PetNicknames/TranslatorSystem/Translator.cs	83	translate	P1	Read Pet Nicknames data from Penumbra .pcp files.	!Pet=召喚獸#Addon:8588:0	從 Penumbra .pcp 檔案讀取 Pet Nicknames 資料。	wrapped at use: TranslatorSystem/Translator.cs:174
+7b495482f1	PetRenamer/PetNicknames/TranslatorSystem/Translator.cs	85	preserve	-	Kofi.Title			dictionary key
+444154d8ef	PetRenamer/PetNicknames/TranslatorSystem/Translator.cs	85	translate	P1	Ko-fi		Ko-fi	wrapped at use: TranslatorSystem/Translator.cs:174
+d1230d40a0	PetRenamer/PetNicknames/TranslatorSystem/Translator.cs	86	preserve	-	Kofi.Line1			dictionary key
+ba4e1ac274	PetRenamer/PetNicknames/TranslatorSystem/Translator.cs	86	translate	P1	This is about real life money.		這是關於現實生活中的金錢。	wrapped at use: TranslatorSystem/Translator.cs:174
+ae06805070	PetRenamer/PetNicknames/TranslatorSystem/Translator.cs	87	preserve	-	Kofi.Line2			dictionary key
+32422d6428	PetRenamer/PetNicknames/TranslatorSystem/Translator.cs	87	translate	P1	It will be used to my cat toys!		這會用在我的貓玩具上！	wrapped at use: TranslatorSystem/Translator.cs:174
+27601f48c1	PetRenamer/PetNicknames/TranslatorSystem/Translator.cs	88	preserve	-	Kofi.TakeMe			dictionary key
+8ea19c4a17	PetRenamer/PetNicknames/TranslatorSystem/Translator.cs	88	translate	P1	Take me		帶我去	wrapped at use: TranslatorSystem/Translator.cs:174
+e1c0d2c021	PetRenamer/PetNicknames/TranslatorSystem/Translator.cs	90	preserve	-	Command.Petname			dictionary key
+460d0166ca	PetRenamer/PetNicknames/TranslatorSystem/Translator.cs	90	translate	P0	Opens the Pet Rename window.\n        Type /petname help for information on naming via command.	!Pet=召喚獸#Addon:8588:0	開啟寵物改名視窗。\n        輸入 /petname help 以取得透過指令命名的資訊。	wrapped at use: TranslatorSystem/Translator.cs:174
+cd100b560b	PetRenamer/PetNicknames/TranslatorSystem/Translator.cs	91	preserve	-	Command.Petlist			dictionary key
+550a2b7556	PetRenamer/PetNicknames/TranslatorSystem/Translator.cs	91	translate	P0	Opens the Pet List window.	!Pet=召喚獸#Addon:8588:0	開啟寵物列表視窗。	wrapped at use: TranslatorSystem/Translator.cs:174
+7d8d781106	PetRenamer/PetNicknames/TranslatorSystem/Translator.cs	92	preserve	-	Command.PetSettings			dictionary key
+e7a17a799a	PetRenamer/PetNicknames/TranslatorSystem/Translator.cs	92	translate	P0	Opens the Settings window.		開啟設定視窗。	wrapped at use: TranslatorSystem/Translator.cs:174
+b36c468e8d	PetRenamer/PetNicknames/TranslatorSystem/Translator.cs	93	preserve	-	Command.PetSharing			dictionary key
+ffc35688a8	PetRenamer/PetNicknames/TranslatorSystem/Translator.cs	93	translate	P0	Opens the Sharing window.	!Sharing=共用#Addon:7741:0	開啟分享視窗。	wrapped at use: TranslatorSystem/Translator.cs:174
+d0ecd0b7b2	PetRenamer/PetNicknames/TranslatorSystem/Translator.cs	94	preserve	-	Command.PetTheme			dictionary key
+95691b0d7c	PetRenamer/PetNicknames/TranslatorSystem/Translator.cs	94	translate	P0	Opens the Colour Editor window.		開啟顏色編輯器視窗。	wrapped at use: TranslatorSystem/Translator.cs:174
+2e41e82765	PetRenamer/PetNicknames/TranslatorSystem/Translator.cs	96	preserve	-	Style.Title.Default			dictionary key
+f12b544138	PetRenamer/PetNicknames/TranslatorSystem/Translator.cs	96	translate	P1	Default		預設	wrapped at use: TranslatorSystem/Translator.cs:174
+493df5a1ca	PetRenamer/PetNicknames/TranslatorSystem/Translator.cs	98	preserve	-	ColourEditorWindow.Name			dictionary key
+0a0d6e70ab	PetRenamer/PetNicknames/TranslatorSystem/Translator.cs	98	translate	P1	Name		名稱	wrapped at use: TranslatorSystem/Translator.cs:174
+c8048f04f8	PetRenamer/PetNicknames/TranslatorSystem/Translator.cs	99	preserve	-	ColourEditorWindow.Author			dictionary key
+af19a3cb13	PetRenamer/PetNicknames/TranslatorSystem/Translator.cs	99	translate	P1	Author		作者	wrapped at use: TranslatorSystem/Translator.cs:174
+488fda72be	PetRenamer/PetNicknames/TranslatorSystem/Translator.cs	101	preserve	-	ColourSetting.Outline			dictionary key
+08abf74c4d	PetRenamer/PetNicknames/TranslatorSystem/Translator.cs	101	translate	P1	Outlines		外框	wrapped at use: TranslatorSystem/Translator.cs:174
+b1ab5cf1f0	PetRenamer/PetNicknames/TranslatorSystem/Translator.cs	102	preserve	-	ColourSetting.Outline:Fade			dictionary key
+91bc98b670	PetRenamer/PetNicknames/TranslatorSystem/Translator.cs	102	translate	P1	Outline Fade		外框淡出	wrapped at use: TranslatorSystem/Translator.cs:174
+3e276ae054	PetRenamer/PetNicknames/TranslatorSystem/Translator.cs	103	preserve	-	ColourSetting.Window.Background			dictionary key
+2d64040168	PetRenamer/PetNicknames/TranslatorSystem/Translator.cs	103	translate	P1	Window Background	!Background=肖像背景#Addon:14687:0	視窗背景	wrapped at use: TranslatorSystem/Translator.cs:174
+aefcc4b398	PetRenamer/PetNicknames/TranslatorSystem/Translator.cs	104	preserve	-	ColourSetting.Window.BackgroundLight			dictionary key
+e493da9980	PetRenamer/PetNicknames/TranslatorSystem/Translator.cs	104	translate	P1	Faded Window Background	!Background=肖像背景#Addon:14687:0	淡化的視窗背景	wrapped at use: TranslatorSystem/Translator.cs:174
+755d0ce49e	PetRenamer/PetNicknames/TranslatorSystem/Translator.cs	105	preserve	-	ColourSetting.BackgroundImageColour			dictionary key
+4e2d162b7d	PetRenamer/PetNicknames/TranslatorSystem/Translator.cs	105	translate	P1	Window Background Image Colour	!Background=肖像背景#Addon:14687:0	視窗背景圖片顏色	wrapped at use: TranslatorSystem/Translator.cs:174
+2f9e1f64cd	PetRenamer/PetNicknames/TranslatorSystem/Translator.cs	106	preserve	-	ColourSetting.SearchBarBackground			dictionary key
+70a9bc6d09	PetRenamer/PetNicknames/TranslatorSystem/Translator.cs	106	translate	P1	Search Bar		搜尋列	wrapped at use: TranslatorSystem/Translator.cs:174
+aea386c111	PetRenamer/PetNicknames/TranslatorSystem/Translator.cs	107	preserve	-	ColourSetting.ListElementBackground			dictionary key
+f003d3dfbe	PetRenamer/PetNicknames/TranslatorSystem/Translator.cs	107	translate	P1	List Element Background	!Background=肖像背景#Addon:14687:0	列表項目背景	wrapped at use: TranslatorSystem/Translator.cs:174
+7b32582bf7	PetRenamer/PetNicknames/TranslatorSystem/Translator.cs	108	preserve	-	ColourSetting.Window.TextLight			dictionary key
+e4a203a8e6	PetRenamer/PetNicknames/TranslatorSystem/Translator.cs	108	translate	P1	Text		文字	wrapped at use: TranslatorSystem/Translator.cs:174
+c617cd211b	PetRenamer/PetNicknames/TranslatorSystem/Translator.cs	109	preserve	-	ColourSetting.Window.TextOutline			dictionary key
+7bf5c88911	PetRenamer/PetNicknames/TranslatorSystem/Translator.cs	109	translate	P1	Text Outline		文字外框	wrapped at use: TranslatorSystem/Translator.cs:174
+b78b04bedf	PetRenamer/PetNicknames/TranslatorSystem/Translator.cs	110	preserve	-	ColourSetting.Window.Text			dictionary key
+5bed80c062	PetRenamer/PetNicknames/TranslatorSystem/Translator.cs	110	translate	P1	Text Disabled		停用的文字	wrapped at use: TranslatorSystem/Translator.cs:174
+9ec1c8f63a	PetRenamer/PetNicknames/TranslatorSystem/Translator.cs	111	preserve	-	ColourSetting.Window.TextOutlineButton			dictionary key
+0b8440b1bf	PetRenamer/PetNicknames/TranslatorSystem/Translator.cs	111	translate	P1	Text Outline Disabled		停用的文字外框	wrapped at use: TranslatorSystem/Translator.cs:174
+6a3aa740b3	PetRenamer/PetNicknames/TranslatorSystem/Translator.cs	112	preserve	-	ColourSetting.WindowBorder:Active			dictionary key
+1267ea827f	PetRenamer/PetNicknames/TranslatorSystem/Translator.cs	112	translate	P1	Border Active		啟用的邊框	wrapped at use: TranslatorSystem/Translator.cs:174
+c6adbb410c	PetRenamer/PetNicknames/TranslatorSystem/Translator.cs	113	preserve	-	ColourSetting.WindowBorder:Inactive			dictionary key
+be2ef0d52f	PetRenamer/PetNicknames/TranslatorSystem/Translator.cs	113	translate	P1	Border Inactive		未啟用的邊框	wrapped at use: TranslatorSystem/Translator.cs:174
+3f6881cd5d	PetRenamer/PetNicknames/TranslatorSystem/Translator.cs	114	preserve	-	ColourSetting.Button.Background			dictionary key
+7af039aa8b	PetRenamer/PetNicknames/TranslatorSystem/Translator.cs	114	translate	P1	Button		按鈕	wrapped at use: TranslatorSystem/Translator.cs:174
+a12a2eac3b	PetRenamer/PetNicknames/TranslatorSystem/Translator.cs	115	preserve	-	ColourSetting.Button.Background:Hover	Background=肖像背景#Addon:14687:0		dictionary key
+acda0bc143	PetRenamer/PetNicknames/TranslatorSystem/Translator.cs	115	translate	P1	Button Hover		懸停的按鈕	wrapped at use: TranslatorSystem/Translator.cs:174
+3433ff0a98	PetRenamer/PetNicknames/TranslatorSystem/Translator.cs	116	preserve	-	ColourSetting.Button.Background:Inactive	Background=肖像背景#Addon:14687:0		dictionary key
+b232493bf3	PetRenamer/PetNicknames/TranslatorSystem/Translator.cs	116	translate	P1	Button Disabled		停用的按鈕	wrapped at use: TranslatorSystem/Translator.cs:174
+1941be17b4	PetRenamer/PetNicknames/TranslatorSystem/Translator.cs	117	preserve	-	ColourSetting.FlareImageColour			dictionary key
+d1962afa2e	PetRenamer/PetNicknames/TranslatorSystem/Translator.cs	117	translate	P1	Image		圖片	wrapped at use: TranslatorSystem/Translator.cs:174
+daa1219bdb	PetRenamer/PetNicknames/TranslatorSystem/Translator.cs	119	preserve	-	ColourEditorWindow.Title			dictionary key
+ec00ef1269	PetRenamer/PetNicknames/TranslatorSystem/Translator.cs	119	translate	P1	Colour Editor		顏色編輯器	wrapped at use: TranslatorSystem/Translator.cs:174
+fcf503db2f	PetRenamer/PetNicknames/TranslatorSystem/Translator.cs	120	preserve	-	ColourSettings.PresetListHeader			dictionary key
+1160791bde	PetRenamer/PetNicknames/TranslatorSystem/Translator.cs	120	translate	P1	Presets	!Presets=預設解析度#Addon:4028:0;!Presets=預設技能組#Addon:5514:0	預設集	wrapped at use: TranslatorSystem/Translator.cs:174
+b0f782e46d	PetRenamer/PetNicknames/TranslatorSystem/Translator.cs	121	preserve	-	ColourSettings.Header			dictionary key
+b9842ed852	PetRenamer/PetNicknames/TranslatorSystem/Translator.cs	121	translate	P1	Colour Settings		顏色設定	wrapped at use: TranslatorSystem/Translator.cs:174
+f6ab375074	PetRenamer/PetNicknames/TranslatorSystem/Translator.cs	123	preserve	-	Config.LanguageSettingsBar.Header.Title			dictionary key
+98e76468bb	PetRenamer/PetNicknames/TranslatorSystem/Translator.cs	123	translate	P1	Language Settings (restart plugin to take effect)	Language Settings=語言設定#Addon:4120:0;plugin=插件#glossary	語言設定（重新啟動插件後生效）	wrapped at use: TranslatorSystem/Translator.cs:174
+a565e47aad	PetRenamer/PetNicknames/Update/Updatables/IPCWatcher.cs	47	log	-	Verify Database			
+76b48a867b	PetRenamer/PetNicknames/Update/Updatables/IPCWatcher.cs	69	log	-	IPCUser: {0} {1} was not found and has been removed from the database.			
+3725940838	PetRenamer/PetNicknames/Windowing/Components/Header/HeaderBar.cs	23	internal-id	-	##headerbar_{0}			
+2bdbdfc0e5	PetRenamer/PetNicknames/Windowing/Components/Header/HeaderBar.cs	38	preserve	-	v{0}			
+775a653c32	PetRenamer/PetNicknames/Windowing/Components/Header/HeaderBar.cs	44	translate	P2	Pet Dev	!Pet=召喚獸#Addon:8588:0		debug UI, left English
+2747bd477c	PetRenamer/PetNicknames/Windowing/Components/Header/HeaderBar.cs	45	preserve	-	Kofi.Title			
+d258930947	PetRenamer/PetNicknames/Windowing/Components/Header/HeaderBar.cs	46	preserve	-	Config.Title			
+41b39a7a68	PetRenamer/PetNicknames/Windowing/Components/Header/HeaderBar.cs	47	preserve	-	PetList.Sharing			
+2bee557e44	PetRenamer/PetNicknames/Windowing/Components/Header/HeaderBar.cs	48	preserve	-	PetList.Title			
+cce1daca11	PetRenamer/PetNicknames/Windowing/Components/Header/HeaderBar.cs	49	preserve	-	ContextMenu.Rename			
+ad062fb03d	PetRenamer/PetNicknames/Windowing/Components/Header/ModeToggle.cs	35	translate	P1	Minion Mode	Minion=寵物#Addon:8303:0	寵物模式	
+4483ffb4a3	PetRenamer/PetNicknames/Windowing/Components/Header/ModeToggle.cs	47	translate	P1	Battle Pet Mode	!Battle=戰鬥#Addon:663:0;Pet=召喚獸#Addon:8588:0	召喚獸模式	
+420d11267e	PetRenamer/PetNicknames/Windowing/Components/Header/ModeToggleNode.cs	10	internal-id	-				
+ee8e8ae6ed	PetRenamer/PetNicknames/Windowing/Components/Header/WindowButton.cs	32	preserve	-	{0}			
+1e1455f4e0	PetRenamer/PetNicknames/Windowing/Components/Image/BoxedImage.cs	16	internal-id	-	##image			
+e0574059da	PetRenamer/PetNicknames/Windowing/Components/Image/PlayerImage.cs	35	internal-id	-				
+08aee62b07	PetRenamer/PetNicknames/Windowing/Components/Image/PlayerImage.cs	42	translate	P1	Redownload profile Picture	!profile=設定檔#glossary	重新下載個人資料圖片	
+a276909a7c	PetRenamer/PetNicknames/Windowing/Components/Image/UldHelpers/RaceIconHelper.cs	16	internal-id	-	ui/uld/LovmActionDetail.uld			game uld path
+d4a3141d94	PetRenamer/PetNicknames/Windowing/Components/Image/UldHelpers/RaceIconHelper.cs	17	internal-id	-	ui/uld/LovmActionDetail.uld			game uld path
+958fbb4d58	PetRenamer/PetNicknames/Windowing/Components/Image/UldHelpers/RaceIconHelper.cs	18	internal-id	-	ui/uld/LovmActionDetail.uld			game uld path
+8915b1841d	PetRenamer/PetNicknames/Windowing/Components/Image/UldHelpers/RaceIconHelper.cs	19	internal-id	-	ui/uld/LovmActionDetail.uld			game uld path
+1872c09713	PetRenamer/PetNicknames/Windowing/Components/Labels/BasicLabel.cs	9	preserve	-				
+93875231b9	PetRenamer/PetNicknames/Windowing/Components/Labels/CenteredLabel.cs	8	preserve	-				
+95e89ee454	PetRenamer/PetNicknames/Windowing/Components/Labels/ColourPicker.cs	49	preserve	-	ClearButton.ColourLabel			
+994f0993b7	PetRenamer/PetNicknames/Windowing/Components/Labels/ColourPicker.cs	49	translate	P1	Clear Colour		清除顏色	
+0ba4e04c42	PetRenamer/PetNicknames/Windowing/Components/Labels/ColourPicker.cs	61	preserve	-	{0}			
+bd3baf6138	PetRenamer/PetNicknames/Windowing/Components/Labels/ColourPicker.cs	72	internal-id	-				
+5b57c95185	PetRenamer/PetNicknames/Windowing/Components/Labels/EraserButton.cs	16	preserve	-	{0}			
+5eb268de3e	PetRenamer/PetNicknames/Windowing/Components/Labels/LabledLabel.cs	10	preserve	-				
+48f0ce7f26	PetRenamer/PetNicknames/Windowing/Components/Labels/LabledLabel.cs	10	preserve	-				
+dc55ad9512	PetRenamer/PetNicknames/Windowing/Components/Labels/LabledLabel.cs	27	preserve	-				
+f1eb87503b	PetRenamer/PetNicknames/Windowing/Components/Labels/LabledLabel.cs	27	preserve	-				
+8c2e0790ea	PetRenamer/PetNicknames/Windowing/Components/Labels/RenameLabel.cs	12	preserve	-				
+03983821fc	PetRenamer/PetNicknames/Windowing/Components/Labels/RenameLabel.cs	30	preserve	-	{0}			
+56179d6201	PetRenamer/PetNicknames/Windowing/Components/Labels/RenameLabel.cs	36	preserve	-	PetRenameNode.Save			
+de4ed55cc9	PetRenamer/PetNicknames/Windowing/Components/Labels/RenameLabel.cs	43	preserve	-	ClearButton.Label			
+62e2a26aae	PetRenamer/PetNicknames/Windowing/Components/Labels/RenameLabel.cs	43	preserve	-	PetRenameNode.Clear			
+7206586eaa	PetRenamer/PetNicknames/Windowing/Components/Labels/RenameLabel.cs	58	internal-id	-				
+635c54dbc1	PetRenamer/PetNicknames/Windowing/Components/Labels/RenameLabel.cs	68	internal-id	-	##EdgeColourPicker_{0}			
+f2dc4836ec	PetRenamer/PetNicknames/Windowing/Components/Labels/RenameLabel.cs	68	translate	P1	Edge Colour		邊緣顏色	
+db737ee24f	PetRenamer/PetNicknames/Windowing/Components/Labels/RenameLabel.cs	72	internal-id	-	##TextColourPicker_{0}			
+46477658b8	PetRenamer/PetNicknames/Windowing/Components/Labels/RenameLabel.cs	72	translate	P1	Text Colour		文字顏色	
+85333faf76	PetRenamer/PetNicknames/Windowing/Components/Texture/TextureLoader.cs	53	parser	-	.uld			
+c8b01a1742	PetRenamer/PetNicknames/Windowing/Components/Texture/TextureLoader.cs	57	preserve	-	.uld			
+b33ce030ed	PetRenamer/PetNicknames/Windowing/Components/Texture/TextureLoader.cs	73	preserve	-	_hr1.tex			
+b3794ebcc3	PetRenamer/PetNicknames/Windowing/Windows/KofiWindow.cs	20	translate	P0	Pet Nicknames Kofi-Window	!Pet=召喚獸#Addon:8588:0	Pet Nicknames Ko-fi 視窗	
+1d356c2eb3	PetRenamer/PetNicknames/Windowing/Windows/KofiWindow.cs	24	preserve	-	Kofi.Line1			
+85c162b7e6	PetRenamer/PetNicknames/Windowing/Windows/KofiWindow.cs	25	preserve	-	Kofi.Line2			
+a8b9fd6e31	PetRenamer/PetNicknames/Windowing/Windows/KofiWindow.cs	31	preserve	-	Kofi.TakeMe			
+354d3e3545	PetRenamer/PetNicknames/Windowing/Windows/KofiWindow.cs	31	internal-id	-				
+88917795ee	PetRenamer/PetNicknames/Windowing/Windows/KofiWindow.cs	33	preserve	-	https://ko-fi.com/glyceri			
+6cad918f13	PetRenamer/PetNicknames/Windowing/Windows/PetConfigWindow.cs	19	translate	P1	Both		兩者	wrapped at use: Windowing/Windows/PetConfigWindow.cs:103,114 (DrawMenu)
+6ab7d628e2	PetRenamer/PetNicknames/Windowing/Windows/PetConfigWindow.cs	19	translate	P1	Sharing	!Sharing=共用#Addon:7741:0	分享	wrapped at use: Windowing/Windows/PetConfigWindow.cs:103,114 (DrawMenu)
+8080d31759	PetRenamer/PetNicknames/Windowing/Windows/PetConfigWindow.cs	19	translate	P1	List Only		僅列表	wrapped at use: Windowing/Windows/PetConfigWindow.cs:103,114 (DrawMenu)
+17a974ca65	PetRenamer/PetNicknames/Windowing/Windows/PetConfigWindow.cs	20	translate	P1	Action		技能	wrapped at use: Windowing/Windows/PetConfigWindow.cs:103,114 (DrawMenu)
+8c4f0fcb6f	PetRenamer/PetNicknames/Windowing/Windows/PetConfigWindow.cs	20	translate	P1	Notebook		寵物一覽	wrapped at use: Windowing/Windows/PetConfigWindow.cs:103,114 (DrawMenu)
+64a2de1af4	PetRenamer/PetNicknames/Windowing/Windows/PetConfigWindow.cs	20	translate	P1	Item	Item=道具#Addon:355:0;Item=裝備#Addon:856:0;Item=道具名#Addon:2163:0;Item=物品#Addon:2167:0;Item=物品名#Addon:3403:0;Item=所需道具#Addon:4376:0;Item=籌備委託品#Addon:4576:0;Item=接受道具#Addon:4930:0;Item=搜尋範圍#Addon:12206:0	道具	wrapped at use: Windowing/Windows/PetConfigWindow.cs:103,114 (DrawMenu)
+f153c19eba	PetRenamer/PetNicknames/Windowing/Windows/PetConfigWindow.cs	21	translate	P1	Everyone	!Everyone=所有人可見#Addon:15087:0	所有人	wrapped at use: Windowing/Windows/PetConfigWindow.cs:103,114 (DrawMenu)
+567045077c	PetRenamer/PetNicknames/Windowing/Windows/PetConfigWindow.cs	21	translate	P1	Only Myself		僅自己	wrapped at use: Windowing/Windows/PetConfigWindow.cs:103,114 (DrawMenu)
+1e3e8e10b1	PetRenamer/PetNicknames/Windowing/Windows/PetConfigWindow.cs	21	translate	P1	No Colours		無顏色	wrapped at use: Windowing/Windows/PetConfigWindow.cs:103,114 (DrawMenu)
+bb929a3ee0	PetRenamer/PetNicknames/Windowing/Windows/PetConfigWindow.cs	25	preserve	-	Penumbra			plugin name
+a8f3fbb961	PetRenamer/PetNicknames/Windowing/Windows/PetConfigWindow.cs	30	translate	P0	Pet Config Window	!Pet=召喚獸#Addon:8588:0	寵物設定視窗	
+c46b36aeba	PetRenamer/PetNicknames/Windowing/Windows/PetConfigWindow.cs	39	preserve	-	Config.Header.GeneralSettings			
+eee33e87bf	PetRenamer/PetNicknames/Windowing/Windows/PetConfigWindow.cs	41	preserve	-	Config.ProfilePictures			
+4603cb16b5	PetRenamer/PetNicknames/Windowing/Windows/PetConfigWindow.cs	43	translate	P1	Name Colours		名稱顏色	wrapped at use: Windowing/Windows/PetConfigWindow.cs:103,114 (DrawMenu)
+ac437a60af	PetRenamer/PetNicknames/Windowing/Windows/PetConfigWindow.cs	46	preserve	-	Config.Header.UISettings			
+cb27254f65	PetRenamer/PetNicknames/Windowing/Windows/PetConfigWindow.cs	48	preserve	-	Config.Kofi			
+932f810e55	PetRenamer/PetNicknames/Windowing/Windows/PetConfigWindow.cs	49	preserve	-	Config.Toggle			
+036a874a34	PetRenamer/PetNicknames/Windowing/Windows/PetConfigWindow.cs	50	preserve	-	Config.IslandWarning			
+739c5a30cc	PetRenamer/PetNicknames/Windowing/Windows/PetConfigWindow.cs	52	translate	P1	List Button Type		列表按鈕類型	wrapped at use: Windowing/Windows/PetConfigWindow.cs:103,114 (DrawMenu)
+c5f0ce8a03	PetRenamer/PetNicknames/Windowing/Windows/PetConfigWindow.cs	53	translate	P1	Icon Type		圖示類型	wrapped at use: Windowing/Windows/PetConfigWindow.cs:103,114 (DrawMenu)
+1125cb3c40	PetRenamer/PetNicknames/Windowing/Windows/PetConfigWindow.cs	56	preserve	-	Config.Header.NativeSettings			
+29f9993589	PetRenamer/PetNicknames/Windowing/Windows/PetConfigWindow.cs	58	preserve	-	Config.Nameplate			
+43db2d9c82	PetRenamer/PetNicknames/Windowing/Windows/PetConfigWindow.cs	59	preserve	-	Config.Castbar			
+0dc01dc812	PetRenamer/PetNicknames/Windowing/Windows/PetConfigWindow.cs	60	preserve	-	Config.BattleChat			
+eeed2d48dc	PetRenamer/PetNicknames/Windowing/Windows/PetConfigWindow.cs	61	preserve	-	Config.Emote			
+3e3b7e5fb0	PetRenamer/PetNicknames/Windowing/Windows/PetConfigWindow.cs	62	preserve	-	Config.Tooltip			
+13cd7c5762	PetRenamer/PetNicknames/Windowing/Windows/PetConfigWindow.cs	63	preserve	-	Config.Flyout			
+1711f34efe	PetRenamer/PetNicknames/Windowing/Windows/PetConfigWindow.cs	64	preserve	-	Config.Notebook			
+a227bf2874	PetRenamer/PetNicknames/Windowing/Windows/PetConfigWindow.cs	65	preserve	-	Config.ActionLog			
+f521cc47a6	PetRenamer/PetNicknames/Windowing/Windows/PetConfigWindow.cs	66	preserve	-	Config.Targetbar			
+712746f456	PetRenamer/PetNicknames/Windowing/Windows/PetConfigWindow.cs	67	preserve	-	Config.Partylist			
+f188b00ec1	PetRenamer/PetNicknames/Windowing/Windows/PetConfigWindow.cs	68	preserve	-	Config.IslandPets			
+43eb48fe43	PetRenamer/PetNicknames/Windowing/Windows/PetConfigWindow.cs	69	preserve	-	Config.ContextMenu			
+f223738d7d	PetRenamer/PetNicknames/Windowing/Windows/PetConfigWindow.cs	72	preserve	-	Penumbra			plugin name
+ae279ba8b6	PetRenamer/PetNicknames/Windowing/Windows/PetConfigWindow.cs	74	preserve	-	Config.Penumbra.AttachToPCP			
+d32d57c56c	PetRenamer/PetNicknames/Windowing/Windows/PetConfigWindow.cs	75	preserve	-	Config.Penumbra.ReadFromPCP			
+6e1f85d7d3	PetRenamer/PetNicknames/Windowing/Windows/PetConfigWindow.cs	78	translate	P2	Debug			debug UI, left English
+1f99f85883	PetRenamer/PetNicknames/Windowing/Windows/PetConfigWindow.cs	84	translate	P2	Enable Debug Mode.			debug UI, left English
+c1b9e0231d	PetRenamer/PetNicknames/Windowing/Windows/PetConfigWindow.cs	85	translate	P2	Open Debug Window On Start.			debug UI, left English
+82df764795	PetRenamer/PetNicknames/Windowing/Windows/PetConfigWindow.cs	86	translate	P2	Show chat code.			debug UI, left English
+204852890a	PetRenamer/PetNicknames/Windowing/Windows/PetDevWindow.cs	35	translate	P2	Pet Dev Window	!Pet=召喚獸#Addon:8588:0		debug UI, left English
+3b2d42a6e1	PetRenamer/PetNicknames/Windowing/Windows/PetDevWindow.cs	45	translate	P2	User List			debug UI, left English
+fa20b996ba	PetRenamer/PetNicknames/Windowing/Windows/PetDevWindow.cs	46	translate	P2	IPC Tester			debug UI, left English
+e6d178f316	PetRenamer/PetNicknames/Windowing/Windows/PetDevWindow.cs	47	translate	P2	Database			debug UI, left English
+49dee4fafa	PetRenamer/PetNicknames/Windowing/Windows/PetDevWindow.cs	69	internal-id	-				
+b793768d92	PetRenamer/PetNicknames/Windowing/Windows/PetDevWindow.cs	98	internal-id	-				
+75ece8b510	PetRenamer/PetNicknames/Windowing/Windows/PetDevWindow.cs	104	preserve	-	O			
+cac7ee22e4	PetRenamer/PetNicknames/Windowing/Windows/PetDevWindow.cs	104	preserve	-	X			
+fa65ae16b5	PetRenamer/PetNicknames/Windowing/Windows/PetDevWindow.cs	107	preserve	-	{0}			
+a6242c6f85	PetRenamer/PetNicknames/Windowing/Windows/PetDevWindow.cs	113	preserve	-	O			
+e940b92d2c	PetRenamer/PetNicknames/Windowing/Windows/PetDevWindow.cs	113	preserve	-	X			
+eb27011eb8	PetRenamer/PetNicknames/Windowing/Windows/PetDevWindow.cs	116	preserve	-	O			
+5ad1809bc4	PetRenamer/PetNicknames/Windowing/Windows/PetDevWindow.cs	116	preserve	-	X			
+6e3e9d11ca	PetRenamer/PetNicknames/Windowing/Windows/PetDevWindow.cs	133	translate	P2	[Test Name]			debug UI, left English
+e5ea8ffd8a	PetRenamer/PetNicknames/Windowing/Windows/PetDevWindow.cs	151	translate	P2	Recollect Data			debug UI, left English
+125327a3c2	PetRenamer/PetNicknames/Windowing/Windows/PetDevWindow.cs	151	translate	P2	Click here##recollectButton			debug UI, left English
+150d0d13e0	PetRenamer/PetNicknames/Windowing/Windows/PetDevWindow.cs	156	translate	P2	Clear Last Data			debug UI, left English
+a3ab45486d	PetRenamer/PetNicknames/Windowing/Windows/PetDevWindow.cs	156	translate	P2	Click here##clearButton			debug UI, left English
+8cd31549bb	PetRenamer/PetNicknames/Windowing/Windows/PetDevWindow.cs	161	internal-id	-	##IPCBox			
+472c1fa400	PetRenamer/PetNicknames/Windowing/Windows/PetDevWindow.cs	202	translate	P2	Target Available			debug UI, left English
+2819e6e68e	PetRenamer/PetNicknames/Windowing/Windows/PetDevWindow.cs	202	translate	P2	Yes			debug UI, left English
+c92c8d7b4b	PetRenamer/PetNicknames/Windowing/Windows/PetDevWindow.cs	202	translate	P2	No			debug UI, left English
+0f8a788148	PetRenamer/PetNicknames/Windowing/Windows/PetDevWindow.cs	204	internal-id	-	##TargetBox			
+e4cd0c6c55	PetRenamer/PetNicknames/Windowing/Windows/PetDevWindow.cs	208	translate	P2	Target			debug UI, left English
+7ae64dc065	PetRenamer/PetNicknames/Windowing/Windows/PetDevWindow.cs	212	translate	P2	Clear Data			debug UI, left English
+decc4eff73	PetRenamer/PetNicknames/Windowing/Windows/PetDevWindow.cs	212	translate	P2	Click here##clearIPCTarget			debug UI, left English
+6dcb94e1ce	PetRenamer/PetNicknames/Windowing/Windows/PetDevWindow.cs	219	translate	P2	[PetNicknames(2)]\n			debug UI, left English
+d56e44f27c	PetRenamer/PetNicknames/Windowing/Windows/PetDevWindow.cs	220	preserve	-	\n			
+a551fb0098	PetRenamer/PetNicknames/Windowing/Windows/PetDevWindow.cs	221	preserve	-	\n			
+172b9d3e1f	PetRenamer/PetNicknames/Windowing/Windows/PetDevWindow.cs	222	preserve	-	\n			
+da2c7153bd	PetRenamer/PetNicknames/Windowing/Windows/PetDevWindow.cs	223	preserve	-	[-411,-417,-416,-415,-407]			
+206bb18018	PetRenamer/PetNicknames/Windowing/Windows/PetDevWindow.cs	229	translate	P2	Has Battle Pet [{0}]	!Battle=戰鬥#Addon:663:0;Pet=召喚獸#Addon:8588:0		debug UI, left English
+99489fcf90	PetRenamer/PetNicknames/Windowing/Windows/PetDevWindow.cs	233	preserve	-	\n{0}^{1}			
+3571f26494	PetRenamer/PetNicknames/Windowing/Windows/PetDevWindow.cs	240	translate	P2	Has Minion [{0}]	Minion=寵物#Addon:8303:0		debug UI, left English
+2cf6ee79af	PetRenamer/PetNicknames/Windowing/Windows/PetDevWindow.cs	245	preserve	-	\n{0}^{1}			
+e4e80f82e6	PetRenamer/PetNicknames/Windowing/Windows/PetDevWindow.cs	255	translate	P2	Apply Data			debug UI, left English
+141dc1a237	PetRenamer/PetNicknames/Windowing/Windows/PetDevWindow.cs	255	translate	P2	Click here##applyDataIPC			debug UI, left English
+46de6cd9ed	PetRenamer/PetNicknames/Windowing/Windows/PetDevWindow.cs	296	preserve	-	PetRenamer.GetPlayerData			
+6fae5f7f14	PetRenamer/PetNicknames/Windowing/Windows/PetDevWindow.cs	297	preserve	-	PetRenamer.PlayerDataChanged			
+d5bd700178	PetRenamer/PetNicknames/Windowing/Windows/PetDevWindow.cs	298	preserve	-	PetRenamer.SetPlayerData			
+49b11998c8	PetRenamer/PetNicknames/Windowing/Windows/PetDevWindow.cs	299	preserve	-	PetRenamer.ClearPlayerData			
+e122086b8e	PetRenamer/PetNicknames/Windowing/Windows/PetDevWindow.cs	384	translate	P2	Accurate Battle Pet Count: 	!Battle=戰鬥#Addon:663:0;Pet=召喚獸#Addon:8588:0		debug UI, left English
+064f364356	PetRenamer/PetNicknames/Windowing/Windows/PetDevWindow.cs	384	preserve	-	{0}			
+ac3ae1da63	PetRenamer/PetNicknames/Windowing/Windows/PetDevWindow.cs	385	translate	P2	My calculated Battle Pet Count (These should be equal): 	!Battle=戰鬥#Addon:663:0;Pet=召喚獸#Addon:8588:0		debug UI, left English
+0ea2192a0a	PetRenamer/PetNicknames/Windowing/Windows/PetDevWindow.cs	385	preserve	-	{0}			
+b60f0eb9cf	PetRenamer/PetNicknames/Windowing/Windows/PetDevWindow.cs	390	internal-id	-				
+6576477e32	PetRenamer/PetNicknames/Windowing/Windows/PetDevWindow.cs	396	preserve	-	{0}			
+2dd508f855	PetRenamer/PetNicknames/Windowing/Windows/PetDevWindow.cs	402	preserve	-	O			
+28531dedb2	PetRenamer/PetNicknames/Windowing/Windows/PetDevWindow.cs	402	preserve	-	X			
+ef19ad4a8d	PetRenamer/PetNicknames/Windowing/Windows/PetDevWindow.cs	412	preserve	-	{0}			
+1e24bb0e71	PetRenamer/PetNicknames/Windowing/Windows/PetListWindow.cs	62	translate	P0	Pet List Window	!Pet=召喚獸#Addon:8588:0	寵物列表視窗	
+d405087491	PetRenamer/PetNicknames/Windowing/Windows/PetListWindow.cs	125	internal-id	-	##Listbox_{0}			
+c507dcbf2e	PetRenamer/PetNicknames/Windowing/Windows/PetListWindow.cs	131	internal-id	-	##Listbox_{0}			
+b220dc7fb6	PetRenamer/PetNicknames/Windowing/Windows/PetListWindow.cs	135	preserve	-	...			
+e9d476d1cf	PetRenamer/PetNicknames/Windowing/Windows/PetListWindow.cs	135	internal-id	-				
+6df324a5b3	PetRenamer/PetNicknames/Windowing/Windows/PetListWindow.cs	143	preserve	-	PetList.UserList			
+9e16bae729	PetRenamer/PetNicknames/Windowing/Windows/PetListWindow.cs	147	preserve	-	PetList.Title			
+86fe4a94ce	PetRenamer/PetNicknames/Windowing/Windows/PetListWindow.cs	151	preserve	-	...			
+02c5a18117	PetRenamer/PetNicknames/Windowing/Windows/PetListWindow.cs	152	preserve	-	...			
+bde6c2dfc7	PetRenamer/PetNicknames/Windowing/Windows/PetListWindow.cs	163	internal-id	-	##Listbox_{0}			
+c97d247b3b	PetRenamer/PetNicknames/Windowing/Windows/PetListWindow.cs	165	internal-id	-	##Listbox_{0}			
+d577b926d1	PetRenamer/PetNicknames/Windowing/Windows/PetListWindow.cs	171	translate	P1	You can export all your pet names to your clipboard and send those to a friend.		你可以將所有寵物名稱匯出到剪貼簿，並傳送給朋友。	
+63e93f82c8	PetRenamer/PetNicknames/Windowing/Windows/PetListWindow.cs	172	translate	P1	A friend can import your code to see your names.		朋友可以匯入你的代碼來查看你的名稱。	
+e2184a3a6e	PetRenamer/PetNicknames/Windowing/Windows/PetListWindow.cs	174	translate	P1	Export to Clipboard		匯出到剪貼簿	
+f741f97526	PetRenamer/PetNicknames/Windowing/Windows/PetListWindow.cs	174	internal-id	-				
+859c7f63cc	PetRenamer/PetNicknames/Windowing/Windows/PetListWindow.cs	183	preserve	-	ShareWindow.ExportError			
+9f84c68cbc	PetRenamer/PetNicknames/Windowing/Windows/PetListWindow.cs	191	preserve	-	ShareWindow.ExportSuccess			
+66793e4b25	PetRenamer/PetNicknames/Windowing/Windows/PetListWindow.cs	199	preserve	-	ShareWindow.Export			
+bbaddde47b	PetRenamer/PetNicknames/Windowing/Windows/PetListWindow.cs	206	translate	P1	Import from Clipboard		從剪貼簿匯入	
+70aba0e14a	PetRenamer/PetNicknames/Windowing/Windows/PetListWindow.cs	206	internal-id	-				
+59654c9884	PetRenamer/PetNicknames/Windowing/Windows/PetListWindow.cs	224	preserve	-	ShareWindow.ImportError			
+9457e7ae91	PetRenamer/PetNicknames/Windowing/Windows/PetListWindow.cs	241	preserve	-	ShareWindow.ImportSuccess			
+b04dcb5574	PetRenamer/PetNicknames/Windowing/Windows/PetListWindow.cs	248	preserve	-	ShareWindow.Import			
+dd5db37334	PetRenamer/PetNicknames/Windowing/Windows/PetListWindow.cs	262	internal-id	-	##Listbox_{0}			
+7e54e327b1	PetRenamer/PetNicknames/Windowing/Windows/PetListWindow.cs	269	internal-id	-				
+8a50762049	PetRenamer/PetNicknames/Windowing/Windows/PetListWindow.cs	274	parser	-	\n			
+d2a089ce28	PetRenamer/PetNicknames/Windowing/Windows/PetListWindow.cs	280	preserve	-	{0}			
+058ed6bd03	PetRenamer/PetNicknames/Windowing/Windows/PetListWindow.cs	289	preserve	-	Search			dictionary key
+3dca9b5241	PetRenamer/PetNicknames/Windowing/Windows/PetListWindow.cs	308	internal-id	-	##Listbox_{0}			
+9bc4c802ba	PetRenamer/PetNicknames/Windowing/Windows/PetListWindow.cs	312	internal-id	-	##Listbox_{0}			
+13baba30fc	PetRenamer/PetNicknames/Windowing/Windows/PetListWindow.cs	317	internal-id	-	##Listbox_{0}			
+5e2d0d6efd	PetRenamer/PetNicknames/Windowing/Windows/PetListWindow.cs	321	translate	P1	Nickname:	Nickname=暱稱#Addon:15207:0	暱稱：	
+b4e7ac89f7	PetRenamer/PetNicknames/Windowing/Windows/PetListWindow.cs	321	internal-id	-	##NicknameInput_{0}			
+8ea49c731e	PetRenamer/PetNicknames/Windowing/Windows/PetListWindow.cs	328	translate	P1	Nickname:	Nickname=暱稱#Addon:15207:0	暱稱：	
+4963650847	PetRenamer/PetNicknames/Windowing/Windows/PetListWindow.cs	331	translate	P1	Pet:	!Pet=召喚獸#Addon:8588:0	寵物：	
+36a58759ed	PetRenamer/PetNicknames/Windowing/Windows/PetListWindow.cs	332	translate	P1	ID:	!ID=編號#Addon:1897:0	ID：	
+5db1ba70a9	PetRenamer/PetNicknames/Windowing/Windows/PetListWindow.cs	343	internal-id	-	##Listbox_{0}			
+b8ce500b0a	PetRenamer/PetNicknames/Windowing/Windows/PetListWindow.cs	351	internal-id	-	##Listbox_{0}			
+ab8512e9c4	PetRenamer/PetNicknames/Windowing/Windows/PetListWindow.cs	355	translate	P1	Username:		玩家名稱：	
+cd83f81e9e	PetRenamer/PetNicknames/Windowing/Windows/PetListWindow.cs	377	translate	P1	Username:		玩家名稱：	
+4f923b3d23	PetRenamer/PetNicknames/Windowing/Windows/PetListWindow.cs	397	preserve	-	{0}			
+ce688e6024	PetRenamer/PetNicknames/Windowing/Windows/PetListWindow.cs	404	preserve	-	UserListElement.WarningOldUser			
+9e6bcbf055	PetRenamer/PetNicknames/Windowing/Windows/PetListWindow.cs	408	preserve	-	UserListElement.WarningIPC			
+0b1a397656	PetRenamer/PetNicknames/Windowing/Windows/PetListWindow.cs	418	preserve	-	ClearButton.Label			
+43b322878d	PetRenamer/PetNicknames/Windowing/Windows/PetListWindow.cs	418	preserve	-	PetRenameNode.Clear			
+b5b3680b17	PetRenamer/PetNicknames/Windowing/Windows/PetListWindow.cs	427	translate	P1	Homeworld:		原始伺服器：	
+82c43cf93b	PetRenamer/PetNicknames/Windowing/Windows/PetListWindow.cs	428	translate	P1	Pet Count:	!Pet=召喚獸#Addon:8588:0	寵物數量：	
+3160817790	PetRenamer/PetNicknames/Windowing/Windows/PetListWindow.cs	585	preserve	-				
+efe8dba200	PetRenamer/PetNicknames/Windowing/Windows/PetListWindow.cs	641	preserve	-				
+49fe474050	PetRenamer/PetNicknames/Windowing/Windows/PetRenameWindow.cs	49	translate	P0	Pet Rename Window	!Pet=召喚獸#Addon:8588:0	寵物改名視窗	
+a071b20ee8	PetRenamer/PetNicknames/Windowing/Windows/PetRenameWindow.cs	259	internal-id	-	##RenameHolder			
+303686e957	PetRenamer/PetNicknames/Windowing/Windows/PetRenameWindow.cs	275	preserve	-	PetRenameNode.PleaseSummonWarning			
+df837c28e2	PetRenamer/PetNicknames/Windowing/Windows/PetRenameWindow.cs	285	translate	P1	{0}:		{0}：	Loc.F template for the label with a colon
+089db8aeb9	PetRenamer/PetNicknames/Windowing/Windows/PetRenameWindow.cs	285	preserve	-	PetRenameNode.Species			
+c6678462b8	PetRenamer/PetNicknames/Windowing/Windows/PetRenameWindow.cs	285	preserve	-	PetRenameNode.Species2			
+506248d9ce	PetRenamer/PetNicknames/Windowing/Windows/PetRenameWindow.cs	285	preserve	-	...			
+ab0b0522b4	PetRenamer/PetNicknames/Windowing/Windows/PetRenameWindow.cs	286	translate	P1	ID:	!ID=編號#Addon:1897:0	ID：	
+46893204f2	PetRenamer/PetNicknames/Windowing/Windows/PetRenameWindow.cs	286	preserve	-	...			
+976c254ff6	PetRenamer/PetNicknames/Windowing/Windows/PetRenameWindow.cs	287	translate	P1	{0}:		{0}：	Loc.F template for the label with a colon
+fac03ade96	PetRenamer/PetNicknames/Windowing/Windows/PetRenameWindow.cs	287	preserve	-	PetRenameNode.Race			
+ccd0152aee	PetRenamer/PetNicknames/Windowing/Windows/PetRenameWindow.cs	287	preserve	-	...			
+06cd40186b	PetRenamer/PetNicknames/Windowing/Windows/PetRenameWindow.cs	288	translate	P1	{0}:		{0}：	Loc.F template for the label with a colon
+b9035954f6	PetRenamer/PetNicknames/Windowing/Windows/PetRenameWindow.cs	288	preserve	-	PetRenameNode.Behaviour			
+cec86784c0	PetRenamer/PetNicknames/Windowing/Windows/PetRenameWindow.cs	288	preserve	-	...			
+83c993d028	PetRenamer/PetNicknames/Windowing/Windows/PetRenameWindow.cs	290	translate	P1	{0}:		{0}：	Loc.F template for the label with a colon
+3d507eaebc	PetRenamer/PetNicknames/Windowing/Windows/PetRenameWindow.cs	290	preserve	-	PetRenameNode.Nickname			
+6ace0f01cd	PetRenamer/PetNicknames/Windowing/Windows/PetRenameWindow.cs	314	internal-id	-	##image			
+da62e36c02	PetRenamer/PetNicknames/WritingAndParsing/DataParser.cs	113	translate	P0	Incoming parse data is empty.		傳入的解析資料為空。	wrapped at use: Windowing/Windows/PetListWindow.cs:218 (InvalidParseResult.Reason is also logged, so it stays English at the source)
+146a9da78e	PetRenamer/PetNicknames/WritingAndParsing/DataParser.cs	120	translate	P0	Data is not Pet Nicknames data.	!Pet=召喚獸#Addon:8588:0	資料不是 Pet Nicknames 資料。	wrapped at use: Windowing/Windows/PetListWindow.cs:218 (InvalidParseResult.Reason is also logged, so it stays English at the source)
+0087c81f94	PetRenamer/PetNicknames/WritingAndParsing/DataParser.cs	125	translate	P0	Invalid Parse Version.		解析版本無效。	wrapped at use: Windowing/Windows/PetListWindow.cs:218 (InvalidParseResult.Reason is also logged, so it stays English at the source)
+938a128793	PetRenamer/PetNicknames/WritingAndParsing/DataWriter.cs	26	preserve	-	{0}{1}{2}			
+e130c2ef9f	PetRenamer/PetNicknames/WritingAndParsing/DataWriter.cs	46	preserve	-	[{0},{1},{2},{3},{4}]			
+ab52bef748	PetRenamer/PetNicknames/WritingAndParsing/DataWriter.cs	57	preserve	-	G			
+98b27233ce	PetRenamer/PetNicknames/WritingAndParsing/DataWriter.cs	57	external-schema	-	null			export format token
+9cb745842e	PetRenamer/PetNicknames/WritingAndParsing/DataWriter.cs	58	preserve	-	G			
+0bd38c5991	PetRenamer/PetNicknames/WritingAndParsing/DataWriter.cs	58	external-schema	-	null			export format token
+e8af2a1683	PetRenamer/PetNicknames/WritingAndParsing/DataWriter.cs	70	preserve	-	{0}{1}{2}{3}{4}{5}{6}			
+8eda0f04dd	PetRenamer/PetNicknames/WritingAndParsing/Enums/ParseVersion.cs	8	external-schema	-	[PetExport]			export format header
+d77dfcdd7f	PetRenamer/PetNicknames/WritingAndParsing/Enums/ParseVersion.cs	10	external-schema	-	[PetNicknames(2)]			export format header
+be2d9c0ae8	PetRenamer/PetNicknames/WritingAndParsing/Enums/ParseVersion.cs	12	external-schema	-	[PetNicknames(3)]			export format header
+a543963ae2	PetRenamer/PetNicknames/WritingAndParsing/Enums/ParseVersion.cs	14	external-schema	-	[PetNicknames(4)]			export format header
+ea3eba9db4	PetRenamer/PetNicknames/WritingAndParsing/ParserElements/DataParserVersion1.cs	17	translate	P0	Splitlines was not of length < 3		分行長度不足 3	wrapped at use: Windowing/Windows/PetListWindow.cs:218 (InvalidParseResult.Reason is also logged, so it stays English at the source)
+7b3efe7e8b	PetRenamer/PetNicknames/WritingAndParsing/ParserElements/DataParserVersion1.cs	24	translate	P0	Homeworld parse failed		原始伺服器解析失敗	wrapped at use: Windowing/Windows/PetListWindow.cs:218 (InvalidParseResult.Reason is also logged, so it stays English at the source)
+7757d33cde	PetRenamer/PetNicknames/WritingAndParsing/ParserElements/DataParserVersion1.cs	43	parser	-	ID:			
+6264deb868	PetRenamer/PetNicknames/WritingAndParsing/ParserElements/DataParserVersion1.cs	43	parser	-				
+467265437e	PetRenamer/PetNicknames/WritingAndParsing/ParserElements/DataParserVersion1.cs	47	parser	-	Name:			
+b39dc93fd0	PetRenamer/PetNicknames/WritingAndParsing/ParserElements/DataParserVersion1.cs	47	parser	-				
+a785044552	PetRenamer/PetNicknames/WritingAndParsing/ParserElements/DataParserVersion1.cs	57	translate	P0	IDs and Names don't match up		ID 與名稱不相符	wrapped at use: Windowing/Windows/PetListWindow.cs:218 (InvalidParseResult.Reason is also logged, so it stays English at the source)
+d765be3da8	PetRenamer/PetNicknames/WritingAndParsing/ParserElements/DataParserVersion2.cs	17	translate	P0	Splitlines was not of length < 5		分行長度不足 5	wrapped at use: Windowing/Windows/PetListWindow.cs:218 (InvalidParseResult.Reason is also logged, so it stays English at the source)
+6e7302eb31	PetRenamer/PetNicknames/WritingAndParsing/ParserElements/DataParserVersion2.cs	24	translate	P0	Homeworld parse failed		原始伺服器解析失敗	wrapped at use: Windowing/Windows/PetListWindow.cs:218 (InvalidParseResult.Reason is also logged, so it stays English at the source)
+1902991b66	PetRenamer/PetNicknames/WritingAndParsing/ParserElements/DataParserVersion2.cs	29	translate	P0	ContentID parse failed		ContentID 解析失敗	wrapped at use: Windowing/Windows/PetListWindow.cs:218 (InvalidParseResult.Reason is also logged, so it stays English at the source)
+91902b327b	PetRenamer/PetNicknames/WritingAndParsing/ParserElements/DataParserVersion2.cs	36	translate	P0	Soft Skeletons Array parse failed		Soft Skeletons 陣列解析失敗	wrapped at use: Windowing/Windows/PetListWindow.cs:218 (InvalidParseResult.Reason is also logged, so it stays English at the source)
+b562ac38fc	PetRenamer/PetNicknames/WritingAndParsing/ParserElements/DataParserVersion2.cs	70	translate	P0	IDs and Names don't match up		ID 與名稱不相符	wrapped at use: Windowing/Windows/PetListWindow.cs:218 (InvalidParseResult.Reason is also logged, so it stays English at the source)
+a2392d3925	PetRenamer/PetNicknames/WritingAndParsing/ParserElements/DataParserVersion2.cs	78	parser	-	[			
+aaca5e292a	PetRenamer/PetNicknames/WritingAndParsing/ParserElements/DataParserVersion2.cs	78	parser	-	]			
+940b85983f	PetRenamer/PetNicknames/WritingAndParsing/ParserElements/DataParserVersion2.cs	80	preserve	-	,			
+4733ca0e21	PetRenamer/PetNicknames/WritingAndParsing/ParserElements/DataParserVersion3.cs	26	translate	P0	Splitlines was not of length < 5		分行長度不足 5	wrapped at use: Windowing/Windows/PetListWindow.cs:218 (InvalidParseResult.Reason is also logged, so it stays English at the source)
+0f6d5fb033	PetRenamer/PetNicknames/WritingAndParsing/ParserElements/DataParserVersion3.cs	33	translate	P0	Homeworld parse failed		原始伺服器解析失敗	wrapped at use: Windowing/Windows/PetListWindow.cs:218 (InvalidParseResult.Reason is also logged, so it stays English at the source)
+20b155718c	PetRenamer/PetNicknames/WritingAndParsing/ParserElements/DataParserVersion3.cs	38	translate	P0	ContentID parse failed		ContentID 解析失敗	wrapped at use: Windowing/Windows/PetListWindow.cs:218 (InvalidParseResult.Reason is also logged, so it stays English at the source)
+fa1897a07c	PetRenamer/PetNicknames/WritingAndParsing/ParserElements/DataParserVersion3.cs	45	translate	P0	Soft Skeletons Array parse failed		Soft Skeletons 陣列解析失敗	wrapped at use: Windowing/Windows/PetListWindow.cs:218 (InvalidParseResult.Reason is also logged, so it stays English at the source)
+1a5a1f1c7f	PetRenamer/PetNicknames/WritingAndParsing/ParserElements/DataParserVersion3.cs	84	translate	P0	IDs and Names don't match up		ID 與名稱不相符	wrapped at use: Windowing/Windows/PetListWindow.cs:218 (InvalidParseResult.Reason is also logged, so it stays English at the source)
+290cf9701e	PetRenamer/PetNicknames/WritingAndParsing/ParserElements/DataParserVersion3.cs	92	parser	-	[			
+670c599299	PetRenamer/PetNicknames/WritingAndParsing/ParserElements/DataParserVersion3.cs	92	parser	-	]			
+aef7161839	PetRenamer/PetNicknames/WritingAndParsing/ParserElements/DataParserVersion3.cs	94	preserve	-	,			
+0898f9ff02	PetRenamer/PetNicknames/WritingAndParsing/ParserElements/DataParserVersion4.cs	30	translate	P0	Splitlines was not of length < 5		分行長度不足 5	wrapped at use: Windowing/Windows/PetListWindow.cs:218 (InvalidParseResult.Reason is also logged, so it stays English at the source)
+875b38be98	PetRenamer/PetNicknames/WritingAndParsing/ParserElements/DataParserVersion4.cs	37	translate	P0	Homeworld parse failed		原始伺服器解析失敗	wrapped at use: Windowing/Windows/PetListWindow.cs:218 (InvalidParseResult.Reason is also logged, so it stays English at the source)
+14b803ddc6	PetRenamer/PetNicknames/WritingAndParsing/ParserElements/DataParserVersion4.cs	42	translate	P0	ContentID parse failed		ContentID 解析失敗	wrapped at use: Windowing/Windows/PetListWindow.cs:218 (InvalidParseResult.Reason is also logged, so it stays English at the source)
+d158b577b7	PetRenamer/PetNicknames/WritingAndParsing/ParserElements/DataParserVersion4.cs	49	translate	P0	Soft Skeletons Array parse failed		Soft Skeletons 陣列解析失敗	wrapped at use: Windowing/Windows/PetListWindow.cs:218 (InvalidParseResult.Reason is also logged, so it stays English at the source)
+4cd65957ec	PetRenamer/PetNicknames/WritingAndParsing/ParserElements/DataParserVersion4.cs	98	translate	P0	IDs and Names don't match up		ID 與名稱不相符	wrapped at use: Windowing/Windows/PetListWindow.cs:218 (InvalidParseResult.Reason is also logged, so it stays English at the source)
+975e9474c4	PetRenamer/PetNicknames/WritingAndParsing/ParserElements/DataParserVersion4.cs	103	translate	P0	IDs and SkeletonTypes don't match up		ID 與骨架類型不相符	wrapped at use: Windowing/Windows/PetListWindow.cs:218 (InvalidParseResult.Reason is also logged, so it stays English at the source)
+20995eb3e4	PetRenamer/PetNicknames/WritingAndParsing/ParserElements/DataParserVersion4.cs	108	translate	P0	Names and SkeletonTypes don't match up		名稱與骨架類型不相符	wrapped at use: Windowing/Windows/PetListWindow.cs:218 (InvalidParseResult.Reason is also logged, so it stays English at the source)
+e7f9fe4b5b	PetRenamer/PetNicknames/WritingAndParsing/ParserElements/DataParserVersion4.cs	143	parser	-	[			
+e070777b4d	PetRenamer/PetNicknames/WritingAndParsing/ParserElements/DataParserVersion4.cs	143	parser	-	]			
+6e1f34e07f	PetRenamer/PetNicknames/WritingAndParsing/ParserElements/DataParserVersion4.cs	145	preserve	-	,			
+eeab1e05c6	PetRenamer/PetRenamer.json	4	hardcoded	P0	Give your minions, Carbuncles and Faeries cute nicknames\nand share them with your friends.	Carbuncle=卡邦庫爾#BNpcName:10261:0	為你的寵物、卡邦庫爾與小仙女取可愛的暱稱，\n並與朋友分享。	glossary: faerie=小仙女
+fb7354716a	PetRenamer/PetRenamer.json	5	hardcoded	P0	Give your minions, Carbuncles and Faeries cute nicknames\nand share them with your friends.	Carbuncle=卡邦庫爾#BNpcName:10261:0	為你的寵物、卡邦庫爾與小仙女取可愛的暱稱，\n並與朋友分享。	glossary: faerie=小仙女
+f1005aadad	PetRenamer/PetRenamerPlugin.cs	63	preserve	-	Unknown Version			fallback of the assembly version shown as v{version}

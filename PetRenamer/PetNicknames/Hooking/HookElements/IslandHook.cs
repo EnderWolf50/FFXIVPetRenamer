@@ -114,7 +114,7 @@ internal unsafe class IslandHook : HookableElement, IIslandHook
                 DalamudServices.NotificationManager.AddNotification(new Notification()
                 {
                     Type = NotificationType.Warning,
-                    Content = "Pet Nicknames was unable to resolve the owner of this island. Please rejoin this island.",
+                    Content = Loc.T("Pet Nicknames was unable to resolve the owner of this island. Please rejoin this island."),
                 });
             }
         }

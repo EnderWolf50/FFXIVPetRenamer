@@ -39,7 +39,7 @@ internal static class PlayerImage
 
         if (ImGui.IsItemHovered())
         {
-            ImGui.SetTooltip("Redownload profile Picture");
+            ImGui.SetTooltip(Loc.T("Redownload profile Picture"));
         }
 
         ImGui.EndDisabled();

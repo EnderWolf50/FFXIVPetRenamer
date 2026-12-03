@@ -46,7 +46,7 @@ internal static class ColourPicker
         {
             Vector3 temporaryColour = colourHolder ?? Vector3.One;
 
-            if (EraserButton.Draw(size, Translator.GetLine("ClearButton.ColourLabel"), "Clear Colour"))
+            if (EraserButton.Draw(size, Translator.GetLine("ClearButton.ColourLabel"), Loc.T("Clear Colour")))
             {
                 colour = null;
                 edited = true;

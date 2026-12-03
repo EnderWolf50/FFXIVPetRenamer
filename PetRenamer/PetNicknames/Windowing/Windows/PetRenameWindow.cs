@@ -46,7 +46,7 @@ internal class PetRenameWindow : PetWindow
     private ISharedImmediateTexture? ActivePetTexture;
 
     public PetRenameWindow(WindowHandler windowHandler, DalamudServices dalamudServices, IPetServices petServices, IPettableUserList userList, IPettableDirtyListener dirtyListener) 
-        : base(windowHandler, dalamudServices, petServices.Configuration, "Pet Rename Window", ImGuiWindowFlags.NoScrollbar | ImGuiWindowFlags.NoScrollWithMouse)
+        : base(windowHandler, dalamudServices, petServices.Configuration, Loc.Label("Pet Rename Window"), ImGuiWindowFlags.NoScrollbar | ImGuiWindowFlags.NoScrollWithMouse)
     {
         UserList = userList;
         PetServices = petServices;
@@ -282,12 +282,12 @@ internal class PetRenameWindow : PetWindow
 
     private void DrawPetData()
     {
-        LabledLabel.Draw($"{Translator.GetLine(CurrentMode == PetWindowMode.Minion ? "PetRenameNode.Species" : "PetRenameNode.Species2")}:", ActivePetData?.BaseSingular ?? Translator.GetLine("..."), WindowHandler.StretchingBar);
-        LabledLabel.Draw("ID:", ActivePetData?.Model.SkeletonId.ToString() ?? Translator.GetLine("..."), WindowHandler.StretchingBar);
-        LabledLabel.Draw($"{Translator.GetLine("PetRenameNode.Race")}:", ActivePetData?.RaceName ?? Translator.GetLine("..."), WindowHandler.StretchingBar);
-        LabledLabel.Draw($"{Translator.GetLine("PetRenameNode.Behaviour")}:", ActivePetData?.BehaviourName ?? Translator.GetLine("..."), WindowHandler.StretchingBar);
+        LabledLabel.Draw(Loc.F("{0}:", Translator.GetLine(CurrentMode == PetWindowMode.Minion ? "PetRenameNode.Species" : "PetRenameNode.Species2")), ActivePetData?.BaseSingular ?? Translator.GetLine("..."), WindowHandler.StretchingBar);
+        LabledLabel.Draw(Loc.T("ID:"), ActivePetData?.Model.SkeletonId.ToString() ?? Translator.GetLine("..."), WindowHandler.StretchingBar);
+        LabledLabel.Draw(Loc.F("{0}:", Translator.GetLine("PetRenameNode.Race")), ActivePetData?.RaceName ?? Translator.GetLine("..."), WindowHandler.StretchingBar);
+        LabledLabel.Draw(Loc.F("{0}:", Translator.GetLine("PetRenameNode.Behaviour")), ActivePetData?.BehaviourName ?? Translator.GetLine("..."), WindowHandler.StretchingBar);
 
-        if (RenameLabel.Draw($"{Translator.GetLine("PetRenameNode.Nickname")}:", ActiveCustomName == ActualCustomName, ref ActiveCustomName, ref ActiveEdgeColour, ref ActiveTextColour, WindowHandler.StretchingBar))
+        if (RenameLabel.Draw(Loc.F("{0}:", Translator.GetLine("PetRenameNode.Nickname")), ActiveCustomName == ActualCustomName, ref ActiveCustomName, ref ActiveEdgeColour, ref ActiveTextColour, WindowHandler.StretchingBar))
         {
             OnSave(ActiveCustomName, ActiveEdgeColour, ActiveTextColour);
         }

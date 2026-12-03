@@ -17,7 +17,7 @@ internal class KofiWindow : PetWindow
     protected override bool HasModeToggle  { get; } = false;
 
     public KofiWindow(WindowHandler windowHandler, DalamudServices dalamudServices, Configuration configuration) 
-        : base(windowHandler, dalamudServices, configuration, "Pet Nicknames Kofi-Window", ImGuiWindowFlags.None) { }
+        : base(windowHandler, dalamudServices, configuration, Loc.Label("Pet Nicknames Kofi-Window"), ImGuiWindowFlags.None) { }
 
     protected override void OnDraw()
     {

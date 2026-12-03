@@ -27,7 +27,7 @@ internal class PetConfigWindow : PetWindow
 
     private readonly IPluginWatcher PluginWatcher;
 
-    public PetConfigWindow(WindowHandler windowHandler, DalamudServices dalamudServices, Configuration configuration, IPluginWatcher pluginWatcher) : base(windowHandler, dalamudServices, configuration, "Pet Config Window", ImGuiWindowFlags.None)
+    public PetConfigWindow(WindowHandler windowHandler, DalamudServices dalamudServices, Configuration configuration, IPluginWatcher pluginWatcher) : base(windowHandler, dalamudServices, configuration, Loc.Label("Pet Config Window"), ImGuiWindowFlags.None)
     {
         PluginWatcher = pluginWatcher;
 
@@ -107,13 +107,13 @@ internal class PetConfigWindow : PetWindow
 
         ImGui.SetNextItemWidth(width);
 
-        if (ImGui.BeginCombo(title, elements[configurationInt], ImGuiComboFlags.PopupAlignLeft))
+        if (ImGui.BeginCombo(Loc.T(title), Loc.T(elements[configurationInt]), ImGuiComboFlags.PopupAlignLeft))
         {
             for (int i = 0; i < elements.Length; i++)
             {
                 bool elementIsCurrent = i == configurationInt;
 
-                if (ImGui.Selectable(elements[i], elementIsCurrent, ImGuiSelectableFlags.AllowDoubleClick))
+                if (ImGui.Selectable(Loc.T(elements[i]), elementIsCurrent, ImGuiSelectableFlags.AllowDoubleClick))
                 {
                     configurationInt = i;
 

@@ -158,17 +158,21 @@ internal static class Translator
             else if (Language == PetNicknamesLanguage.Japanese) language = ClientLanguage.Japanese;
         }
 
-        if (language == ClientLanguage.German) return GetTranslation(ref GermanTranslations, identifier);
-        if (language == ClientLanguage.French) return GetTranslation(ref FrenchTranslations, identifier);
-        if (language == ClientLanguage.Japanese) return GetTranslation(ref JapaneseTranslations, identifier);
+        // Only the Default setting follows the Dalamud interface language (Loc, Traditional Chinese); an explicit choice keeps the text of that language.
+        bool useCatalog = Language == PetNicknamesLanguage.Default;
 
-        return GetTranslation(ref EnglishTranslations, identifier);
+        if (language == ClientLanguage.German) return GetTranslation(ref GermanTranslations, identifier, useCatalog);
+        if (language == ClientLanguage.French) return GetTranslation(ref FrenchTranslations, identifier, useCatalog);
+        if (language == ClientLanguage.Japanese) return GetTranslation(ref JapaneseTranslations, identifier, useCatalog);
+
+        return GetTranslation(ref EnglishTranslations, identifier, useCatalog);
     }
 
-    static string GetTranslation(ref Dictionary<string, string> translationDictionary, string identifier)
+    // The English dictionary text goes through the Traditional Chinese catalog (Loc.T keys it by that English text); text of another language and unknown identifiers do not.
+    static string GetTranslation(ref Dictionary<string, string> translationDictionary, string identifier, bool useCatalog)
     {
-        if (translationDictionary.TryGetValue(identifier, out string? translation)) return translation;
-        if (EnglishTranslations.TryGetValue(identifier, out string? englishTranslations)) return englishTranslations;
+        if (translationDictionary.TryGetValue(identifier, out string? translation)) return useCatalog && ReferenceEquals(translationDictionary, EnglishTranslations) ? Loc.T(translation) : translation;
+        if (EnglishTranslations.TryGetValue(identifier, out string? englishTranslations)) return useCatalog ? Loc.T(englishTranslations) : englishTranslations;
 
         return identifier;
     }

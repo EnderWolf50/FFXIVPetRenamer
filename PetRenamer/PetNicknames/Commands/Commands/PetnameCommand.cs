@@ -85,7 +85,7 @@ internal partial class PetnameCommand : Command
 
         if (currentState == CommandState.INVALID)
         {
-            throw new PetNicknamesCommandArgumentException($"'{lastCommandPart}' is invalid syntax. Use: set|clear|help");
+            throw new PetNicknamesCommandArgumentException(Loc.F("'{0}' is invalid syntax. Use: set|clear|help", lastCommandPart));
         }
         else if (currentState == CommandState.Help)
         {
@@ -97,7 +97,7 @@ internal partial class PetnameCommand : Command
 
         if (targetState == TargetState.INVALID)
         {
-            throw new PetNicknamesCommandArgumentException($"'{lastCommandPart}' is invalid syntax. Use: target|minion|pet|\"PETNAME\"|\"0000\"");
+            throw new PetNicknamesCommandArgumentException(Loc.F("'{0}' is invalid syntax. Use: target|minion|pet|\"PETNAME\"|\"0000\"", lastCommandPart));
         }
 
         if (!GetEntry(targetState))
@@ -318,12 +318,12 @@ internal partial class PetnameCommand : Command
 
                 if (current == null)
                 {
-                    throw new PetNicknamesCommandArgumentException("You didn't provide a valid argument.");
+                    throw new PetNicknamesCommandArgumentException(Loc.T("You didn't provide a valid argument."));
                 }
 
                 if (current.IsNullOrWhitespace())
                 {
-                    throw new PetNicknamesCommandArgumentException("You didn't provide a valid argument.");
+                    throw new PetNicknamesCommandArgumentException(Loc.T("You didn't provide a valid argument."));
                 }
 
                 break;
@@ -332,7 +332,7 @@ internal partial class PetnameCommand : Command
             case SetState.INVALID:
             default:
             {
-                throw new PetNicknamesCommandArgumentException($"'{lastCommandPart}' is invalid syntax. Use: clear|null|keep|waive|\"NAME\"|<xxx,xxx,xxx>");
+                throw new PetNicknamesCommandArgumentException(Loc.F("'{0}' is invalid syntax. Use: clear|null|keep|waive|\"NAME\"|<xxx,xxx,xxx>", lastCommandPart));
             }
         }
 
@@ -393,75 +393,75 @@ internal partial class PetnameCommand : Command
     {
         DalamudServices.ChatGui.Print
         (
-            "Pet Rename Help: \n" +
+            Loc.T("Pet Rename Help: \n") +
             "\n" +
-            "A Pet Rename command is build as follows:\n" +
-            "    /petname [action] [target selector]\n" +
-            "    /petname [action] [target selector] [nickname]\n" +
-            "    /petname [action] [target selector] [nickname] [edge colour]\n" +
-            "    /petname [action] [target selector] [nickname] [edge colour] [text colour]\n" +
+            Loc.T("A Pet Rename command is build as follows:\n") +
+            Loc.T("    /petname [action] [target selector]\n") +
+            Loc.T("    /petname [action] [target selector] [nickname]\n") +
+            Loc.T("    /petname [action] [target selector] [nickname] [edge colour]\n") +
+            Loc.T("    /petname [action] [target selector] [nickname] [edge colour] [text colour]\n") +
             "\n" +
-            "Example command: /petname set \"Hedgehoglet\" \"George\"\n" +
-            "Or: /petname clear \"Hedgehoglet\"\n" +
-            "Or: /petname set minion \"George\" <100, 100, 100>\n" +
-            "Or: /petname set target \"George\" keep <255, 255, 255>\n" +
-            "Or: /petname set 2442 \"George\" clear keep\n" +
+            Loc.T("Example command: /petname set \"Hedgehoglet\" \"George\"\n") +
+            Loc.T("Or: /petname clear \"Hedgehoglet\"\n") +
+            Loc.T("Or: /petname set minion \"George\" <100, 100, 100>\n") +
+            Loc.T("Or: /petname set target \"George\" keep <255, 255, 255>\n") +
+            Loc.T("Or: /petname set 2442 \"George\" clear keep\n") +
             "\n" +
-            "[action]\n" +
+            Loc.T("[action]\n") +
             "    set\n" +
-            "        Specifies that you want to set the nickname to a new nickname.\n" +
+            Loc.T("        Specifies that you want to set the nickname to a new nickname.\n") +
             "    clear\n" +
-            "        Clears the nickname of the specified target.\n" +
+            Loc.T("        Clears the nickname of the specified target.\n") +
             "    help\n" +
-            "        Displays help information.\n" +
+            Loc.T("        Displays help information.\n") +
             "\n" +
-            "[target selector]\n" +
-            "    \"PET_NAME\"\n" +
-            "        Type the name of the pet (this is NOT case sensitive, but IS client language sensitive).\n" +
+            Loc.T("[target selector]\n") +
+            Loc.T("    \"PET_NAME\"\n") +
+            Loc.T("        Type the name of the pet (this is NOT case sensitive, but IS client language sensitive).\n") +
             "    0000\n" +
-            "        The ID of a minion or battle pet. These can be found in the /petlist or in the games build in sheets. (Battle pets require the - marker)\n" +
+            Loc.T("        The ID of a minion or battle pet. These can be found in the /petlist or in the games build in sheets. (Battle pets require the - marker)\n") +
             "    minion\n" +
-            "        Your currently used minion.\n" +
+            Loc.T("        Your currently used minion.\n") +
             "    pet\n" +
-            "        Your currently used pet (Think Carbuncle, Faerie, Esteem).\n" +
+            Loc.T("        Your currently used pet (Think Carbuncle, Faerie, Esteem).\n") +
             "    target\n" +
-            "        Your current target (Note you can only nickname your OWN pets and minions).\n" +
+            Loc.T("        Your current target (Note you can only nickname your OWN pets and minions).\n") +
             "\n" +
-            "[nickname]\n" +
-            "    \"NICKNAME\"\n" +
-            "        The new nickname the pet will adopt.\n" +
+            Loc.T("[nickname]\n") +
+            Loc.T("    \"NICKNAME\"\n") +
+            Loc.T("        The new nickname the pet will adopt.\n") +
             "    clear\n" +
-            "        Clears the nickname of the specified target.\n" +
+            Loc.T("        Clears the nickname of the specified target.\n") +
             "    null\n" +
-            "        Clears the nickname of the specified target.\n" +
+            Loc.T("        Clears the nickname of the specified target.\n") +
             "    keep\n" +
-            "        Keeps the nickname of the specified target.\n" +
+            Loc.T("        Keeps the nickname of the specified target.\n") +
             "    waive\n" +
-            "        Keeps the nickname of the specified target.\n" +
+            Loc.T("        Keeps the nickname of the specified target.\n") +
             "\n" +
-            "[edge colour]\n" +
+            Loc.T("[edge colour]\n") +
             "    <R, G, B>\n" +
-            "        The new edge colour the pet will adopt.\n" +
+            Loc.T("        The new edge colour the pet will adopt.\n") +
             "    clear\n" +
-            "        Clears the edge colour of the specified target.\n" +
+            Loc.T("        Clears the edge colour of the specified target.\n") +
             "    null\n" +
-            "        Clears the edge colour of the specified target.\n" +
+            Loc.T("        Clears the edge colour of the specified target.\n") +
             "    keep\n" +
-            "        Keeps the edge colour of the specified target.\n" +
+            Loc.T("        Keeps the edge colour of the specified target.\n") +
             "    waive\n" +
-            "        Keeps the edge colour of the specified target.\n" +
+            Loc.T("        Keeps the edge colour of the specified target.\n") +
             "\n" +
-            "[text colour]\n" +
+            Loc.T("[text colour]\n") +
             "    <R, G, B>\n" +
-            "        The new text colour the pet will adopt.\n" +
+            Loc.T("        The new text colour the pet will adopt.\n") +
             "    clear\n" +
-            "        Clears the text colour of the specified target.\n" +
+            Loc.T("        Clears the text colour of the specified target.\n") +
             "    null\n" +
-            "        Clears the text colour of the specified target.\n" +
+            Loc.T("        Clears the text colour of the specified target.\n") +
             "    keep\n" +
-            "        Keeps the text colour of the specified target.\n" +
+            Loc.T("        Keeps the text colour of the specified target.\n") +
             "    waive\n" +
-            "        Keeps the text colour of the specified target.\n"
+            Loc.T("        Keeps the text colour of the specified target.\n")
         );
     }
 
@@ -500,25 +500,25 @@ internal partial class PetnameCommand : Command
     [MethodImpl(MethodImplOptions.AggressiveInlining)]
     private void ThrowArgumentException()
     {
-        throw new PetNicknamesCommandArgumentException("Missing arguments. Use \"/petname help\" for more information.");
+        throw new PetNicknamesCommandArgumentException(Loc.T("Missing arguments. Use \"/petname help\" for more information."));
     }
 
     [MethodImpl(MethodImplOptions.AggressiveInlining)]
     private void ThrowTargetNotFoundException()
     {
-        throw new PetNicknamesCommandArgumentException("Target could not be found.");
+        throw new PetNicknamesCommandArgumentException(Loc.T("Target could not be found."));
     }
 
     [MethodImpl(MethodImplOptions.AggressiveInlining)]
     private void ThrowNewNoPlayerFoundException()
     {
-        throw new PetNicknamesCommandArgumentException("Local player could not be found.");
+        throw new PetNicknamesCommandArgumentException(Loc.T("Local player could not be found."));
     }
 
     [MethodImpl(MethodImplOptions.AggressiveInlining)]
     private void ThrowNewErrorException()
     {
-        throw new PetNicknamesCommandArgumentException("An unknown error occurred whilst parsing this command.");
+        throw new PetNicknamesCommandArgumentException(Loc.T("An unknown error occurred whilst parsing this command."));
     }
 
     [MethodImpl(MethodImplOptions.AggressiveInlining)]
