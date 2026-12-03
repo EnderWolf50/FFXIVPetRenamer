@@ -1,0 +1,60 @@
+# PetRenamer Taiwan API 13 maintenance
+
+## Lineage
+
+- Upstream: <https://github.com/Glyceri/FFXIVPetRenamer> (remote `upstream`, default branch `main`). Fork: <https://github.com/EnderWolf50/FFXIVPetRenamer> (remote `origin`, default branch `api13`).
+- Base: `2f33dae2e657e30366d416cb0c035e9fc1ef4a80` ("Merge branch 'Release2.7.1.0'", 2025-11-26), tag `2.7.1.0`. At this commit `PetRenamer/PetRenamer.csproj` uses `Dalamud.NET.Sdk/13.0.0`, `net9.0-windows7.0`, `Version` `2.7.1.0`, and lockfile restore.
+- Evidence: the next upstream commit moving `Dalamud.NET.Sdk` is `1b29233` ("Merge branch 'Develop'", 2025-12-19), whose first parent is the base. It moves the SDK from `13.0.0` to `14.0.1`, the target framework to `net10.0-windows7` and `Version` to `2.8.0.0`; its merged branch carries "API 14, Added quickPanel context menu" (`97a9d3b`).
+- Submodules: none.
+- Other remotes compared: none. No Traditional Chinese fork of the plugin was found (cycleapple has none).
+- Local commits on `api13`: `86e4c13` (Taiwan client text), then this record and `AGENTS.md`.
+
+## Changes
+
+The Taiwan runtime reports `ClientLanguage.TraditionalChinese`. Upstream's language switches send it to their English default arm, so these features read English text the Taiwan client never shows. Each Taiwan pattern comes from the Taiwan client's sheets (raw rows read with Lumina, placeholders included), matched to upstream's English and Japanese patterns by sheet and row on xivapi.
+
+- `PetRenamer/PetNicknames/Chat/ChatElements/PetGlamourChat.cs`: `/petmirage` messages. Added `ClientLanguage.TraditionalChinese` arms with `changeRegexTw` (LogMessage 3840, `下一次召喚的<string(lstr1)>外貌變更為<string(lstr2)>。`), `resetRegexTw` (LogMessage 3841, `下一次召喚的<string(lstr1)>外貌恢復為原樣。`) and `fullRegexTw` (Addon 3569, `目前的召喚獸外貌設定如下`, English "Pet glamour settings").
+- `PetRenamer/PetNicknames/Hooking/HookElements/IslandHook.cs`: Island Sanctuary owner detection from the `SelectYesno` prompt. Added arms with `fullRegexTw` (`custom/007/CtsMjiEntrance_00798` row 4, `要前往你的小島嗎？`, English "Travel to your island?") and `visitRegexTw` (Addon 15310, `確定要前往<string(lstr1)>的小島嗎？`, English "Travel to UNKNOWN's island?"). Without them every island visit raises the "unable to resolve the owner of this island" warning.
+- `PetRenamer/PetNicknames/Services/ServiceWrappers/SheetsWrapper.cs`: `traditionalChineseNames` for `NameToSoftSkeletonIndex`, in upstream's order Carbuncle, Garuda-Egi, Titan-Egi, Ifrit-Egi, Eos: Pet rows 23, 29, 28, 27 and 6 (`卡邦庫爾`, `迦樓羅-艾基`, `泰坦-艾基`, `伊弗利特-艾基`, `朝日小仙女`). The glamour handlers map the summoned pet's name to its class through this list.
+- `PetRenamer/PetNicknames/Chat/ChatElements/EmoteChatElement.cs`: `LanguageIsJapanese` also holds for `TraditionalChinese`, so emote text replaces a pet name without the `\b` word-boundary check. In .NET every CJK character is a word character, so a name embedded in Chinese text has no `\b` around it, the same reason upstream skips the check for Japanese.
+
+Left as upstream (English fallback, still works): `PetSheetData.GetList` adds the English starters `the ` and empty to pet names, harmless for Chinese text; `TranslatorSystem/Translator.cs` shows the English interface (localization is a separate pass, `docs/zh-tw-localization.md` in the home repo).
+
+Survey for the Taiwan client, 2026-12-03:
+
+- `python scripts/sigscan.py FFXIVPetRenamer` (home repo): 4 patterns, 0 missing.
+- Fixed offsets of the plugin's own: `PetRenamer/PetNicknames/Hooking/Structs/PetNicknamesAddonAreaMap.cs` (`TooltipHoveredIndex` at 1864) and `PetNicknamesAddonNaviMap.cs` (at 14896). Not compared with anything; listed as in-game checks.
+
+## Build and package
+
+`$DALAMUD_HOME` (machine-local environment variable) points at the Taiwan Dalamud API 13 injector directory. Pass it explicitly as `DalamudLibPath`.
+
+Build command, run from the repository root:
+
+```bash
+dotnet restore PetRenamer/PetRenamer.csproj --locked-mode "-p:DalamudLibPath=$DALAMUD_HOME/" --nologo
+dotnet build PetRenamer/PetRenamer.csproj -c Release --no-restore "-p:DalamudLibPath=$DALAMUD_HOME/" --nologo
+```
+
+Last verified build: 2026-12-03, commit `86e4c13` (only this record and `AGENTS.md` sit on top):
+
+- `DalamudApiLevel`: 13.
+- `AssemblyVersion`: 2.7.1.0 in the DLL; published as 2.7.1.1 (`twPatch` 1, stamped by the home repo's `scripts/build_plugins.py`).
+- Package: `PetRenamer/bin/Release/PetRenamer/latest.zip`.
+- `latest.zip` SHA-256: `726f183d4b65ad38eb2ff66ed0aed5e4d4d01b7615d1eb0746368ab6dab068e8`.
+
+## Runtime verification
+
+Confirmed in game: none.
+
+Pending in the Taiwan client:
+
+- Load and reload the plugin; `/petname` opens the window. Give a minion and a Carbuncle or Eos a nickname: it shows on the nameplate, target bar, party list and the battle log.
+- Hover a pet on the area map and the minimap: the tooltip shows the nickname (the fixed `TooltipHoveredIndex` offsets).
+- `/召喚獸投影 迦樓羅-艾基 卡邦庫爾-紅寶石` then summon: the nickname of the glamoured pet still applies; `/召喚獸投影 迦樓羅-艾基` resets it. `/召喚獸投影` with no argument lists the settings: the list lines are read with upstream's two-space separator (`spacingRegex`), which the Taiwan list may not use.
+- An emote aimed at a nicknamed pet shows the nickname in chat.
+- Enter your own island, then someone else's: no "unable to resolve the owner of this island" warning, and nicknames on the island follow its owner. The visit pattern assumes the Taiwan prompt writes the name as `<first> <last>` with one space.
+
+## Rebase policy
+
+Do not fast-forward `api13` across the API 14 transition `1b29233`; the base is its first parent, so no newer upstream revision stays on API 13. Review and cherry-pick later upstream fixes individually, only once their API 13 compatibility is shown, and keep the Traditional Chinese arms above.
