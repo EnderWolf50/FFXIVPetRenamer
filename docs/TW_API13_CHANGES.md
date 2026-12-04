@@ -59,7 +59,9 @@ Last verified build: 2026-12-03, commit `86e4c13` (only this record and `AGENTS.
 
 ## Runtime verification
 
-Confirmed in game: none.
+Confirmed in game:
+
+- 2026-12-04, build of `fd88715`: clearing a nickname with the Ctrl+Shift eraser puts the pet's own name back on its nameplate at once.
 
 Pending in the Taiwan client:
 
