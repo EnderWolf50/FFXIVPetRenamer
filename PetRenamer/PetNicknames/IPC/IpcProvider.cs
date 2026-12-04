@@ -23,6 +23,13 @@ internal class IpcProvider : IIpcProvider
     private const string ApiNamespace       = "PetRenamer.";
     private const uint   MajorVersion       = 4;
     private const uint   MinorVersion       = 0;
+
+    // Taiwan API 13: LoporritSync 1.13 only accepts the 3.x IPC (ApiVersion (3, >= 1) and the
+    // pre-4.0 names Ready, Disposing, PlayerDataChanged and Enabled). ApiVersion keeps its name in
+    // 4.0, so it reports the 3.x version; the 3.x names are provided beside the 4.0 ones.
+    private const uint   LegacyMajorVersion = 3;
+    private const uint   LegacyMinorVersion = 2;
+
     private const float  ReleaseInterval    = 8.0f;    // A minimum of 8 seconds has to pass to release data.
 
     private string  lastData                = "[unprepared]";
@@ -48,6 +55,12 @@ internal class IpcProvider : IIpcProvider
     private readonly ICallGateProvider<string, object>  SetPlayerData;
     private readonly ICallGateProvider<ushort, object>  ClearPlayerIPCData;
 
+    // 3.x names (Taiwan API 13, for LoporritSync 1.13)
+    private readonly ICallGateProvider<object>          LegacyReady;
+    private readonly ICallGateProvider<object>          LegacyDisposing;
+    private readonly ICallGateProvider<string, object>  LegacyPlayerDataChanged;
+    private readonly ICallGateProvider<bool>            LegacyEnabledFunction;
+
 
     /* ------------------------ READ ME ------------------------
      * 
@@ -72,7 +85,7 @@ internal class IpcProvider : IIpcProvider
      *          
      *      - ApiVersion <(uint, uint)>:
      *          Call this function to receive back the current IPC API version. (<uint> Majour Version, <uint> Minor Version).
-     *          For this release it should be (4, 0).
+     *          For this release it should be (4, 0). (Taiwan API 13: it reports (3, 2) for LoporritSync 1.13.)
      *
      *      - GetPlayerData <string>:
      *          Call this function to receive the local players pet data. This data is in the form of a string and will return [string.empty] when no local player is found.
@@ -108,6 +121,12 @@ internal class IpcProvider : IIpcProvider
         // Actions
         SetPlayerData           = petNicknamesPlugin.GetIpcProvider<string, object>                         ($"{ApiNamespace}SetPlayerData");
         ClearPlayerIPCData      = petNicknamesPlugin.GetIpcProvider<ushort, object>                         ($"{ApiNamespace}ClearPlayerData");
+
+        // 3.x names
+        LegacyReady             = petNicknamesPlugin.GetIpcProvider<object>                                 ($"{ApiNamespace}Ready");
+        LegacyDisposing         = petNicknamesPlugin.GetIpcProvider<object>                                 ($"{ApiNamespace}Disposing");
+        LegacyPlayerDataChanged = petNicknamesPlugin.GetIpcProvider<string, object>                         ($"{ApiNamespace}PlayerDataChanged");
+        LegacyEnabledFunction   = petNicknamesPlugin.GetIpcProvider<bool>                                   ($"{ApiNamespace}Enabled");
     }
 
     public void OnUpdate(IFramework framework)
@@ -169,6 +188,7 @@ internal class IpcProvider : IIpcProvider
     {
         ApiVersion!.RegisterFunc(VersionDetour);
         EnabledFunction!.RegisterFunc(EnabledDetour);
+        LegacyEnabledFunction!.RegisterFunc(EnabledDetour);
         GetPlayerData!.RegisterFunc(GetPlayerDataDetour);
     }
 
@@ -218,7 +238,7 @@ internal class IpcProvider : IIpcProvider
     // Functions
     public (uint, uint) VersionDetour()
     {
-        return (MajorVersion, MinorVersion);
+        return (LegacyMajorVersion, LegacyMinorVersion);
     }
 
     public bool EnabledDetour()
@@ -242,6 +262,7 @@ internal class IpcProvider : IIpcProvider
         try
         {
             Ready?.SendMessage();
+            LegacyReady?.SendMessage();
         }
         catch (Exception e)
         {
@@ -254,6 +275,7 @@ internal class IpcProvider : IIpcProvider
         try
         {
             Disposing?.SendMessage();
+            LegacyDisposing?.SendMessage();
         }
         catch(Exception e) 
         {
@@ -266,6 +288,12 @@ internal class IpcProvider : IIpcProvider
         try
         {
             PlayerDataChanged?.SendMessage(lastData);
+        }
+        catch { }
+
+        try
+        {
+            LegacyPlayerDataChanged?.SendMessage(lastData);
         }
         catch { }
     }
@@ -307,6 +335,7 @@ internal class IpcProvider : IIpcProvider
         // Functions
         ApiVersion?.UnregisterFunc();
         EnabledFunction?.UnregisterFunc();
+        LegacyEnabledFunction?.UnregisterFunc();
         GetPlayerData?.UnregisterFunc();
     }
 }
