@@ -18,6 +18,10 @@ The Taiwan runtime reports `ClientLanguage.TraditionalChinese`. Upstream's langu
 - `PetRenamer/PetNicknames/Services/ServiceWrappers/SheetsWrapper.cs`: `traditionalChineseNames` for `NameToSoftSkeletonIndex`, in upstream's order Carbuncle, Garuda-Egi, Titan-Egi, Ifrit-Egi, Eos: Pet rows 23, 29, 28, 27 and 6 (`卡邦庫爾`, `迦樓羅-艾基`, `泰坦-艾基`, `伊弗利特-艾基`, `朝日小仙女`). The glamour handlers map the summoned pet's name to its class through this list.
 - `PetRenamer/PetNicknames/Chat/ChatElements/EmoteChatElement.cs`: `LanguageIsJapanese` also holds for `TraditionalChinese`, so emote text replaces a pet name without the `\b` word-boundary check. In .NET every CJK character is a word character, so a name embedded in Chinese text has no `\b` around it, the same reason upstream skips the check for Japanese.
 
+Bug fix, not language-specific:
+
+- `PetRenamer/PetNicknames/Hooking/HookElements/NamePlateHook.cs`: clearing a nickname (the Ctrl+Shift eraser) or turning off nameplates left the old nickname on the pet's nameplate until the pet respawned. Upstream's `SetNameplate` only ever writes a nickname into `NamePlateInfo.Name` and returns early when there is none, and on game 7.3 the game keeps that string. The hook now remembers which pets' nameplates it renamed and, once the nickname is gone, writes the object's own `NameString` back and sets `NamePlateInfo.IsDirty` (offset 589 in the API 13 FFXIVClientStructs). Upstream's API 14+ code instead re-sets the name every frame with `IsDirty`, because there the game resets pet nameplates every frame.
+
 Left as upstream (English fallback, still works): `PetSheetData.GetList` adds the English starters `the ` and empty to pet names, harmless for Chinese text.
 
 Traditional Chinese interface (`docs/zh-tw-localization.md` in the home repo; strings and states in `docs/zh-TW-inventory.tsv`):

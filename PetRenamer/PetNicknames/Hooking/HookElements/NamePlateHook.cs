@@ -12,6 +12,7 @@ using PetRenamer.PetNicknames.PettableUsers.Interfaces;
 using PetRenamer.PetNicknames.Services;
 using PetRenamer.PetNicknames.Services.Interface;
 using System;
+using System.Collections.Generic;
 using System.Numerics;
 
 namespace PetRenamer.PetNicknames.Hooking.HookElements;
@@ -26,6 +27,8 @@ internal unsafe class NamePlateHook : HookableElement
 
     [Signature("48 89 5C 24 ?? 48 89 6C 24 ?? 48 89 74 24 ?? 4C 89 44 24 ?? 57 41 54 41 55 41 56 41 57 48 83 EC 20 48 8B 7C 24", DetourName = nameof(UpdateNameplateNpcDetour))]
     private readonly Hook<UpdateNameplateNpcDelegate>? NameplateMinionHook = null;
+
+    private readonly HashSet<ulong> RenamedNameplates = [];
 
     public NamePlateHook(DalamudServices services, IPetServices petServices, IPettableUserList pettableUserList, IPettableDirtyListener dirtyListener) 
         : base(services, pettableUserList, petServices, dirtyListener) { }
@@ -91,11 +94,6 @@ internal unsafe class NamePlateHook : HookableElement
 
     private void SetNameplate(RaptureAtkModule.NamePlateInfo* namePlateInfo, nint obj)
     {
-        if (!PetServices.Configuration.showOnNameplates)
-        {
-            return;
-        }
-
         IPettablePet? pPet = UserList.GetPet(obj);
 
         if (pPet == null)
@@ -103,10 +101,12 @@ internal unsafe class NamePlateHook : HookableElement
             return;
         }
 
-        string? customPetName = pPet.CustomName;
+        string? customPetName = PetServices.Configuration.showOnNameplates ? pPet.CustomName : null;
 
         if (customPetName.IsNullOrWhitespace())
         {
+            RestoreNameplate(namePlateInfo, obj, pPet.ObjectID);
+
             return;
         }
 
@@ -115,5 +115,20 @@ internal unsafe class NamePlateHook : HookableElement
         SeString colouredPetName = PetServices.StringHelper.WrapInColor(customPetName, edgeColour, textColour);
 
         namePlateInfo->Name.SetString(colouredPetName.EncodeWithNullTerminator());
+
+        RenamedNameplates.Add(pPet.ObjectID);
+    }
+
+    // The game keeps the nickname written into NamePlateInfo.Name until the object respawns,
+    // so a cleared nickname (or the nameplate option turned off) writes the object's own name back once.
+    private void RestoreNameplate(RaptureAtkModule.NamePlateInfo* namePlateInfo, nint obj, ulong objectID)
+    {
+        if (!RenamedNameplates.Remove(objectID))
+        {
+            return;
+        }
+
+        namePlateInfo->Name.SetString(((GameObject*)obj)->NameString);
+        namePlateInfo->IsDirty = true;
     }
 }
